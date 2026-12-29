@@ -1,0 +1,181 @@
+person_id,name,role,group,start_basis,model_start,tier,caveat,base_cutoff,vested_months,role_grant_units,min_grant_at_90pct,min_kept_pct,lower_over_100m,half_kept_over_100m,base_over_100m,kept_all_over_100m,higher_over_100m
+nicholas-joseph,Nicholas Joseph,"Technical staff, distributed training",technical,dated,2021-01,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+tom-henighan,Tom Henighan,"Technical staff, training infrastructure",technical,approximate,2021-01,stronger,approximate start month / continued from 2026-07,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+zac-hatfield-dodds,Zac Hatfield-Dodds,"Technical staff, infrastructure and assurance",technical,approximate,2021-01,stronger,approximate start month / continued from 2026-07,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+danny-hernandez,Danny Hernandez,"Research scientist, data quality",technical,dated,2021-02,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+amanda-askell,Amanda Askell,"Technical staff, alignment research",technical,dated,2021-03,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+catherine-olsson,Catherine Olsson,"Technical staff, interpretability",technical,dated,2021-03,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+kamal-ndousse,Kamal Ndousse,"Technical staff, scaling and reinforcement learning",technical,dated,2021-04,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+dawn-drain,Dawn Drain,"Technical staff, code models",technical,dated,2021-07,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+yuntao-bai,Yuntao Bai,"Technical staff, model alignment",technical,dated,2021-07,stronger,,2026-11,48,6000000,1347129,20.3,yes,yes,yes,yes,yes
+deep-ganguli,Deep Ganguli,"Technical staff, societal impacts",technical,dated,2021-08,stronger,,2026-11,48,5663000,1347129,21.5,yes,yes,yes,yes,yes
+andy-jones,Andy Jones,"Engineer and researcher, reinforcement learning",technical,dated,2021-10,stronger,continued from 2026-06,2026-11,48,5045000,1347129,24.1,yes,yes,yes,yes,yes
+nova-dassarma,Nova DasSarma,"Systems lead, training infrastructure",technical,dated,2021-10,stronger,,2026-11,48,5045000,1347129,24.1,yes,yes,yes,yes,yes
+jackson-kernion,Jackson Kernion,"Technical staff, model evaluations",technical,dated,2021-11,stronger,,2026-11,48,4762000,1347129,25.5,yes,yes,yes,yes,yes
+tom-conerly,Tom Conerly,Interpretability researcher,technical,dated,2021-11,stronger,continued from 2026-10,2026-11,48,4762000,1347129,25.5,yes,yes,yes,yes,yes
+dustin-li,Dustin Li,Member of technical staff,technical,dated,2022-01,stronger,,2026-11,48,4243000,1347129,28.6,yes,yes,yes,yes,yes
+shauna-kravec,Shauna Kravec,"Technical staff, reinforcement learning",technical,dated,2022-01,stronger,,2026-11,48,4243000,1347129,28.6,yes,yes,yes,yes,yes
+scott-johnston,Scott Johnston,"Technical staff, pretraining",technical,dated,2022-02,stronger,continued from 2026-07,2026-11,48,4005000,1347129,30.3,yes,yes,yes,yes,yes
+tristan-hume,Tristan Hume,Member of technical staff,technical,dated,2022-02,stronger,continued from 2026-07,2026-11,48,4005000,1347129,30.3,yes,yes,yes,yes,yes
+eli-tran-johnson,Eli Tran-Johnson,Infrastructure engineer,technical,dated,2022-04,stronger,continued from 2026-07,2026-11,48,3568000,1347129,34.0,yes,yes,yes,yes,yes
+ethan-perez,Ethan Perez,"Research scientist, AI safety",technical,dated,2022-05,stronger,continued from 2026-10,2026-11,48,3367000,1347129,36.1,yes,yes,yes,yes,yes
+guro-khundadze,Guro Khundadze,Full stack engineer,technical,dated,2022-05,stronger,,2026-11,48,3367000,1347129,36.1,yes,yes,yes,yes,yes
+brian-israel,Brian Israel,General counsel,executive,dated,2022-10,stronger,,2026-11,48,3784000,1347129,32.1,yes,yes,yes,yes,yes
+jia-yuan-loke,Jia Yuan Loke,Operations,operations,dated,2021-10,base,,2026-11,48,1892000,1347129,64.1,no,no,yes,yes,yes
+nicholas-schiefer,Nicholas Schiefer,Member of technical staff,technical,dated,2022-09,base,,2026-11,48,2673000,1347129,45.4,no,yes,yes,yes,yes
+matt-bell,Matt Bell,Member of technical staff,technical,dated,2022-10,base,,2026-11,48,2523000,1347129,48.1,no,yes,yes,yes,yes
+logan-graham,Logan Graham,Head of Frontier Red Team,technical,dated,2022-11,base,,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+peter-lofgren,Peter Lofgren,"Technical staff, machine learning",technical,dated,2022-11,base,,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+robert-lasenby,Robert Lasenby,Member of technical staff,technical,dated,2022-11,base,,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+shan-carter,Shan Carter,Interpretability team manager,technical,dated,2022-11,base,,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+autumn-russell,Autumn Russell,Infrastructure engineer,technical,dated,2022-12,base,,2026-11,47,2247000,1375792,55.2,no,no,yes,yes,yes
+alex-silverstein,Alex Silverstein,Member of technical staff,technical,dated,2023-01,base,continued from 2026-01,2026-11,46,2121000,1405700,59.7,no,no,yes,yes,yes
+evan-hubinger,Evan Hubinger,"Member of technical staff, alignment",technical,dated,2023-01,base,,2026-11,46,2121000,1405700,59.7,no,no,yes,yes,yes
+hongbin-chen,Hongbin Chen,"Member of technical staff, research",technical,dated,2023-01,base,,2026-11,46,2121000,1405700,59.7,no,no,yes,yes,yes
+adam-jermyn,Adam Jermyn,Researcher and team lead,technical,dated,2023-02,base,,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+diana-jung,Diana Jung,Member of technical staff,technical,dated,2023-02,base,continued from 2026-07,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+esin-durmus,Esin Durmus,"Research scientist, societal impacts",technical,dated,2023-02,base,continued from 2026-07,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+keri-warr,Keri Warr,"Technical staff, infrastructure security",technical,dated,2023-02,base,continued from 2026-10,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+nikhil-bhargava,Nikhil Bhargava,Member of technical staff,technical,dated,2023-02,base,,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+sandy-banerjee,Sandy Banerjee,Head of Growth and Product Marketing,lead,dated,2023-02,base,,2026-11,45,1502000,1436938,86.2,no,no,yes,yes,yes
+adly-templeton,Adly Templeton,Member of technical staff,technical,dated,2023-03,base,,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+angie-lal,Angie Lal,Member of technical staff,technical,dated,2023-03,base,,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+ansh-radhakrishnan,Ansh Radhakrishnan,Member of technical staff,technical,dated,2023-03,base,,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+joshua-batson,Joshua Batson,Research scientist,technical,dated,2023-03,base,,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+newton-cheng,Newton Cheng,Research scientist,technical,dated,2023-03,base,,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+benoit-steiner,Benoit Steiner,Technical staff,technical,dated,2023-04,base,,2026-11,43,1784000,1503772,75.9,no,no,yes,yes,yes
+jason-clinton,Jason Clinton,Chief Information Security Officer,executive,dated,2023-04,base,continued from 2026-07,2026-11,43,2676000,1503772,50.6,no,no,yes,yes,yes
+paul-frederik-schubert,Paul-Frederik Schubert,"Technical staff, security",technical,dated,2023-04,base,,2026-11,43,1784000,1503772,75.9,no,no,yes,yes,yes
+emmanuel-ameisen,Emmanuel Ameisen,Research engineer,technical,dated,2023-05,base,continued from 2026-07,2026-11,42,1684000,1539576,82.3,no,no,yes,yes,yes
+alex-albert,Alex Albert,Prompt engineer,technical,dated,2023-06,base,,2026-11,41,1589000,1577127,89.4,no,no,yes,yes,yes
+alex-tamkin,Alex Tamkin,Research scientist,technical,dated,2023-06,base,continued from 2026-10,2026-11,41,1589000,1577127,89.4,no,no,yes,yes,yes
+nicholas-turner,Nicholas Turner,Member of technical staff,technical,dated,2023-06,base,,2026-11,41,1589000,1577127,89.4,no,no,yes,yes,yes
+nelson-elhage,Nelson Elhage,"Technical staff, interpretability and infrastructure",technical,dated,2021-05,conditional,"service cut off 2026-05, exercise unknown",2026-05,48,6000000,1347129,20.3,no,yes,yes,yes,yes
+anna-chen,Anna Chen,"Technical staff, preference modeling",technical,dated,2021-07,conditional,"conflicting dates / service cut off 2024-02, exercise unknown",2024-02,31,6000000,2085878,31.3,no,yes,yes,yes,yes
+liane-lovitt,Liane Lovitt,"Public policy, later strategic initiatives",operations,dated,2021-09,conditional,last signal 2025-12,2026-11,48,2005000,1347129,60.5,no,no,yes,yes,yes
+sheer-el-showk,Sheer El-Showk,"Technical staff, pretraining",technical,proxy,2021-12,conditional,proxy start / last signal 2022-12,2026-11,48,4495000,1347129,27.0,no,yes,yes,yes,yes
+bryan-seethor,Bryan Seethor,Product and business,product,dated,2022-01,conditional,last signal 2025-05,2026-11,48,2758000,1347129,44.0,no,yes,yes,yes,yes
+rebecca-raible,Rebecca Raible,Recruiter,operations,dated,2022-01,conditional,last signal 2025-05,2026-11,48,1591000,1347129,76.3,no,no,yes,yes,yes
+saurav-kadavath,Saurav Kadavath,Member of technical staff,technical,dated,2022-01,conditional,last signal 2025-05,2026-11,48,4243000,1347129,28.6,yes,yes,yes,yes,yes
+da-yan,Da Yan,Systems researcher,technical,dated,2022-07,conditional,last signal 2025-05,2026-11,48,3000000,1347129,40.5,no,yes,yes,yes,yes
+carol-chen,Carol Chen,"Technical staff, pretraining data",technical,proxy,2022-09,conditional,proxy start,2026-11,48,2673000,1347129,45.4,no,yes,yes,yes,yes
+oliver-rausch,Oliver Rausch,Systems researcher,technical,dated,2022-10,conditional,last signal 2025-05,2026-11,48,2523000,1347129,48.1,no,yes,yes,yes,yes
+james-sully,James Sully,Member of technical staff,technical,dated,2022-11,conditional,last signal 2025-05,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+mike-lambert,Mike Lambert,Member of technical staff,technical,dated,2022-11,conditional,conflicting dates / continued from 2026-07,2026-11,48,2381000,1347129,51.0,no,no,yes,yes,yes
+ethan-langevin,Ethan Langevin,Member of technical staff,technical,dated,2022-12,conditional,last signal 2025-05,2026-11,47,2247000,1375792,55.2,no,no,yes,yes,yes
+sandipan-kundu,Sandipan Kundu,Alignment researcher,technical,proxy,2022-12,conditional,proxy start,2026-11,47,2247000,1375792,55.2,no,no,yes,yes,yes
+david-hwang,David Hwang,"Technical staff, infrastructure and reinforcement learning",technical,dated,2023-01,conditional,"service cut off 2026-01, exercise unknown",2026-01,36,2121000,1796172,76.3,no,no,yes,yes,yes
+devi-borg,Devi Borg,Member of technical staff,technical,dated,2023-01,conditional,last signal 2025-05,2026-11,46,2121000,1405700,59.7,no,no,yes,yes,yes
+ben-kuhn,Ben Kuhn,Technical staff and engineering manager,technical,dated,2023-02,conditional,last signal 2025-04,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+julieann-choi,Julieann Choi,Head of Recruiting,lead,dated,2023-02,conditional,last signal 2025-11,2026-11,45,1502000,1436938,86.2,no,no,yes,yes,yes
+ryan-soklaski,Ryan Soklaski,"Member of technical staff, engineering",technical,dated,2023-02,conditional,last signal 2024-06,2026-11,45,2002000,1436938,64.6,no,no,yes,yes,yes
+amirhossein-tajdini,Amirhossein Tajdini,Member of technical staff,technical,dated,2023-03,conditional,last signal 2023-08,2026-11,44,1890000,1469596,70.0,no,no,yes,yes,yes
+pujaa-rajan,Pujaa Rajan,"Member of technical staff, pretraining",technical,dated,2023-04,conditional,last signal 2025-08,2026-11,43,1784000,1503772,75.9,no,no,yes,yes,yes
+roy-williams,Roy Williams,Systems engineer,technical,dated,2023-05,conditional,last signal 2025-09,2026-11,42,1684000,1539576,82.3,no,no,yes,yes,yes
+orowa-sikder,Orowa Sikder,Applied researcher,technical,proxy,2023-06,conditional,proxy start / continued from 2026-10,2026-11,41,1589000,1577127,89.4,no,no,yes,yes,yes
+timothy-telleen-lawton,Timothy Telleen-Lawton,"Operations generalist, then head of procurement",operations,dated,2021-07,kept_all,"service cut off 2023-09, exercise unknown",2023-09,26,2250000,2487008,99.5,no,no,no,yes,yes
+martin-lucas,Martin Lucas,Operations and facilities,operations,dated,2021-09,kept_all,"service cut off 2024-05, exercise unknown",2024-05,32,2005000,2020694,90.8,no,no,no,yes,yes
+tamera-lanham,Tamera Lanham,Member of technical staff,technical,dated,2022-09,kept_all,"service cut off 2024-09, exercise unknown",2024-09,24,2673000,2694258,90.8,no,no,no,yes,yes
+brayden-mclean,Brayden McLean,Technical program manager,product,dated,2023-01,kept_all,,2026-11,46,1379000,1405700,91.8,no,no,no,yes,yes
+frances-pye,Frances Pye,Product and partnerships,product,dated,2023-02,kept_all,last signal 2025-12,2026-11,45,1301000,1436938,99.5,no,no,no,yes,yes
+janel-thamkul,Janel Thamkul,Deputy General Counsel,lead,dated,2023-02,kept_all,"service cut off 2026-05, exercise unknown",2026-05,39,1502000,1658005,99.4,no,no,no,yes,yes
+anton-paquin,Anton Paquin,Member of technical staff,technical,dated,2023-07,kept_all,continued from 2026-07,2026-11,40,1500000,1616555,97.0,no,no,no,yes,yes
+carson-denison,Carson Denison,"Member of technical staff, alignment",technical,proxy,2023-07,kept_all,proxy start / last signal 2025-01,2026-11,40,1500000,1616555,97.0,no,no,no,yes,yes
+tim-maxwell,Tim Maxwell,Member of technical staff,technical,proxy,2023-07,kept_all,proxy start / continued from 2026-07,2026-11,40,1500000,1616555,97.0,no,no,no,yes,yes
+zack-witten,Zack Witten,Prompt engineer and librarian,technical,dated,2023-07,kept_all,,2026-11,40,1500000,1616555,97.0,no,no,no,yes,yes
+stanislav-fort,Stanislav Fort,Research scientist,technical,dated,2022-01,higher,"service cut off 2023-02, exercise unknown",2023-02,13,4243000,4974015,105.6,no,no,no,no,yes
+thomas-liao,Thomas Liao,Member of technical staff,technical,dated,2022-01,higher,"conflicting dates / service cut off 2023-01, exercise unknown",2023-01,12,4243000,5388516,114.3,no,no,no,no,yes
+jeeyoon-hyun,Jeeyoon Hyun,Frontend and UX engineer,technical,dated,2022-06,higher,"service cut off 2023-09, exercise unknown",2023-09,15,3178000,4310813,122.1,no,no,no,no,yes
+michael-sellitto,Michael Sellitto,Policy,operations,dated,2022-06,higher,,2026-11,48,1192000,1347129,101.8,no,no,no,no,yes
+miranda-zhang,Miranda Zhang,Operations generalist,operations,dated,2022-07,higher,continued from 2026-04,2026-11,48,1125000,1347129,107.8,no,no,no,no,yes
+noemi-mercado,Noemí Mercado,People operations,operations,dated,2022-07,higher,"service cut off 2025-07, exercise unknown",2025-07,36,1125000,1796172,143.7,no,no,no,no,yes
+landon-goldberg,Landon Goldberg,Operations generalist,operations,dated,2022-09,higher,,2026-11,48,1002000,1347129,121.0,no,no,no,no,yes
+neerav-kingsland,Neerav Kingsland,Business,operations,dated,2022-09,higher,,2026-11,48,1002000,1347129,121.0,no,no,no,no,yes
+jared-mueller,Jared Mueller,Public policy,operations,proxy,2022-12,higher,proxy start / continued from 2026-02,2026-11,47,843000,1375792,146.9,no,no,no,no,yes
+robin-larson,Robin Larson,IT support,operations,proxy,2022-12,higher,proxy start / continued from 2026-03,2026-11,47,843000,1375792,146.9,no,no,no,no,yes
+gyula-lakatos,Gyula Lakatos,Data engineer,technical,dated,2023-01,higher,"service cut off 2024-12, exercise unknown",2024-12,23,2121000,2811400,119.3,no,no,no,no,yes
+yifan-wu,Yifan Wu,"Technical staff, research tools",technical,dated,2023-02,higher,"conflicting dates / service cut off 2024-10, exercise unknown",2024-10,20,2002000,3233110,145.4,no,no,no,no,yes
+anton-bakhtin,Anton Bakhtin,Member of technical staff,technical,dated,2023-03,higher,"service cut off 2025-06, exercise unknown",2025-06,27,1890000,2394896,114.1,no,no,no,no,yes
+nathan-bailey,Nathan Bailey,Product manager,product,dated,2023-03,higher,,2026-11,44,1228000,1469596,107.8,no,no,no,no,yes
+justin-spahr-summers,Justin Spahr-Summers,Software engineer and technical staff,technical,dated,2023-05,higher,"service cut off 2025-09, exercise unknown",2025-09,28,1684000,2309364,123.5,no,no,no,no,yes
+tanya-singh,Tanya Singh,UK operations lead,lead,dated,2023-05,higher,continued from 2026-07,2026-11,42,1263000,1539576,109.8,no,no,no,no,yes
+dianne-na-penn,Dianne Na Penn,Product management,product,dated,2023-07,higher,continued from 2026-10,2026-11,40,975000,1616555,149.3,no,no,no,no,yes
+brendan-collins,Brendan Collins,Member of technical staff,technical,dated,2023-08,higher,last signal 2025-05,2026-11,39,1388000,1658005,107.6,no,no,no,no,yes
+brian-delahunty,Brian Delahunty,Head of Engineering,executive,dated,2023-08,higher,"service cut off 2025-04, exercise unknown",2025-04,20,2082000,3233110,139.8,no,no,no,no,yes
+daniel-rosenthal,Daniel Rosenthal,Enterprise sales and cloud partnerships,lead,dated,2023-08,higher,continued from 2026-04,2026-11,39,1041000,1658005,143.4,no,no,no,no,yes
+kate-jensen,Kate Jensen,Head of Sales and Partnerships,lead,dated,2023-08,higher,,2026-11,39,1041000,1658005,143.4,no,no,no,no,yes
+mrinank-sharma,Mrinank Sharma,AI safety researcher,technical,dated,2023-08,higher,"service cut off 2026-02, exercise unknown",2026-02,30,1388000,2155407,139.8,no,no,no,no,yes
+sasha-de-marigny,Sasha de Marigny,Head of Brand and Communications,lead,dated,2023-08,higher,,2026-11,39,1041000,1658005,143.4,no,no,no,no,yes
+stephen-jung,Stephen Jung,Member of technical staff,technical,dated,2023-08,higher,last signal 2025-05,2026-11,39,1388000,1658005,107.6,no,no,no,no,yes
+alfred-mountfield,Alfred Mountfield,Member of technical staff,technical,dated,2023-09,higher,last signal 2025-05,2026-11,38,1284000,1701637,119.3,no,no,no,no,yes
+jb-boin,JB Boin,Member of technical staff,technical,dated,2023-09,higher,last signal 2025-05,2026-11,38,1284000,1701637,119.3,no,no,no,no,yes
+andrew-callahan,Andrew Callahan,Member of technical staff,technical,proxy,2023-10,higher,proxy start / continued from 2026-07,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+brian-chen,Brian Chen,Interpretability researcher,technical,proxy,2023-10,higher,proxy start / continued from 2026-07,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+joel-lewenstein,Joel Lewenstein,Member of technical staff,technical,dated,2023-10,higher,last signal 2025-05,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+meg-tong,Meg Tong,Member of technical staff,technical,dated,2023-10,higher,last signal 2024-09,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+nicholas-marwell,Nicholas Marwell,Member of technical staff,technical,dated,2023-10,higher,last signal 2025-05,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+samuel-r-bowman,Samuel R. Bowman,AI safety researcher,technical,proxy,2023-10,higher,proxy start / continued from 2026-07,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+trenton-bricken,Trenton Bricken,"Member of technical staff, interpretability",technical,proxy,2023-10,higher,proxy start / continued from 2026-07,2026-11,37,1188000,1747627,132.4,no,no,no,no,yes
+adam-pearce,Adam Pearce,Member of technical staff,technical,dated,2023-11,higher,continued from 2026-07,2026-11,36,1099000,1796172,147.1,no,no,no,no,yes
+diego-iaconelli,Diego Iaconelli,Member of technical staff,technical,dated,2023-11,higher,continued from 2026-07,2026-11,36,1099000,1796172,147.1,no,no,no,no,yes
+neel-nanda,Neel Nanda,"Technical staff, interpretability",technical,dated,2021-11,below,"service cut off 2022-05, exercise unknown / before cliff",2022-05,0,4762000,,,no,no,no,no,no
+anna-goldie,Anna Goldie,Technical staff (T8),technical,dated,2022-08,below,"service cut off 2023-08, exercise unknown",2023-08,12,2832000,5388516,171.3,no,no,no,no,no
+azalia-mirhoseini,Azalia Mirhoseini,Technical staff (T8),technical,dated,2022-08,below,"service cut off 2023-08, exercise unknown",2023-08,12,2832000,5388516,171.3,no,no,no,no,no
+karina-nguyen,Karina Nguyen,Member of technical staff,technical,dated,2022-10,below,"service cut off 2024-01, exercise unknown",2024-01,15,2523000,4310813,153.8,no,no,no,no,no
+amanda-lipson-kelley,Amanda (Lipson) Kelley,Human resources business partner,operations,dated,2023-01,below,last signal 2025-05,2026-11,46,795000,1405700,159.2,no,no,no,no,no
+ethan-forrest,Ethan Forrest,Associate General Counsel,operations,dated,2023-01,below,last signal 2025-05,2026-11,46,795000,1405700,159.2,no,no,no,no,no
+marina-favaro,Marina Favaro,Senior Policy Analyst,operations,dated,2023-01,below,continued from 2026-07,2026-11,46,795000,1405700,159.2,no,no,no,no,no
+avital-balwit,Avital Balwit,"Staff, later chief of staff",operations,dated,2023-03,below,,2026-11,44,709000,1469596,186.6,no,no,no,no,no
+jenan-wise,Jenan Wise,"Member of technical staff, API engineering",technical,dated,2023-03,below,"service cut off 2024-10, exercise unknown",2024-10,19,1890000,3403274,162.1,no,no,no,no,no
+cassandra-evraets,Cassandra Evraets,Executive Recruiting Coordinator,operations,dated,2023-04,below,last signal 2025-05,2026-11,43,669000,1503772,202.4,no,no,no,no,no
+aaron-begg,Aaron Begg,Marketing,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+evan-frondorf,Evan Frondorf,Product Policy,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+jennifer-pisansky,Jennifer Pisansky,Recruiter,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+josiah-burke,Josiah Burke,HIPAA Security Officer,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+julia-schmaltz,Julia Schmaltz,Recruiter,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+laura-colley,Laura Colley,Recruiting Coordinator,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+samantha-wong,Samantha Wong,Recruiting Coordinator,operations,dated,2023-05,below,last signal 2025-05,2026-11,42,631000,1539576,219.6,no,no,no,no,no
+zubair-jandali,Zubair Jandali,Enterprise Sales,sales_support,dated,2023-05,below,last signal 2025-05,2026-11,42,421000,1539576,329.2,no,no,no,no,no
+everett-katigbak,Everett Katigbak,Creative director,lead,dated,2023-06,below,"service cut off 2025-08, exercise unknown",2025-08,26,1192000,2487008,187.8,no,no,no,no,no
+marisa-gobby,Marisa Gobby,Technical Recruiter,operations,dated,2023-06,below,last signal 2025-05,2026-11,41,596000,1577127,238.2,no,no,no,no,no
+natalie-esperance,Natalie Esperance,Recruiting Coordinator,operations,dated,2023-06,below,last signal 2025-05,2026-11,41,596000,1577127,238.2,no,no,no,no,no
+shawn-owen,Shawn Owen,Physical security director,lead,dated,2023-06,below,"service cut off 2025-10, exercise unknown",2025-10,28,1192000,2309364,174.4,no,no,no,no,no
+brett-andrus,Brett Andrus,Sales,sales_support,dated,2023-08,below,last signal 2025-05,2026-11,39,347000,1658005,430.1,no,no,no,no,no
+carrie-bentley,Carrie Bentley,Head of Legal Operations,lead,dated,2023-09,below,last signal 2025-12,2026-11,38,963000,1701637,159.1,no,no,no,no,no
+isabel-larrow,Isabel Larrow,Product Support,sales_support,dated,2023-09,below,last signal 2025-05,2026-11,38,321000,1701637,477.1,no,no,no,no,no
+jamie-neuwirth,Jamie Neuwirth,Mid Market and Startup Sales,sales_support,dated,2023-09,below,last signal 2025-05,2026-11,38,321000,1701637,477.1,no,no,no,no,no
+kyle-turman,Kyle Turman,Member of Design Staff,product,dated,2023-09,below,continued from 2026-07,2026-11,38,835000,1701637,183.5,no,no,no,no,no
+tomasz-korbak,Tomasz Korbak,Member of technical staff,technical,dated,2023-09,below,"service cut off 2024-04, exercise unknown / before cliff",2024-04,0,1284000,,,no,no,no,no,no
+vinay-rao,Vinay Rao,Head of Safeguards,lead,dated,2023-09,below,"service cut off 2025-04, exercise unknown",2025-04,19,963000,3403274,318.1,no,no,no,no,no
+vu-bui,Vu Bui,Head of Strategic Finance and Investor Relations,lead,dated,2023-09,below,,2026-11,38,963000,1701637,159.1,no,no,no,no,no
+ashley-zlatinov,Ashley Zlatinov,"Public Policy Lead, Product",lead,dated,2023-10,below,last signal 2025-05,2026-11,37,891000,1747627,176.6,no,no,no,no,no
+chris-oconnell,Chris O'Connell,Strategic Accounts,sales_support,dated,2023-10,below,last signal 2025-05,2026-11,37,297000,1747627,529.6,no,no,no,no,no
+christopher-chalek,Christopher Chalek,Talent,operations,dated,2023-10,below,last signal 2025-05,2026-11,37,445000,1747627,353.5,no,no,no,no,no
+connor-holloway,Connor Holloway,Strategic Accounts,sales_support,dated,2023-10,below,last signal 2025-05,2026-11,37,297000,1747627,529.6,no,no,no,no,no
+elizabeth-edwards-appell,Elizabeth Edwards-Appell,Member of Operations Staff,operations,dated,2023-10,below,continued from 2026-07,2026-11,37,445000,1747627,353.5,no,no,no,no,no
+graham-jackson,Graham Jackson,Product and go-to-market,product,dated,2023-10,below,"service cut off 2024-12, exercise unknown",2024-12,14,772000,4618728,538.5,no,no,no,no,no
+joel-pobar,Joel Pobar,Technical Staff,technical,dated,2023-10,below,"service cut off 2025-06, exercise unknown",2025-06,20,1188000,3233110,245.0,no,no,no,no,no
+julian-williams,Julian Williams,Industry Lead - Telecommunications,lead,dated,2023-10,below,last signal 2025-05,2026-11,37,891000,1747627,176.6,no,no,no,no,no
+laila-rafi,Laila Rafi,Benefits Specialist,operations,dated,2023-10,below,last signal 2025-05,2026-11,37,445000,1747627,353.5,no,no,no,no,no
+patrick-ekeruo,Patrick Ekeruo,Associate general counsel,operations,dated,2023-10,below,last signal 2025-05,2026-11,37,445000,1747627,353.5,no,no,no,no,no
+rae-phillips,Rae Phillips,Recruiter,operations,dated,2023-10,below,"service cut off 2024-03, exercise unknown / before cliff",2024-03,0,445000,,,no,no,no,no,no
+ranell-nakayama,Ranell Nakayama,Member of Operations Staff,operations,dated,2023-10,below,last signal 2025-05,2026-11,37,445000,1747627,353.5,no,no,no,no,no
+sally-aldous,Sally Aldous,Head of Corporate Communications,lead,dated,2023-10,below,continued from 2026-02,2026-11,37,891000,1747627,176.6,no,no,no,no,no
+adam-dix,Adam Dix,Finance,operations,dated,2023-11,below,last signal 2025-05,2026-11,36,412000,1796172,392.4,no,no,no,no,no
+chinsin-sim,Chinsin Sim,Recruiter,operations,dated,2023-11,below,last signal 2025-05,2026-11,36,412000,1796172,392.4,no,no,no,no,no
+coyote-codornices-marin,Coyote Codornices Marin,Member of technical staff,technical,dated,2023-11,below,"service cut off 2024-02, exercise unknown / before cliff",2024-02,0,1099000,,,no,no,no,no,no
+rob-greenlee,Rob Greenlee,GTM Partnerships,sales_support,dated,2023-11,below,last signal 2025-05,2026-11,36,275000,1796172,587.9,no,no,no,no,no
+thompson-paine,Thompson Paine,"Product, operations and policy leadership",product,approximate,2023-12,below,conflicting dates / approximate start month,2026-11,35,661000,1847492,251.6,no,no,no,no,no
+juhan-bae,Juhan Bae,Member of technical staff,technical,dated,2024-09,below,,2026-11,26,590000,2510751,383.0,no,no,no,no,no
+cameron-mckinnon,Cameron McKinnon,Model evaluation contributor,,unrated,,unrated,The 2022 byline and 2023 company credits support work on evaluations. No documented employee start.,,,,,,,,,,
+cem-anil,Cem Anil,"Research scientist, alignment",,unrated,,unrated,University biography confirms research scientist role. December 2023 talk confirms work at Anthropic during doctoral studies. Staff start unclear.,,,,,,,,,,
+james-landis,James Landis,Evaluation study coauthor,,unrated,,unrated,Affiliated author. Employee status and specific job title unresolved.,,,,,,,,,,
+jamie-kerr,Jamie Kerr,Research coauthor,,unrated,,unrated,Anthropic affiliation in two publications. No specific employee position verified.,,,,,,,,,,
+josh-jacobson,Josh Jacobson,Member of technical staff,,unrated,,unrated,"Profile lists January 2022 on both sides of the date range. September red team byline establishes work, but not duration. FAR.AI confirms other operational work in 2022 and early 2023.",,,,,,,,,,
+joshua-landau,Joshua Landau,Research coauthor,,unrated,,unrated,Two 2022 studies place him at Anthropic. Employment terms remain unclear.,,,,,,,,,,
+kamile-lukosiute,Kamilė Lukošiūtė,Resident alignment researcher,,unrated,,unrated,October 2022 to July 2023 residency only. No conversion to a regular staff role established.,,,,,,,,,,
+roger-grosse,Roger Grosse,Visiting researcher,,unrated,,unrated,"Profile lists technical staff from July 2022, but Grosse describes visiting status in his December 2023 talk. Regular employment unresolved.",,,,,,,,,,
+rune-kvist,Rune Kvist,Product contractor,,unrated,,unrated,Office Hours dates a product contract from March through November 2022. No regular staff role established.,,,,,,,,,,
+sam-ringer,Sam Ringer,Evaluation researcher,,unrated,,unrated,Co-led the 2022 study and ran few-shot evaluation experiments. No verified employee start.,,,,,,,,,,
+shannon-yang,Shannon Yang,Operations staff,,unrated,,unrated,"Personal site and the employee letter identify former staff status. October 2023 research provides a dated affiliation, not an employment boundary.",,,,,,,,,,
+venkatesa-chandrasekaran,Venkatesa Chandrasekaran,Research coauthor,,unrated,,unrated,Anthropic affiliation in a paper. No regular staff role established.,,,,,,,,,,

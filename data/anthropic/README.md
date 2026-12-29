@@ -4,12 +4,12 @@
 
 ## Read a record
 
-The CSV files and the two JSON inputs, [metadata](metadata.json) and [offering terms](employees/offering.json), are the editable records. The [builder](../../scripts/build.py) converts the tables into a single JSON file and keeps research leads out of the website data.
+For the website and research sections, the CSV files and the two JSON inputs, [metadata](metadata.json) and [offering terms](employees/offering.json), are the editable records. The [builder](../../scripts/build.py) converts the tables into a single JSON file and keeps research leads out of the website data.
 
 - CSV uses UTF-8, a header row, dollar amounts in whole USD unless labeled cents, and dates at their known precision. An empty cell means unknown or inapplicable. A zero is an observed or derived zero.
 - Each `source_ids` cell uses a vertical bar between citations. The JSON version uses an array. Source dates describe publication, filing or the update indicated in the title. The event date may differ.
 - Join people by `person_id` and investments by `investor_id`. IDs stay stable across spelling changes. A single person may appear as both a founder and a seller.
-- The website can resolve a row’s citations with `row.source_ids.map(id => data.sources[id])`. The full [source index](sources.csv) also covers follow-up research.
+- The website can resolve a row’s citations with `row.source_ids.map(id => data.sources[id])`. The [shared source index](sources.csv) also covers follow-up research. The separate [estimates](estimates/) use [supplemental sources](estimates/sources.csv) for additional employment evidence.
 
 ## Browse by subject
 
@@ -19,6 +19,7 @@ The CSV files and the two JSON inputs, [metadata](metadata.json) and [offering t
 | [Co-founders](founders/) | Founding roles and voting rights | [Co-founders](founders/cofounders.csv) |
 | [Employees](employees/) | Offering proceeds, disclosed equity and scenario calculations | [IPO sales](employees/ipo-sales.csv) |
 | [Research](research/) | Early affiliations and open investor questions | [Early team](research/early-team.csv) |
+| [Estimates](estimates/) | Hypothetical starting grants, vesting and retention outside the website export | [Named shortlist](estimates/shortlist.md) |
 
 ## Keep the history usable
 

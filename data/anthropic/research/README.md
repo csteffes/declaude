@@ -16,6 +16,8 @@ These files are separate from the [website export](../../../exports/anthropic.js
 
 The rows describe work history only. A paper can establish affiliation without establishing an employment contract. Role dates may reflect a transfer or promotion. The roster is neither a cap table nor a list of people who earned $100 million. It cannot establish grant size, vesting, holdings at the IPO or sales. Use the [seller table](../employees/ipo-sales.csv) for offering proceeds.
 
+The [separate equity estimates](../estimates/) use this roster as a starting point. Join [role evidence](../estimates/roles.csv) and [scenario results](../estimates/screen.csv) by `person_id`.
+
 ## Investor follow-up
 
 [Investor leads and exclusions](investor-leads.csv) preserve indirect exposure, missing dates, database-only claims and conflicts with investor statements. For example, Qualcomm Ventures describes a December 2023 investment decision followed by a January 2024 closing. Keeping the discrepancy here prevents a database entry from becoming a Series A fact on the website.

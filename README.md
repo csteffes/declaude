@@ -33,15 +33,21 @@ The [founder records](data/anthropic/founders/cofounders.csv) cover **Dario Amod
 
 [180 early staff and research affiliations](data/anthropic/research/early-team.csv) are available for follow-up. They carry no claim about individual wealth or sales. The website export excludes these names and the [19 investor leads and exclusions](data/anthropic/research/investor-leads.csv).
 
+## [Early employee equity estimates](data/anthropic/estimates/)
+
+The [named shortlist](data/anthropic/estimates/shortlist.md) tests which starting grants could have exceeded $100 million in vested, retained equity at the offer price. The [full screen](data/anthropic/estimates/screen.csv) covers all 180 affiliations. It pairs [roles and dates](data/anthropic/estimates/roles.csv) with explicit assumptions about grants, vesting and retention. These estimates stay separate from individual disclosures and the website JSON.
+
 ## Use the data
 
 GitHub renders each CSV as a searchable table. For the website, load [the JSON export](exports/anthropic.json). Look up citations by matching each record’s `source_ids` to `sources` in that file.
 
-After editing the source files under `data/anthropic/`, run the following from the repository root with Python 3.9 or newer. No dependencies are required.
+After editing the source files, rebuild the website export and the separate estimates from the repository root with Python 3.9 or newer. No dependencies are required.
 
 ```sh
 python3 scripts/build.py
 python3 scripts/build.py --check
+python3 scripts/estimate_equity.py
+python3 scripts/estimate_equity.py --check
 ```
 
-Commit the edited tables and regenerated JSON together. The check validates references, share counts, proceeds, threshold calculations and whether the export matches the source tables.
+Commit the edited inputs and regenerated outputs together. The checks validate references, share counts, proceeds, thresholds, roster coverage and whether the generated files match the source tables.
