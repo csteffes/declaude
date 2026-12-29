@@ -1,0 +1,181 @@
+person_id,name,documented_by_year,evidence_type,evidence,source_ids
+amanda-askell,Amanda Askell,2021,role_or_bio,AI Business named her on staff in June 2021. She designed alignment evaluations and an interface for model tests.,early-staff|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+andy-jones,Andy Jones,2021,research_and_directory,Anthropic credited him with building model sampling infrastructure in 2021 and reinforcement learning systems in 2022.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+anna-chen,Anna Chen,2021,research_and_directory,A core contributor to preference modeling research in 2021. AI Watch dates the technical staff role through February 2024.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+catherine-olsson,Catherine Olsson,2021,role_or_bio,AI Business named her on staff in June 2021. She co-developed the interpretability framework and alignment prompts.,early-staff|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+danny-hernandez,Danny Hernandez,2021,research_and_directory,The 2021 alignment paper credits him with leading research on data quality.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+dawn-drain,Dawn Drain,2021,research_and_directory,Trained code models and helped evaluate them for Anthropic’s 2021 alignment study.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+deep-ganguli,Deep Ganguli,2021,research_and_directory,Studied model toxicity in 2021 and co-led Anthropic’s 2022 red team study.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+jackson-kernion,Jackson Kernion,2021,research_and_directory,Helped improve model evaluations in 2021 and built human feedback tools for the 2022 red team study.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+jia-yuan-loke,Jia Yuan Loke,2021,directory_only,AI Watch lists the Anthropic role “Operations” from 2021-10.,staff-history
+kamal-ndousse,Kamal Ndousse,2021,role_or_bio,AI Business identified him on staff in June 2021. He co-built the infrastructure for reinforcement learning.,early-staff|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+liane-lovitt,Liane Lovitt,2021,research_and_directory,Listed with Anthropic in the 2021 circuits paper. Co-led the 2022 red team study and designed safeguards for participants.,circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+neel-nanda,Neel Nanda,2021,role_or_bio,Lists a technical staff role from November 2021 through May 2022. The 2021 circuits study credits his research.,circuits-2021|rlhf-2022|nanda
+nelson-elhage,Nelson Elhage,2021,role_or_bio,Announced joining Anthropic in June 2021. The 2021 circuits paper credits him with research and infrastructure work.,elhage-2021|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+nicholas-joseph,Nicholas Joseph,2021,role_or_bio,AI Business named him on staff in June 2021. He helped build distributed training systems and co-led pretraining in 2022.,early-staff|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+nova-dassarma,Nova DasSarma,2021,research_affiliation,Anthropic’s 2021 study credits this author with cluster management. The 2022 research team describes the same role.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022
+scott-johnston,Scott Johnston,2021,residency_history,AI Watch records a 2021 residency and a 2022 technical staff position. The Constitutional AI team credits him with pretraining optimization.,rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+timothy-telleen-lawton,Timothy Telleen-Lawton,2021,research_and_directory,AI Watch lists the Anthropic role “Head Of Procurement” from 2021-08 to 2023-09. The 2022 evaluation study also credits work at Anthropic.,constitutional-2022|evals-2022|staff-history
+tom-conerly,Tom Conerly,2021,research_and_directory,On the 2021 Anthropic circuits byline. Designed and implemented parts of the sampling system in 2022.,circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|staff-history
+tom-henighan,Tom Henighan,2021,role_or_bio,AI Business named him on staff in June 2021. He managed the research compute cluster and helped build distributed training systems.,early-staff|lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+yuntao-bai,Yuntao Bai,2021,research_and_directory,Ran preference modeling experiments in 2021 and designed most experiments for the 2022 Constitutional AI paper.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+zac-hatfield-dodds,Zac Hatfield-Dodds,2021,research_and_directory,Helped build distributed training systems in 2021 and improve model sampling in 2022.,lab-2021|circuits-2021|rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+anna-goldie,Anna Goldie,2022,role_or_bio,Lists a technical staff role from August 2022 to August 2023. Coauthored the 2022 Constitutional AI study.,constitutional-2022|goldie
+autumn-russell,Autumn Russell,2022,directory_only,AI Watch lists the Anthropic role “Infrastructure Engineer” from 2022-12.,staff-history
+azalia-mirhoseini,Azalia Mirhoseini,2022,role_or_bio,Lists a technical staff role from August 2022 to August 2023. Coauthored the 2022 Constitutional AI study.,constitutional-2022|mirhoseini
+brian-israel,Brian Israel,2022,research_and_directory,AI Watch lists the Anthropic role “General Counsel” from 2022-10. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+bryan-seethor,Bryan Seethor,2022,research_and_directory,AI Watch lists the Anthropic role “Product & Business” from 2022-01. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+cameron-mckinnon,Cameron McKinnon,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+carol-chen,Carol Chen,2022,research_affiliation,The 2022 Constitutional AI paper lists this author under Anthropic and credits work on pretraining data.,constitutional-2022
+da-yan,Da Yan,2022,research_and_directory,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-07. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+dustin-li,Dustin Li,2022,research_and_directory,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-01. The 2022 evaluation study also credits work at Anthropic.,constitutional-2022|evals-2022|staff-history
+eli-tran-johnson,Eli Tran-Johnson,2022,research_affiliation,Managed the research cluster with Nova DasSarma for Anthropic’s 2022 red team and Constitutional AI studies.,red-team-2022|constitutional-2022|evals-2022
+ethan-langevin,Ethan Langevin,2022,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-12.,staff-history
+ethan-perez,Ethan Perez,2022,research_affiliation,Led the December 2022 model-written evaluation study. The Constitutional AI paper explicitly identifies him among Anthropic staff.,red-team-2022|constitutional-2022|evals-2022
+guro-khundadze,Guro Khundadze,2022,research_and_directory,AI Watch lists the Anthropic role “Full Stack Engineer” from 2022-05. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+james-landis,James Landis,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,evals-2022
+james-sully,James Sully,2022,directory_only,AI Watch lists the Anthropic role “Member of the Technical Staff” from 2022-11.,staff-history
+jamie-kerr,Jamie Kerr,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+jared-mueller,Jared Mueller,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+jeeyoon-hyun,Jeeyoon Hyun,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,evals-2022
+josh-jacobson,Josh Jacobson,2022,research_affiliation,Helped resolve issues raised by crowdworkers in Anthropic’s 2022 red team study. The byline establishes affiliation only.,red-team-2022
+joshua-landau,Joshua Landau,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+kamile-lukosiute,Kamilė Lukošiūtė,2022,residency_history,Lists a resident alignment research role from October 2022 to July 2023. Also credited as Kamile Lukosuite.,constitutional-2022|evals-2022|resident|influence-2023
+karina-nguyen,Karina Nguyen,2022,role_or_bio,Announced joining Anthropic in October 2022 and built the model evaluation visualization tool. AI Watch dates the position through January 2024.,karina-2022|evals-2022|staff-history
+landon-goldberg,Landon Goldberg,2022,research_and_directory,AI Watch lists the Anthropic role “Operations Generalist” from 2022-09 to 2023-03. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+logan-graham,Logan Graham,2022,role_or_bio,His congressional witness biography dates the Anthropic Frontier Red Team role to November 2022.,graham-2025
+martin-lucas,Martin Lucas,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,evals-2022
+matt-bell,Matt Bell,2022,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-10.,staff-history
+michael-sellitto,Michael Sellitto,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+mike-lambert,Mike Lambert,2022,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-11.,staff-history
+miranda-zhang,Miranda Zhang,2022,research_and_directory,AI Watch lists the Anthropic role “Operations Generalist” from 2022-07. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+neerav-kingsland,Neerav Kingsland,2022,research_and_directory,AI Watch lists the Anthropic role “Business” from 2022-09. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+newton-cheng,Newton Cheng,2022,residency_history,Lists an October 2022 residency followed by research staff work in 2023. Affiliated with Anthropic in the July 2023 reasoning paper.,principles-2023|reasoning-2023|cheng
+nicholas-schiefer,Nicholas Schiefer,2022,residency_history,AI Watch records a 2022 residency followed by technical staff work. Helped oversee the model-written evaluation study.,red-team-2022|constitutional-2022|evals-2022|staff-history
+noemi-mercado,Noemí Mercado,2022,research_and_directory,AI Watch lists the Anthropic role “People Operations” from 2022-07. The 2022 evaluation study also credits work at Anthropic.,constitutional-2022|evals-2022|staff-history
+oliver-rausch,Oliver Rausch,2022,research_and_directory,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-10. The 2022 evaluation study also credits work at Anthropic.,evals-2022|staff-history
+peter-lofgren,Peter Lofgren,2022,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-11.,staff-history
+rebecca-raible,Rebecca Raible,2022,directory_only,AI Watch lists the Anthropic role “Recruiter” from 2022-01 to 2023-10.,staff-history
+robert-lasenby,Robert Lasenby,2022,research_affiliation,The December 2022 Constitutional AI paper lists this coauthor under the Anthropic affiliation.,constitutional-2022
+robin-larson,Robin Larson,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+roger-grosse,Roger Grosse,2022,visiting,Coauthored the December 2022 evaluation study. Describes his work on influence functions at Anthropic as a visiting researcher.,evals-2022|visiting|influence-2023
+rune-kvist,Rune Kvist,2022,role_or_bio,VentureBeat reports that he joined as the first product and go-to-market hire in early 2022 and later left.,kvist-2025
+sam-ringer,Sam Ringer,2022,research_affiliation,Ran experiments on generating evaluation questions from examples for Anthropic’s 2022 evaluation study.,red-team-2022|constitutional-2022|evals-2022
+samuel-r-bowman,Samuel R. Bowman,2022,visiting,NYU announced Sam Bowman’s 2022–23 sabbatical at Anthropic as a visiting researcher. Coauthored the red team study.,red-team-2022|constitutional-2022|evals-2022|staff-history|sabbatical
+sandipan-kundu,Sandipan Kundu,2022,research_affiliation,Worked on harmlessness scores and automated prompts for Anthropic’s 2022 Constitutional AI study.,constitutional-2022|evals-2022
+saurav-kadavath,Saurav Kadavath,2022,research_and_directory,Built evaluation infrastructure for Anthropic’s 2022 Constitutional AI project.,rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+shan-carter,Shan Carter,2022,role_or_bio,Lists a November 2022 start on the interpretability team. Credited for visualizations and the interface in the 2023 circuits study.,circuits-2023|carter
+shauna-kravec,Shauna Kravec,2022,research_and_directory,Worked on reinforcement learning infrastructure for Anthropic’s 2022 assistant research.,rlhf-2022|red-team-2022|constitutional-2022|evals-2022|staff-history
+sheer-el-showk,Sheer El-Showk,2022,research_affiliation,Anthropic’s 2022 assistant and red team papers credit this author with pretraining research and optimization.,rlhf-2022|red-team-2022|constitutional-2022|evals-2022
+stanislav-fort,Stanislav Fort,2022,role_or_bio,Credited as Stan Fort on red teaming. Announced his departure in February 2023 after a year as a research scientist.,rlhf-2022|red-team-2022|constitutional-2022|fort
+tamera-lanham,Tamera Lanham,2022,research_affiliation,The December 2022 evaluation paper lists this author among those who conducted the work at Anthropic.,constitutional-2022|evals-2022
+thomas-liao,Thomas Liao,2022,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2022-01 to 2023-01.,staff-history
+tristan-hume,Tristan Hume,2022,research_affiliation,Credited with infrastructure and research cluster work under the Anthropic affiliation in 2022.,rlhf-2022|red-team-2022|constitutional-2022|evals-2022
+aaron-begg,Aaron Begg,2023,directory_only,AI Watch lists the Anthropic role “Marketing” from 2023-05 to 2024-05.,staff-history
+adam-dix,Adam Dix,2023,directory_only,AI Watch lists the Anthropic role “Finance” from 2023-11.,staff-history
+adam-jermyn,Adam Jermyn,2023,research_and_directory,The 2023 circuits paper names him as a core contributor. AI Watch records a technical staff role from February 2023.,circuits-2023|staff-history
+adam-pearce,Adam Pearce,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-11.,staff-history
+adly-templeton,Adly Templeton,2023,research_affiliation,Core contributor to Anthropic’s 2023 circuits study. Built tools to test the effects of removing individual features.,circuits-2023
+alex-albert,Alex Albert,2023,role_or_bio,Anthropic introduced him as its new prompt engineer in August 2023.,albert-2023
+alex-silverstein,Alex Silverstein,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-01.,staff-history
+alex-tamkin,Alex Tamkin,2023,research_and_directory,Anthropic-affiliated author of the 2023 global opinions and circuits papers and lead author of the December study on discrimination.,circuits-2023|opinions-2023|decisions-2023|staff-history
+alfred-mountfield,Alfred Mountfield,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-09.,staff-history
+amanda-lipson-kelley,Amanda (Lipson) Kelley,2023,directory_only,AI Watch lists the Anthropic role “Human resources business partner” from 2023-01.,staff-history
+amirhossein-tajdini,Amirhossein Tajdini,2023,role_or_bio,Coauthored the August 2023 study on influence functions. Cornell’s alumni directory also lists Anthropic.,influence-2023|cornell
+andrew-callahan,Andrew Callahan,2023,research_affiliation,The October 2023 Constitutional AI principles study lists this author with Anthropic.,principles-2023
+angie-lal,Angie Lal,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-03.,staff-history
+ansh-radhakrishnan,Ansh Radhakrishnan,2023,research_and_directory,Lead author of a July 2023 reasoning study with Anthropic affiliation. AI Watch lists a technical staff role from March 2023.,reasoning-2023|staff-history
+anton-bakhtin,Anton Bakhtin,2023,research_affiliation,The June 2023 global opinions study lists this author with Anthropic.,opinions-2023
+anton-paquin,Anton Paquin,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-07.,staff-history
+ashley-zlatinov,Ashley Zlatinov,2023,directory_only,"AI Watch lists the Anthropic role “Public Policy Lead, Product” from 2023-10.",staff-history
+avital-balwit,Avital Balwit,2023,role_or_bio,Dates joining Anthropic to March 2023. Coauthored the October Constitutional AI principles study.,principles-2023|balwit
+ben-kuhn,Ben Kuhn,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+benoit-steiner,Benoit Steiner,2023,research_and_directory,Coauthored the August 2023 study on influence functions under Anthropic affiliation. AI Watch also lists a staff role.,staff-history|influence-2023
+brayden-mclean,Brayden McLean,2023,research_and_directory,AI Watch lists a technical product manager role from January 2023. Two Anthropic research bylines also name him that October.,circuits-2023|principles-2023|staff-history
+brendan-collins,Brendan Collins,2023,directory_only,AI Watch lists the Anthropic role “MTS” from 2023-08.,staff-history
+brett-andrus,Brett Andrus,2023,directory_only,AI Watch lists the Anthropic role “Sales” from 2023-08.,staff-history
+brian-chen,Brian Chen,2023,research_affiliation,The 2023 Anthropic circuits project credits him with building the interface for exploring model features.,circuits-2023
+brian-delahunty,Brian Delahunty,2023,directory_only,AI Watch lists the Anthropic role “Head of Engineering” from 2023-09.,staff-history
+carrie-bentley,Carrie Bentley,2023,directory_only,AI Watch lists the Anthropic role “Head of Legal Operations” from 2023-09.,staff-history
+carson-denison,Carson Denison,2023,research_affiliation,The July 2023 reasoning study explicitly places this coauthor at Anthropic.,circuits-2023|reasoning-2023
+cassandra-evraets,Cassandra Evraets,2023,research_and_directory,AI Watch lists executive recruiting and recruiting operations roles in 2023. The October principles paper uses the name Cassie Evraets.,principles-2023|staff-history
+cem-anil,Cem Anil,2023,role_or_bio,Roger Grosse identifies him as a collaborator working at Anthropic. Listed on the 2023 circuits and influence functions studies.,circuits-2023|influence-2023|visiting
+chinsin-sim,Chinsin Sim,2023,directory_only,AI Watch lists the Anthropic role “Recruiter” from 2023-11.,staff-history
+chris-oconnell,Chris O'Connell,2023,directory_only,AI Watch lists the Anthropic role “Strategic Accounts” from 2023-10.,staff-history
+christopher-chalek,Christopher Chalek,2023,directory_only,AI Watch lists the Anthropic role “Talent” from 2023-10.,staff-history
+connor-holloway,Connor Holloway,2023,directory_only,AI Watch lists the Anthropic role “Strategic Accounts” from 2023-10.,staff-history
+coyote-codornices-marin,Coyote Codornices Marin,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-11 to 2024-02.,staff-history
+daniel-rosenthal,Daniel Rosenthal,2023,directory_only,AI Watch lists the Anthropic role “Head of Strategic Partnerships” from 2023-08.,staff-history
+david-hwang,David Hwang,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+devi-borg,Devi Borg,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-01.,staff-history
+diana-jung,Diana Jung,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+dianne-na-penn,Dianne Na Penn,2023,role_or_bio,The Skip’s interview dates her technical product management role to 2023. AI Watch reports July.,penn-2026|staff-history
+diego-iaconelli,Diego Iaconelli,2023,role_or_bio,Announced accepting a technical staff role in October 2023. AI Watch dates the start to November.,iaconelli-2023|staff-history
+elizabeth-edwards-appell,Elizabeth Edwards-Appell,2023,directory_only,AI Watch lists the Anthropic role “Member of Operations Staff” from 2023-10.,staff-history
+emmanuel-ameisen,Emmanuel Ameisen,2023,role_or_bio,Announced joining the product team as a research engineer in May 2023.,ameisen-2023|staff-history
+esin-durmus,Esin Durmus,2023,research_and_directory,Lead author of the June 2023 Anthropic study on global opinions. AI Watch records a research scientist role from February.,principles-2023|reasoning-2023|opinions-2023|decisions-2023|staff-history
+ethan-forrest,Ethan Forrest,2023,directory_only,AI Watch lists the Anthropic role “Associate General Counsel” from 2023-01.,staff-history
+evan-frondorf,Evan Frondorf,2023,directory_only,"AI Watch lists the Anthropic role “Product Policy” from 2023-05 to 2023-11 and then “Partnerships, T&S” from 2023-11.",staff-history
+evan-hubinger,Evan Hubinger,2023,research_affiliation,The July 2023 reasoning study explicitly places this coauthor at Anthropic.,reasoning-2023
+everett-katigbak,Everett Katigbak,2023,directory_only,AI Watch lists the Anthropic role “Brand Creative Director” from 2023-06.,staff-history
+frances-pye,Frances Pye,2023,directory_only,AI Watch lists the Anthropic role “Product” from 2023-02.,staff-history
+graham-jackson,Graham Jackson,2023,directory_only,AI Watch lists the Anthropic role “Product / GTM” from 2023-10 to 2024-12.,staff-history
+gyula-lakatos,Gyula Lakatos,2023,directory_only,AI Watch lists the Anthropic role “Data Engineer” from 2023-01 to 2024-12.,staff-history
+hongbin-chen,Hongbin Chen,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-01.,staff-history
+isabel-larrow,Isabel Larrow,2023,directory_only,AI Watch lists the Anthropic role “Product Support” from 2023-09 to 2024-06.,staff-history
+jamie-neuwirth,Jamie Neuwirth,2023,directory_only,AI Watch lists the Anthropic role “Mid Market and Startup Sales” from 2023-09.,staff-history
+janel-thamkul,Janel Thamkul,2023,research_and_directory,Listed as deputy general counsel from February 2023 by AI Watch and as a coauthor of Anthropic’s June 2023 global opinions research.,opinions-2023|staff-history
+jason-clinton,Jason Clinton,2023,role_or_bio,Announced joining Anthropic as chief information security officer in April 2023.,clinton-2023|staff-history
+jb-boin,JB Boin,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-09.,staff-history
+jenan-wise,Jenan Wise,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-03 to 2024-10.,staff-history
+jennifer-pisansky,Jennifer Pisansky,2023,directory_only,AI Watch lists the Anthropic role “Recruiter” from 2023-05 to 2024-04.,staff-history
+joel-lewenstein,Joel Lewenstein,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-10.,staff-history
+joel-pobar,Joel Pobar,2023,directory_only,AI Watch lists the Anthropic role “Technical Staff” from 2023-10.,staff-history
+joshua-batson,Joshua Batson,2023,research_and_directory,The 2023 circuits project credits this core contributor with analyzing experimental runs and helping design metrics.,circuits-2023|staff-history
+josiah-burke,Josiah Burke,2023,research_and_directory,AI Watch lists a HIPAA security officer role from May 2023 following a consulting role. The circuits study credits Josiah E. Burke.,circuits-2023|staff-history
+juhan-bae,Juhan Bae,2023,residency_history,"Lists a February–August 2023 residency, followed by technical staff work from September 2024. Coauthored the influence functions study.",bae|visiting|influence-2023
+julia-schmaltz,Julia Schmaltz,2023,directory_only,AI Watch lists the Anthropic role “Recruiter” from 2023-05.,staff-history
+julian-williams,Julian Williams,2023,directory_only,AI Watch lists the Anthropic role “Industry Lead - Telecommunications” from 2023-10.,staff-history
+julieann-choi,Julieann Choi,2023,directory_only,AI Watch lists the Anthropic role “Head of Recruiting” from 2023-02 to 2025-01.,staff-history
+justin-spahr-summers,Justin Spahr-Summers,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-05.,staff-history
+kate-jensen,Kate Jensen,2023,directory_only,AI Watch lists the Anthropic role “Head of Sales” from 2023-08.,staff-history
+keri-warr,Keri Warr,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+kyle-turman,Kyle Turman,2023,directory_only,AI Watch lists the Anthropic role “Member of Design Staff” from 2023-09.,staff-history
+laila-rafi,Laila Rafi,2023,directory_only,AI Watch lists the Anthropic role “Benefits Specialist” from 2023-10.,staff-history
+laura-colley,Laura Colley,2023,directory_only,AI Watch lists the Anthropic role “Recruiting Coordinator” from 2023-05 to 2025-04.,staff-history
+marina-favaro,Marina Favaro,2023,directory_only,AI Watch lists the Anthropic role “Senior Policy Analyst” from 2023-01.,staff-history
+marisa-gobby,Marisa Gobby,2023,directory_only,AI Watch lists the Anthropic role “Technical Recruiter” from 2023-06.,staff-history
+meg-tong,Meg Tong,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-10.,staff-history
+mrinank-sharma,Mrinank Sharma,2023,role_or_bio,Forbes dates his Anthropic work to August 2023 and reports his departure in February 2026.,sharma-2026
+natalie-esperance,Natalie Esperance,2023,directory_only,AI Watch lists the Anthropic role “Recruiting Coordinator” from 2023-06 to 2024-08.,staff-history
+nathan-bailey,Nathan Bailey,2023,directory_only,AI Watch lists the Anthropic role “Product Manager” from 2023-03.,staff-history
+nicholas-marwell,Nicholas Marwell,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-10.,staff-history
+nicholas-turner,Nicholas Turner,2023,research_and_directory,AI Watch records a technical role from June 2023. The 2023 circuits study credits Nicholas L. Turner with analysis of neuron alignment.,circuits-2023|staff-history
+nikhil-bhargava,Nikhil Bhargava,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+orowa-sikder,Orowa Sikder,2023,research_affiliation,The June 2023 global opinions study lists this author with Anthropic.,opinions-2023
+patrick-ekeruo,Patrick Ekeruo,2023,directory_only,AI Watch lists the Anthropic role “AGC” from 2023-10.,staff-history
+paul-frederik-schubert,Paul-Frederik Schubert,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-04 to 2025-04.,staff-history
+pujaa-rajan,Pujaa Rajan,2023,directory_only,AI Watch lists the Anthropic role “Member of the Technical Staff” from 2023-04.,staff-history
+rae-phillips,Rae Phillips,2023,directory_only,AI Watch lists the Anthropic role “Recruiter” from 2023-10 to 2024-03.,staff-history
+ranell-nakayama,Ranell Nakayama,2023,directory_only,AI Watch lists the Anthropic role “Member of Operations Staff” from 2023-10.,staff-history
+rob-greenlee,Rob Greenlee,2023,directory_only,AI Watch lists the Anthropic role “GTM Partnerships” from 2023-11 to 2024-07.,staff-history
+roy-williams,Roy Williams,2023,role_or_bio,Announced joining the Anthropic systems team to work on infrastructure in May 2023.,roy-2023
+ryan-soklaski,Ryan Soklaski,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-02.,staff-history
+sally-aldous,Sally Aldous,2023,directory_only,AI Watch lists the Anthropic role “Head of Corporate Communications” from 2023-10.,staff-history
+samantha-wong,Samantha Wong,2023,directory_only,AI Watch lists the Anthropic role “Recruiting Coordinator” from 2023-05 to 2024-06.,staff-history
+sandy-banerjee,Sandy Banerjee,2023,directory_only,AI Watch lists the Anthropic role “Head of Growth & Product Marketing” from 2023-02 to 2025-05.,staff-history
+sasha-de-marigny,Sasha de Marigny,2023,role_or_bio,Announced joining to lead communications in August 2023.,staff-history|marigny
+shannon-yang,Shannon Yang,2023,research_affiliation,The October 2023 Constitutional AI principles study lists this author with Anthropic.,principles-2023
+shawn-owen,Shawn Owen,2023,directory_only,AI Watch lists the Anthropic role “Director of Physical Security” from 2023-06.,staff-history
+stephen-jung,Stephen Jung,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-08.,staff-history
+tanya-singh,Tanya Singh,2023,directory_only,AI Watch lists the Anthropic role “UK Operations Lead” from 2023-05 to 2024-05.,staff-history
+thompson-paine,Thompson Paine,2023,directory_only,AI Watch lists the Anthropic role “Product” from 2023-01.,staff-history
+tim-maxwell,Tim Maxwell,2023,research_affiliation,The July 2023 reasoning study explicitly places this coauthor at Anthropic.,circuits-2023|reasoning-2023
+tomasz-korbak,Tomasz Korbak,2023,directory_only,AI Watch lists the Anthropic role “Member of Technical Staff” from 2023-09 to 2024-04.,staff-history
+trenton-bricken,Trenton Bricken,2023,research_affiliation,The 2023 Anthropic circuits team names him as a core contributor who introduced sparse autoencoders to this project.,circuits-2023
+venkatesa-chandrasekaran,Venkatesa Chandrasekaran,2023,research_affiliation,The July 2023 reasoning study explicitly places this coauthor at Anthropic.,reasoning-2023
+vinay-rao,Vinay Rao,2023,directory_only,AI Watch lists the Anthropic role “Head of Safeguards” from 2023-09 to 2025-04.,staff-history
+vu-bui,Vu Bui,2023,directory_only,AI Watch lists the Anthropic role “Head of Strategic Finance & Investor Relations” from 2023-09.,staff-history
+yifan-wu,Yifan Wu,2023,research_affiliation,The October 2023 circuits paper lists this author with the Anthropic affiliation.,circuits-2023
+zack-witten,Zack Witten,2023,directory_only,AI Watch lists the Anthropic role “Prompt Engineer and Librarian” from 2023-07.,staff-history
+zubair-jandali,Zubair Jandali,2023,directory_only,AI Watch lists the Anthropic role “Enterprise Sales” from 2023-05.,staff-history

@@ -1,0 +1,6 @@
+id,illustration,strike_us_cents,minimum_units_over_100m,source_ids
+stock,Shares at the $83 offer price,0,1204820,ipo
+options-2023,"Options outstanding at year-end 2023, weighted average strike",52,1212416,ipo
+grants-2024,"2024 option grants, weighted average strike",130,1223991,ipo
+grants-2025,"2025 option grants, weighted average strike",372,1261353,ipo
+grants-2026,"January–September 2026 option grants, weighted average strike",2243,1650983,ipo

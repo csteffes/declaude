@@ -1,0 +1,20 @@
+id,name,claim,status,reason,source_ids
+raison,Raison,Series C,indirect,Reports investing $1.5M in June 2023 through partners. Counting it separately could duplicate another check.,raison
+qualcomm-ventures,Qualcomm Ventures,Series A,outside_cutoff,Qualcomm reports a Christmas 2023 decision and a January 2024 Series D closing. This outweighs the Series A database listing.,qualcomm|database-a
+greylock,Greylock,2021,outside_cutoff,The firm dates its first partnership to Series F.,greylock|seedlist
+west-quad,West Quad Ventures,Series B,outside_cutoff,The general partner describes investing since Series D. The earlier database attribution remains unsupported.,database-b|west-quad|ipo
+kevin-rose,Kevin Rose,2022,timing_unverified,Own portfolio confirms Anthropic. Only a directory supplied the early year.,rose|seedlist
+sahin-boydas,Sahin Boydas,Early,timing_unverified,Describes investing early without a verifiable round or date.,boydas
+sv-angel,SV Angel,Early,timing_unverified,Bloomberg confirms an investment. Directories disagree on a 2021 or Series C entry. Seek first-party timing.,seedlist|database-c|crunchbase-c|sv-bloomberg
+samsung-catalyst-fund,Samsung Catalyst Fund,Series A,directory_only,Seek confirmation of the round and the investment vehicle.,database-a
+dnx-ventures,DNX Ventures,Series A,directory_only,Seek confirmation of the round and the investment vehicle.,database-a
+augurey-ventures,Augurey Ventures,Series A,directory_only,Seek confirmation of the round and the investment vehicle.,database-a
+rolls-chain-capital,Rolls Chain Capital,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+cold-start-ventures,Cold Start Ventures,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+dragon-capital,Dragon Capital,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+inertia-ventures,Inertia Ventures,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+cedar-springs-capital-llc,Cedar Springs Capital LLC,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+edelweiss-capital,Edelweiss Capital,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+gg-1978,GG 1978,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+next-level-ventures,Next Level Ventures,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+pario-ventures,Pario Ventures,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c

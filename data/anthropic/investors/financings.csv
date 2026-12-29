@@ -1,0 +1,8 @@
+event_id,event,date,date_basis,headline_usd,notes,source_ids
+a,Series A,2021-05-28,announcement,124000000,Anthropic names five backers and says others participated. Two angels describe backing the first round and Skaala separately confirms participating.,series-a|hogarth|midha|skaala
+b,Series B,2022-04-29,announcement,580000000,"Six participants named by Anthropic. The $500M agreement signed in 2021 converted on May 13, 2022. Count the capital once.",series-b|clifton
+google-equity,Google initial investment,2022,year,,Tom Brown dates Google investment to 2022. February 2023 reports differ between roughly $300M and almost $400M.,brown|google-ft|google-bloomberg
+c,Series C,2023-05-23,announcement,450000000,"Headline amount. The final prospectus separately records $445,337,400 of preferred sales from March to June plus a $1M SAFE conversion. Use the disclosure relevant to the question.",series-c|ipo
+sk-aug,SK Telecom minority investment,2023-08,month,100000000,Separate from the venture arm’s earlier investment.,skt|skt-filing
+amazon-notes,Amazon convertible notes,2023-09-25,announcement,4000000000,Agreement ceiling. Amazon invested $1.25B in Q3 2023 and $2.75B in Q1 2024.,amazon|amazon-filing|ipo
+google-notes,Google convertible notes,2023-09,agreement_month,2000000000,"Agreement ceiling. Google invested $500M in September 2023, $750M in September 2024 and $750M in September 2025.",ipo

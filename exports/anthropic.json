@@ -1,0 +1,1751 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "as_of": "2026-12-29",
+    "early_investor_cutoff": "2023-12-31",
+    "currency": "USD",
+    "company": "Anthropic, PBC",
+    "coverage": "Public sources for the first three funding rounds and other investments through 2023. Historical participation does not establish current ownership.",
+    "employee_measures": {
+      "ipo_sales": "Class A shares sold in the offering. Gross proceeds and estimated proceeds after underwriting exclude taxes and cost basis.",
+      "equity_at_ipo": "Pro forma beneficial shares after the offering at the IPO price. Includes qualifying options and RSUs. Ignores exercise costs, taxes and restrictions.",
+      "cohort_estimates": "Third-party estimates of people with at least $100M in equity. These groups overlap and do not identify individuals."
+    }
+  },
+  "investors": {
+    "financings": [
+      {
+        "event_id": "a",
+        "event": "Series A",
+        "date": "2021-05-28",
+        "date_basis": "announcement",
+        "headline_usd": 124000000,
+        "notes": "Anthropic names five backers and says others participated. Two angels describe backing the first round and Skaala separately confirms participating.",
+        "source_ids": [
+          "series-a",
+          "hogarth",
+          "midha",
+          "skaala"
+        ]
+      },
+      {
+        "event_id": "b",
+        "event": "Series B",
+        "date": "2022-04-29",
+        "date_basis": "announcement",
+        "headline_usd": 580000000,
+        "notes": "Six participants named by Anthropic. The $500M agreement signed in 2021 converted on May 13, 2022. Count the capital once.",
+        "source_ids": [
+          "series-b",
+          "clifton"
+        ]
+      },
+      {
+        "event_id": "google-equity",
+        "event": "Google initial investment",
+        "date": "2022",
+        "date_basis": "year",
+        "headline_usd": null,
+        "notes": "Tom Brown dates Google investment to 2022. February 2023 reports differ between roughly $300M and almost $400M.",
+        "source_ids": [
+          "brown",
+          "google-ft",
+          "google-bloomberg"
+        ]
+      },
+      {
+        "event_id": "c",
+        "event": "Series C",
+        "date": "2023-05-23",
+        "date_basis": "announcement",
+        "headline_usd": 450000000,
+        "notes": "Headline amount. The final prospectus separately records $445,337,400 of preferred sales from March to June plus a $1M SAFE conversion. Use the disclosure relevant to the question.",
+        "source_ids": [
+          "series-c",
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "sk-aug",
+        "event": "SK Telecom minority investment",
+        "date": "2023-08",
+        "date_basis": "month",
+        "headline_usd": 100000000,
+        "notes": "Separate from the venture arm’s earlier investment.",
+        "source_ids": [
+          "skt",
+          "skt-filing"
+        ]
+      },
+      {
+        "event_id": "amazon-notes",
+        "event": "Amazon convertible notes",
+        "date": "2023-09-25",
+        "date_basis": "announcement",
+        "headline_usd": 4000000000,
+        "notes": "Agreement ceiling. Amazon invested $1.25B in Q3 2023 and $2.75B in Q1 2024.",
+        "source_ids": [
+          "amazon",
+          "amazon-filing",
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "google-notes",
+        "event": "Google convertible notes",
+        "date": "2023-09",
+        "date_basis": "agreement_month",
+        "headline_usd": 2000000000,
+        "notes": "Agreement ceiling. Google invested $500M in September 2023, $750M in September 2024 and $750M in September 2025.",
+        "source_ids": [
+          "ipo"
+        ]
+      }
+    ],
+    "participation": [
+      {
+        "investor_id": "jaan-tallinn",
+        "name": "Jaan Tallinn",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "lead",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Also participated in Series B. See Metaplanet in the related parties table.",
+        "source_ids": [
+          "series-a",
+          "series-b"
+        ]
+      },
+      {
+        "investor_id": "james-mcclave",
+        "name": "James McClave",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The Series A release uses James and the Series B release uses Jim.",
+        "source_ids": [
+          "series-a",
+          "series-b",
+          "database-b"
+        ]
+      },
+      {
+        "investor_id": "dustin-moskovitz",
+        "name": "Dustin Moskovitz",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Described the investment as shared with Cari Tuna. They transferred their position to a nonprofit in 2025.",
+        "source_ids": [
+          "series-a",
+          "tuna"
+        ]
+      },
+      {
+        "investor_id": "cerr",
+        "name": "Center for Emerging Risk Research",
+        "type": "nonprofit",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Swiss association, also known as CERR, Polaris Ventures and Macroscopic Ventures.",
+        "source_ids": [
+          "series-a",
+          "registry",
+          "macroscopic"
+        ]
+      },
+      {
+        "investor_id": "eric-schmidt",
+        "name": "Eric Schmidt",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Personal attribution in the Series A announcement. Hillspire appears separately as a related family office.",
+        "source_ids": [
+          "series-a",
+          "hillspire"
+        ]
+      },
+      {
+        "investor_id": "ian-hogarth",
+        "name": "Ian Hogarth",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "inferred",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Describes his first-round angel investment. His UK government disclosure confirms divestment.",
+        "source_ids": [
+          "hogarth",
+          "divestment",
+          "series-a"
+        ]
+      },
+      {
+        "investor_id": "anjney-midha",
+        "name": "Anjney Midha",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "inferred",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Anj Midha identifies his 2021 founding-round investment. Mapped to the first announced round.",
+        "source_ids": [
+          "midha",
+          "newcomer",
+          "series-a",
+          "anjney"
+        ]
+      },
+      {
+        "investor_id": "skaala",
+        "name": "Skaala Investments OÜ",
+        "type": "investment_firm",
+        "event_id": "a",
+        "event_basis": "identified",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "reported",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Investment head confirms Series A. Taavet Hinrikus and Sten Tamkivi invested together through Skaala.",
+        "source_ids": [
+          "skaala",
+          "skaala-team",
+          "skaala-filing",
+          "taavet"
+        ]
+      },
+      {
+        "investor_id": "demis-hassabis",
+        "name": "Demis Hassabis",
+        "type": "individual",
+        "event_id": "a",
+        "event_basis": "tentative",
+        "year": 2021,
+        "role": "participant",
+        "evidence": "reported",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Press reports an early personal angel investment. Dealroom alone dates it to Series A, so the precise round is tentative. Separate from Google.",
+        "source_ids": [
+          "hassabis",
+          "dealroom"
+        ]
+      },
+      {
+        "investor_id": "sam-bankman-fried",
+        "name": "Sam Bankman-Fried",
+        "type": "individual",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "lead",
+        "evidence": "issuer",
+        "amount_usd": 500000000,
+        "amount_basis": "vehicle",
+        "notes": "Announced lead. The amount belongs to the Clifton Bay vehicle, formerly Alameda Research Ventures. The estate sold its remaining position in 2024.",
+        "source_ids": [
+          "series-b",
+          "clifton",
+          "ftx-sale",
+          "series-b-checks"
+        ]
+      },
+      {
+        "investor_id": "caroline-ellison",
+        "name": "Caroline Ellison",
+        "type": "individual",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": 10000000,
+        "amount_basis": "reported",
+        "notes": "Shares later forfeited and sold by the US government.",
+        "source_ids": [
+          "series-b",
+          "series-b-checks",
+          "forfeiture"
+        ]
+      },
+      {
+        "investor_id": "james-mcclave",
+        "name": "James McClave",
+        "type": "individual",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Named as Jim McClave.",
+        "source_ids": [
+          "series-b",
+          "series-a",
+          "database-b"
+        ]
+      },
+      {
+        "investor_id": "nishad-singh",
+        "name": "Nishad Singh",
+        "type": "individual",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": 40000000,
+        "amount_basis": "reported",
+        "notes": "Shares later forfeited and sold by the US government.",
+        "source_ids": [
+          "series-b",
+          "series-b-checks",
+          "forfeiture"
+        ]
+      },
+      {
+        "investor_id": "jaan-tallinn",
+        "name": "Jaan Tallinn",
+        "type": "individual",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Returning Series A lead.",
+        "source_ids": [
+          "series-b",
+          "series-a"
+        ]
+      },
+      {
+        "investor_id": "cerr",
+        "name": "Center for Emerging Risk Research",
+        "type": "nonprofit",
+        "event_id": "b",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Returning Series A investor.",
+        "source_ids": [
+          "series-b",
+          "series-a",
+          "macroscopic"
+        ]
+      },
+      {
+        "investor_id": "google",
+        "name": "Google",
+        "type": "corporate",
+        "event_id": "google-equity",
+        "event_basis": "identified",
+        "year": 2022,
+        "role": "strategic",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Investment predates the cloud partnership announcement. Initial amount disputed.",
+        "source_ids": [
+          "brown",
+          "google-ft",
+          "google-bloomberg"
+        ]
+      },
+      {
+        "investor_id": "spark-capital",
+        "name": "Spark Capital",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "lead",
+        "evidence": "issuer",
+        "amount_usd": 74999991,
+        "amount_basis": "disclosed",
+        "notes": "Combined price for 6,680,859 Series C-1 shares purchased through two funds. See Equity Financings in the prospectus.",
+        "source_ids": [
+          "series-c",
+          "ipo"
+        ]
+      },
+      {
+        "investor_id": "google",
+        "name": "Google",
+        "type": "corporate",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Separately named by Anthropic as a participant in the Series C.",
+        "source_ids": [
+          "series-c"
+        ]
+      },
+      {
+        "investor_id": "salesforce-ventures",
+        "name": "Salesforce Ventures",
+        "type": "corporate_venture",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": 50000000,
+        "amount_basis": "disclosed",
+        "notes": "The fund dates its first investment to March 2023.",
+        "source_ids": [
+          "series-c",
+          "salesforce"
+        ]
+      },
+      {
+        "investor_id": "sound-ventures",
+        "name": "Sound Ventures",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": 35000000,
+        "amount_basis": "reported",
+        "notes": "Newcomer reports the investment amount.",
+        "source_ids": [
+          "series-c",
+          "newcomer"
+        ]
+      },
+      {
+        "investor_id": "zoom-ventures",
+        "name": "Zoom Ventures",
+        "type": "corporate_venture",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "issuer",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Named by Anthropic.",
+        "source_ids": [
+          "series-c"
+        ]
+      },
+      {
+        "investor_id": "menlo-ventures",
+        "name": "Menlo Ventures",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": 10000000,
+        "amount_basis": "reported_approx",
+        "notes": "Menlo confirms the round. Newcomer estimates the amount.",
+        "source_ids": [
+          "menlo",
+          "newcomer"
+        ]
+      },
+      {
+        "investor_id": "factorial-funds",
+        "name": "Factorial Funds",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "reported",
+        "amount_usd": 50000000,
+        "amount_basis": "reported_approx",
+        "notes": "Newcomer reports both the round and approximate check size.",
+        "source_ids": [
+          "newcomer"
+        ]
+      },
+      {
+        "investor_id": "sktvc",
+        "name": "SK Telecom Venture Capital",
+        "type": "corporate_venture",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "SK Telecom identifies its venture arm in English and the May round in Korean.",
+        "source_ids": [
+          "skt",
+          "skt-kr"
+        ]
+      },
+      {
+        "investor_id": "xtx-ventures",
+        "name": "XTX Ventures",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": 10000000,
+        "amount_basis": "reported",
+        "notes": "Fund posted about the raise. The Telegraph attributes the investment to Alex Gerko through his venture fund.",
+        "source_ids": [
+          "xtx",
+          "gerko"
+        ]
+      },
+      {
+        "investor_id": "firestreak",
+        "name": "Firestreak Ventures",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Walter Kortschak says Firestreak started at Series C.",
+        "source_ids": [
+          "firestreak"
+        ]
+      },
+      {
+        "investor_id": "seven-rivers",
+        "name": "Seven Rivers Capital",
+        "type": "investment_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Portfolio identifies the May Spark-led round and marks the investment exited.",
+        "source_ids": [
+          "seven-rivers",
+          "series-c"
+        ]
+      },
+      {
+        "investor_id": "hof-capital",
+        "name": "HOF Capital",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "inferred",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The firm describes the first VC-led round in early 2023. Series C assignment follows the timing and lead.",
+        "source_ids": [
+          "hof",
+          "newcomer",
+          "series-c"
+        ]
+      },
+      {
+        "investor_id": "david-weisburd",
+        "name": "David Weisburd",
+        "type": "individual",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Reports investing in Series C. Legal vehicle unspecified.",
+        "source_ids": [
+          "weisburd"
+        ]
+      },
+      {
+        "investor_id": "sk-telecom",
+        "name": "SK Telecom",
+        "type": "corporate",
+        "event_id": "sk-aug",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "strategic",
+        "evidence": "filing",
+        "amount_usd": 100000000,
+        "amount_basis": "disclosed",
+        "notes": "August 2023 minority equity acquisition.",
+        "source_ids": [
+          "skt-filing",
+          "skt"
+        ]
+      },
+      {
+        "investor_id": "amazon",
+        "name": "Amazon",
+        "type": "corporate",
+        "event_id": "amazon-notes",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "strategic",
+        "evidence": "issuer",
+        "amount_usd": 1250000000,
+        "amount_basis": "initial_tranche",
+        "notes": "First tranche through Amazon Web Services. See the financing table for the full commitment.",
+        "source_ids": [
+          "amazon",
+          "amazon-filing",
+          "ipo"
+        ]
+      },
+      {
+        "investor_id": "google",
+        "name": "Google",
+        "type": "corporate",
+        "event_id": "google-notes",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "strategic",
+        "evidence": "filing",
+        "amount_usd": 500000000,
+        "amount_basis": "initial_tranche",
+        "notes": "First tranche through Google LLC. See Google 2023 NPA in the prospectus.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "investor_id": "buckhill-capital",
+        "name": "Buckhill Capital LP",
+        "type": "investment_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Announced by June 27. The announcement does not identify a round.",
+        "source_ids": [
+          "buckhill"
+        ]
+      },
+      {
+        "investor_id": "sap",
+        "name": "SAP SE",
+        "type": "corporate",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "strategic",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Announced July 18. The $1B figure in the announcement refers to a separate Sapphire Ventures commitment.",
+        "source_ids": [
+          "sap"
+        ]
+      },
+      {
+        "investor_id": "wikus",
+        "name": "Wikus Ventures",
+        "type": "venture_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "In March 2024 the firm dated its investment to roughly a year earlier.",
+        "source_ids": [
+          "wikus"
+        ]
+      },
+      {
+        "investor_id": "acapital",
+        "name": "A.Capital Ventures",
+        "type": "venture_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Portfolio entry dated October 29. Exact investment date unknown.",
+        "source_ids": [
+          "acapital"
+        ]
+      },
+      {
+        "investor_id": "pioneer",
+        "name": "Pioneer Fund",
+        "type": "venture_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Managing partner Tim Suzman describes a 2023 investment. Legal vehicle unspecified.",
+        "source_ids": [
+          "pioneer",
+          "database-c"
+        ]
+      },
+      {
+        "investor_id": "ics",
+        "name": "ICS",
+        "type": "investment_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Announced a secondary exit on November 30 after roughly six months.",
+        "source_ids": [
+          "ics"
+        ]
+      },
+      {
+        "investor_id": "faris-lodin",
+        "name": "Faris Lodin",
+        "type": "individual",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Reports a 2023 investment. Legal vehicle unspecified.",
+        "source_ids": [
+          "lodin"
+        ]
+      }
+    ],
+    "related_parties": [
+      {
+        "id": "metaplanet",
+        "name": "Metaplanet Holdings OÜ",
+        "type": "investment_firm",
+        "investor_id": "jaan-tallinn",
+        "relationship": "related_vehicle",
+        "notes": "Tallinn founded Metaplanet, whose portfolio lists Anthropic in 2021. Dealroom lists both A and B. No separate check assumed.",
+        "source_ids": [
+          "metaplanet",
+          "tallinn",
+          "dealroom"
+        ]
+      },
+      {
+        "id": "hillspire",
+        "name": "Hillspire",
+        "type": "family_office",
+        "investor_id": "eric-schmidt",
+        "relationship": "related_vehicle",
+        "notes": "CNBC includes Anthropic in the family office’s investment history. The date and exact holding entity for Schmidt’s A investment remain unclear.",
+        "source_ids": [
+          "hillspire",
+          "series-a"
+        ]
+      },
+      {
+        "id": "cari-tuna",
+        "name": "Cari Tuna",
+        "type": "individual",
+        "investor_id": "dustin-moskovitz",
+        "relationship": "joint_backer",
+        "notes": "Moskovitz described investing jointly. Anthropic names Moskovitz alone for this position.",
+        "source_ids": [
+          "tuna",
+          "series-a"
+        ]
+      },
+      {
+        "id": "taavet-hinrikus",
+        "name": "Taavet Hinrikus",
+        "type": "individual",
+        "investor_id": "skaala",
+        "relationship": "via_firm",
+        "notes": "Joint backing through Skaala.",
+        "source_ids": [
+          "skaala-team",
+          "taavet"
+        ]
+      },
+      {
+        "id": "sten-tamkivi",
+        "name": "Sten Tamkivi",
+        "type": "individual",
+        "investor_id": "skaala",
+        "relationship": "via_firm",
+        "notes": "Joint backing through Skaala.",
+        "source_ids": [
+          "skaala-team",
+          "taavet"
+        ]
+      },
+      {
+        "id": "clifton-bay",
+        "name": "Clifton Bay Investments LLC",
+        "type": "investment_vehicle",
+        "investor_id": "sam-bankman-fried",
+        "relationship": "legal_holder",
+        "notes": "Formerly Alameda Research Ventures LLC. The FTX debtors identify a $500M modified SAFE on October 5, 2021, converted to 44,539,240 pre-split Series B shares on May 13, 2022.",
+        "source_ids": [
+          "clifton",
+          "series-b",
+          "series-b-checks"
+        ]
+      },
+      {
+        "id": "spark-founders-iv",
+        "name": "Spark Capital Growth Founders’ Fund IV, L.P.",
+        "type": "fund",
+        "investor_id": "spark-capital",
+        "relationship": "purchasing_fund",
+        "notes": "One of two Series C-1 purchasing funds. No split of the combined amount assumed.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "spark-growth-iv",
+        "name": "Spark Capital Growth Fund IV, L.P.",
+        "type": "fund",
+        "investor_id": "spark-capital",
+        "relationship": "purchasing_fund",
+        "notes": "One of two Series C-1 purchasing funds. No split of the combined amount assumed.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "alex-gerko",
+        "name": "Alex Gerko",
+        "type": "individual",
+        "investor_id": "xtx-ventures",
+        "relationship": "via_firm",
+        "notes": "The Telegraph attributes the 2023 investment to Gerko via his venture fund.",
+        "source_ids": [
+          "gerko",
+          "xtx"
+        ]
+      },
+      {
+        "id": "aws",
+        "name": "Amazon Web Services, Inc.",
+        "type": "subsidiary",
+        "investor_id": "amazon",
+        "relationship": "note_purchaser",
+        "notes": "Anthropic identifies AWS as Amazon’s counterparty entity for the note agreement.",
+        "source_ids": [
+          "ipo",
+          "amazon-filing"
+        ]
+      },
+      {
+        "id": "google-llc",
+        "name": "Google LLC",
+        "type": "subsidiary",
+        "investor_id": "google",
+        "relationship": "note_purchaser",
+        "notes": "Legal entity for the September 2023 note agreement.",
+        "source_ids": [
+          "ipo"
+        ]
+      }
+    ]
+  },
+  "cofounders": [
+    {
+      "person_id": "dario-amodei",
+      "name": "Dario Amodei",
+      "also_known_as": null,
+      "role": "Chief Executive Officer and director",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "daniela-amodei",
+      "name": "Daniela Amodei",
+      "also_known_as": null,
+      "role": "President and board chair",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "tom-brown",
+      "name": "Tom Brown",
+      "also_known_as": null,
+      "role": "Chief Compute Officer",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "jack-clark",
+      "name": "Jack Clark",
+      "also_known_as": null,
+      "role": "Head of Public Benefit",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "jared-kaplan",
+      "name": "Jared Kaplan",
+      "also_known_as": null,
+      "role": "Chief Science Officer",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "sam-mccandlish",
+      "name": "Sam McCandlish",
+      "also_known_as": null,
+      "role": "Chief Architect",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "christopher-olah",
+      "name": "Christopher Olah",
+      "also_known_as": "Chris Olah",
+      "role": "Interpretability Research Lead",
+      "founder_llc_at_ipo": true,
+      "basis": "Named in the prospectus founder group.",
+      "source_ids": [
+        "ipo",
+        "leaders"
+      ]
+    },
+    {
+      "person_id": "benjamin-mann",
+      "name": "Benjamin Mann",
+      "also_known_as": "Ben Mann",
+      "role": "Anthropic Labs",
+      "founder_llc_at_ipo": false,
+      "basis": "Called a co-founder by Anthropic. The prospectus explains his separate status in Our Co-Founders, footnote 19.",
+      "source_ids": [
+        "singapore",
+        "ipo",
+        "labs"
+      ]
+    }
+  ],
+  "employees": {
+    "offering": {
+      "company": "Anthropic, PBC",
+      "ticker": "ANT",
+      "exchange": "Nasdaq",
+      "pricing_date": "2026-11-18",
+      "first_trading_date": "2026-11-19",
+      "closing_date": "2026-11-20",
+      "price_usd": 83,
+      "total_ipo_shares": 1127000000,
+      "issuer_shares": 1103351354,
+      "selling_stockholder_shares": 23648646,
+      "threshold_usd": 100000000,
+      "beneficial_ownership_as_of": "2026-09-30",
+      "source_ids": [
+        "ipo",
+        "close"
+      ],
+      "selling_stockholder_proceeds_before_expenses_usd": 1949565525,
+      "pricing_basis": "Gross at the offer price. Seller proceeds before expenses reflect the underwriting discount. Cost basis and personal taxes are unknown."
+    },
+    "ipo_sales": [
+      {
+        "person_id": "dario-amodei",
+        "name": "Dario Amodei",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_close_and_form4",
+        "source_ids": [
+          "ipo",
+          "close",
+          "dario-sale"
+        ]
+      },
+      {
+        "person_id": "daniela-amodei",
+        "name": "Daniela Amodei",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_close_and_form4",
+        "source_ids": [
+          "ipo",
+          "close",
+          "daniela-sale"
+        ]
+      },
+      {
+        "person_id": "tom-brown",
+        "name": "Tom Brown",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_and_close",
+        "source_ids": [
+          "ipo",
+          "close"
+        ]
+      },
+      {
+        "person_id": "jack-clark",
+        "name": "Jack Clark",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_and_close",
+        "source_ids": [
+          "ipo",
+          "close"
+        ]
+      },
+      {
+        "person_id": "jared-kaplan",
+        "name": "Jared Kaplan",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_and_close",
+        "source_ids": [
+          "ipo",
+          "close"
+        ]
+      },
+      {
+        "person_id": "sam-mccandlish",
+        "name": "Sam McCandlish",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_and_close",
+        "source_ids": [
+          "ipo",
+          "close"
+        ]
+      },
+      {
+        "person_id": "christopher-olah",
+        "name": "Christopher Olah",
+        "shares_sold": 3378378,
+        "price_usd": 83,
+        "gross_proceeds_usd": 280405374,
+        "estimated_after_underwriting_usd": 278509361,
+        "evidence": "allocation_and_close",
+        "source_ids": [
+          "ipo",
+          "close"
+        ]
+      }
+    ],
+    "equity_at_ipo": [
+      {
+        "person_id": "dario-amodei",
+        "name": "Dario Amodei",
+        "record_or_trust_shares": 237813080,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 240637980,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 237259602,
+        "gross_reference_value_usd": 19692546966,
+        "notes": "Excludes 4,621,120 shares subject only to voting proxies.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "daniela-amodei",
+        "name": "Daniela Amodei",
+        "record_or_trust_shares": 238319540,
+        "option_shares": 2315950,
+        "rsu_shares": 773450,
+        "class_a_before": 241408940,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 238030562,
+        "gross_reference_value_usd": 19756536646,
+        "notes": "Includes 130,550 options and 133,950 RSUs attributed to her spouse.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "tom-brown",
+        "name": "Tom Brown",
+        "record_or_trust_shares": 241348140,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 244173040,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 240794662,
+        "gross_reference_value_usd": 19985956946,
+        "notes": "Includes shares held directly or through trusts.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "jack-clark",
+        "name": "Jack Clark",
+        "record_or_trust_shares": 239446940,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 242271840,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 238893462,
+        "gross_reference_value_usd": 19828157346,
+        "notes": "Includes shares held directly or through a trust.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "jared-kaplan",
+        "name": "Jared Kaplan",
+        "record_or_trust_shares": 239526270,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 242351170,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 238972792,
+        "gross_reference_value_usd": 19834741736,
+        "notes": "Includes shares held directly or through trusts with shared control.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "sam-mccandlish",
+        "name": "Sam McCandlish",
+        "record_or_trust_shares": 240558950,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 243383850,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 240005472,
+        "gross_reference_value_usd": 19920454176,
+        "notes": "Shares held by trusts with shared control.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "christopher-olah",
+        "name": "Christopher Olah",
+        "record_or_trust_shares": 240057520,
+        "option_shares": 2185400,
+        "rsu_shares": 639500,
+        "class_a_before": 242882420,
+        "ipo_shares_sold": 3378378,
+        "class_a_after": 239504042,
+        "gross_reference_value_usd": 19878835486,
+        "notes": "Shares held of record directly.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "krishna-rao",
+        "name": "Krishna Rao",
+        "record_or_trust_shares": 153960,
+        "option_shares": 9343940,
+        "rsu_shares": 0,
+        "class_a_before": 9497900,
+        "ipo_shares_sold": 0,
+        "class_a_after": 9497900,
+        "gross_reference_value_usd": 788325700,
+        "notes": "CFO. Includes 1,500,000 options held through a trust. No IPO sale. A separate November 27 Form 4 transaction covers 830,000 shares sold after the IPO.",
+        "source_ids": [
+          "ipo",
+          "s8",
+          "reuters-values",
+          "rao-sale"
+        ]
+      }
+    ],
+    "cohort_estimates": [
+      {
+        "id": "cnbc-investors",
+        "population": "Early employees excluding founders",
+        "people": 400,
+        "qualifier": "at_least",
+        "threshold_usd": 100000000,
+        "metric": "estimated_equity_at_least",
+        "notes": "CNBC cites investors using the $83 IPO price. No list of individuals.",
+        "source_ids": [
+          "cnbc"
+        ]
+      },
+      {
+        "id": "hill-model",
+        "population": "Non-founder employees",
+        "people": 598,
+        "qualifier": "estimate",
+        "threshold_usd": 100000000,
+        "metric": "estimated_equity_at_least",
+        "notes": "Hill model reported by Reuters. Reuters could not independently verify it. No list of individuals.",
+        "source_ids": [
+          "reuters-hill"
+        ]
+      }
+    ],
+    "threshold_scenarios": [
+      {
+        "id": "stock",
+        "illustration": "Shares at the $83 offer price",
+        "strike_us_cents": 0,
+        "minimum_units_over_100m": 1204820,
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "options-2023",
+        "illustration": "Options outstanding at year-end 2023, weighted average strike",
+        "strike_us_cents": 52,
+        "minimum_units_over_100m": 1212416,
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "grants-2024",
+        "illustration": "2024 option grants, weighted average strike",
+        "strike_us_cents": 130,
+        "minimum_units_over_100m": 1223991,
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "grants-2025",
+        "illustration": "2025 option grants, weighted average strike",
+        "strike_us_cents": 372,
+        "minimum_units_over_100m": 1261353,
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "grants-2026",
+        "illustration": "January–September 2026 option grants, weighted average strike",
+        "strike_us_cents": 2243,
+        "minimum_units_over_100m": 1650983,
+        "source_ids": [
+          "ipo"
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "acapital": {
+      "id": "acapital",
+      "publisher": "A.Capital",
+      "title": "Anthropic portfolio entry",
+      "date": "2023-10-29",
+      "url": "https://acapital.com/portfolio/anthropic"
+    },
+    "amazon": {
+      "id": "amazon",
+      "publisher": "Anthropic",
+      "title": "Expanding access to safer AI with Amazon",
+      "date": "2023-09-25",
+      "url": "https://www.anthropic.com/news/anthropic-amazon"
+    },
+    "amazon-filing": {
+      "id": "amazon-filing",
+      "publisher": "Amazon / SEC",
+      "title": "Q1 2024 Form 10-Q, Financial Instruments, Non-Marketable Investments",
+      "date": "2024-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000083/R9.htm"
+    },
+    "anjney": {
+      "id": "anjney",
+      "publisher": "Andreessen Horowitz",
+      "title": "Anjney Midha biography and angel portfolio",
+      "date": null,
+      "url": "https://a16z.com/author/anjney-midha/"
+    },
+    "brown": {
+      "id": "brown",
+      "publisher": "Tom Brown / US District Court for DC",
+      "title": "Declaration in US v. Google, docket 1165-2, paragraph 11",
+      "date": "2025-02-14",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1165.2.pdf"
+    },
+    "buckhill": {
+      "id": "buckhill",
+      "publisher": "Buckhill Capital",
+      "title": "Buckhill Capital invests in Anthropic",
+      "date": "2023-06-27",
+      "url": "https://www.buckhillcapital.com/buckhill-capital-invests-in-anthropic-to-advance-safety-in-artificial-intelligence-advancements/"
+    },
+    "clifton": {
+      "id": "clifton",
+      "publisher": "FTX Trading et al. / Delaware Bankruptcy Court",
+      "title": "Motion to sell Anthropic equity, docket 6952, paragraph 4",
+      "date": "2024-02-02",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.6952.0.pdf"
+    },
+    "close": {
+      "id": "close",
+      "publisher": "Anthropic",
+      "title": "IPO close and concurrent private placement",
+      "date": "2026-11-20",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    "cnbc": {
+      "id": "cnbc",
+      "publisher": "CNBC",
+      "title": "Anthropic IPO will create thousands of multimillionaire employees",
+      "date": "2026-11-19",
+      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-could-create-thousands-of-multimillionaire-employees.html"
+    },
+    "daniela-sale": {
+      "id": "daniela-sale",
+      "publisher": "Daniela Amodei / SEC",
+      "title": "Form 4, Table I, code S",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/0002158120-26-000003.txt"
+    },
+    "dario-sale": {
+      "id": "dario-sale",
+      "publisher": "Dario Amodei / SEC",
+      "title": "Form 4, Table I, code S",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/0002157947-26-000004.txt"
+    },
+    "database-b": {
+      "id": "database-b",
+      "publisher": "Crunchbase",
+      "title": "Series B investor database entry",
+      "date": null,
+      "url": "https://www.crunchbase.com/funding_round/anthropic-series-b--cbef655b"
+    },
+    "database-c": {
+      "id": "database-c",
+      "publisher": "FSOME",
+      "title": "Series C investor database entry",
+      "date": null,
+      "url": "https://fsome.com/funding/anthropic-series-c-6472975"
+    },
+    "dealroom": {
+      "id": "dealroom",
+      "publisher": "Dealroom",
+      "title": "Anthropic funding history, May 2021 and April 2022 entries",
+      "date": null,
+      "url": "https://app.dealroom.co/companies/anthropic1"
+    },
+    "divestment": {
+      "id": "divestment",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "title": "Ian Hogarth’s declared outside interests, section 3.1 (updated)",
+      "date": "2025-02-24",
+      "url": "https://www.gov.uk/government/publications/ian-hogarths-declared-outside-interests/ian-hogarths-declared-outside-interests"
+    },
+    "firestreak": {
+      "id": "firestreak",
+      "publisher": "Walter Kortschak",
+      "title": "Firestreak Ventures and the Series C",
+      "date": "2026-11-19",
+      "url": "https://www.linkedin.com/posts/wkortschak_congrats-to-dario-and-the-entire-team-at-activity-7529303157173071872-2Ev-"
+    },
+    "forfeiture": {
+      "id": "forfeiture",
+      "publisher": "Business Insider",
+      "title": "Government sale of the forfeited Anthropic shares",
+      "date": "2026-10-27",
+      "url": "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10"
+    },
+    "ftx-sale": {
+      "id": "ftx-sale",
+      "publisher": "The Block",
+      "title": "FTX offloads remaining Anthropic shares",
+      "date": "2024-06-01",
+      "url": "https://www.theblock.co/news/markets/2024-06-01-ftx-offloads-remaining-anthropic-shares-as-bankruptcy-cost-surpasses-700-million-298010"
+    },
+    "gerko": {
+      "id": "gerko",
+      "publisher": "The Telegraph",
+      "title": "British trader set for windfall from Anthropic float",
+      "date": "2026-11-15",
+      "url": "https://www.telegraph.co.uk/business/2026/11/15/city-set-for-15bn-boost-from-anthropic-float/"
+    },
+    "google-bloomberg": {
+      "id": "google-bloomberg",
+      "publisher": "Bloomberg",
+      "title": "Google invests almost $400 million in Anthropic",
+      "date": "2023-02-03",
+      "url": "https://www.bloomberg.com/news/articles/2023-02-03/google-invests-almost-400-million-in-ai-startup-anthropic"
+    },
+    "google-ft": {
+      "id": "google-ft",
+      "publisher": "The Verge citing Financial Times",
+      "title": "Google’s initial investment, reported at about $300 million",
+      "date": "2023-02-03",
+      "url": "https://www.theverge.com/2023/2/3/23584540/google-anthropic-investment-300-million-openai-chatgpt-rival-claude"
+    },
+    "hassabis": {
+      "id": "hassabis",
+      "publisher": "ChosunBiz citing Financial Times",
+      "title": "Demis Hassabis on investing early in Anthropic",
+      "date": "2026-05-19",
+      "url": "https://biz.chosun.com/en/en-it/2026/05/19/X4DB7N5LDZHFTFRF4LC34WZ5Z4/"
+    },
+    "hillspire": {
+      "id": "hillspire",
+      "publisher": "CNBC / Fintrx",
+      "title": "Eric Schmidt’s family office invests in 22 AI startups",
+      "date": "2025-01-21",
+      "url": "https://www.cnbc.com/2025/01/21/eric-schmidts-family-office-invests-ai-startups.html"
+    },
+    "hof": {
+      "id": "hof",
+      "publisher": "HOF Capital",
+      "title": "Why we invested in Anthropic",
+      "date": "2026-11-19",
+      "url": "https://hofcapital.substack.com/p/why-we-invested-in-anthropic"
+    },
+    "hogarth": {
+      "id": "hogarth",
+      "publisher": "The Amol Rajan Connection via Exa",
+      "title": "Ian Hogarth on becoming a first-round angel, 30:55",
+      "date": "2026-11-05",
+      "url": "https://exa.ai/library/podcast/fx9vcf87qr7/episode/gd23hc5p0mh"
+    },
+    "ics": {
+      "id": "ics",
+      "publisher": "ICS",
+      "title": "Secondary market exit announcement",
+      "date": "2023-11-30",
+      "url": "https://www.linkedin.com/posts/ics-growth_time-to-celebrate-we-are-exiting-our-stake-activity-7135828461524242433-KKIp"
+    },
+    "ipo": {
+      "id": "ipo",
+      "publisher": "Anthropic / SEC",
+      "title": "Final IPO prospectus, Form 424B4",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+    },
+    "labs": {
+      "id": "labs",
+      "publisher": "Anthropic",
+      "title": "Introducing Labs",
+      "date": "2026-01-13",
+      "url": "https://www.anthropic.com/news/introducing-anthropic-labs"
+    },
+    "leaders": {
+      "id": "leaders",
+      "publisher": "Anthropic",
+      "title": "Co-founders and executives",
+      "date": null,
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    "lodin": {
+      "id": "lodin",
+      "publisher": "Faris Lodin",
+      "title": "Personal account of investing in 2023",
+      "date": "2026-11-20",
+      "url": "https://www.linkedin.com/posts/farislodin_520x-i-invested-in-anthropic-back-activity-7529338844249313280-liqt"
+    },
+    "macroscopic": {
+      "id": "macroscopic",
+      "publisher": "Macroscopic Ventures",
+      "title": "Anthropic Series A and B participation on the grants page",
+      "date": null,
+      "url": "https://macroscopic.org/grants"
+    },
+    "menlo": {
+      "id": "menlo",
+      "publisher": "Menlo Ventures",
+      "title": "An extraordinary journey celebrating Anthropic’s IPO",
+      "date": "2026-11-19",
+      "url": "https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/"
+    },
+    "metaplanet": {
+      "id": "metaplanet",
+      "publisher": "Metaplanet",
+      "title": "Anthropic investment, portfolio year 2021",
+      "date": null,
+      "url": "https://metaplanet.com/portfolio/anthropic"
+    },
+    "midha": {
+      "id": "midha",
+      "publisher": "20VC via CEOInterviews.AI",
+      "title": "Anjney Midha on backing Anthropic in its founding round",
+      "date": "2026-11-23",
+      "url": "https://ceointerviews.ai/interview/3418876/"
+    },
+    "newcomer": {
+      "id": "newcomer",
+      "publisher": "Newcomer",
+      "title": "The story of Anthropic’s cap table",
+      "date": "2026-10-22",
+      "url": "https://www.newcomer.co/p/the-story-of-anthropics-cap-table"
+    },
+    "pioneer": {
+      "id": "pioneer",
+      "publisher": "Tim Suzman",
+      "title": "Pioneer Fund managing partner on the 2023 investment",
+      "date": "2026-11-30",
+      "url": "https://www.linkedin.com/posts/timsuzman_when-we-invested-in-anthropic-back-in-2023-activity-7533276787317936128-hLAQ"
+    },
+    "rao-sale": {
+      "id": "rao-sale",
+      "publisher": "Krishna Rao / SEC",
+      "title": "Form 4, Table I, November 27 exercise and sales",
+      "date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/0002158002-26-000003.txt"
+    },
+    "registry": {
+      "id": "registry",
+      "publisher": "Moneyhouse / Swiss commercial register",
+      "title": "Macroscopic Ventures, former names and legal form",
+      "date": null,
+      "url": "https://www.moneyhouse.ch/en/company/macroscopic-ventures-14042755311"
+    },
+    "reuters-hill": {
+      "id": "reuters-hill",
+      "publisher": "Reuters via Investing.com",
+      "title": "Anthropic IPO to mint thousands of millionaires",
+      "date": "2026-11-18",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-ipo-to-mint-thousands-ofmillionaires-5036941"
+    },
+    "reuters-values": {
+      "id": "reuters-values",
+      "publisher": "Reuters via Investing.com",
+      "title": "Who is getting rich from Anthropic’s record IPO",
+      "date": "2026-11-19",
+      "url": "https://www.investing.com/news/stock-market-news/factboxwho-is-getting-rich-from-anthropics-record-ipo-5039646"
+    },
+    "s8": {
+      "id": "s8",
+      "publisher": "Anthropic / SEC",
+      "title": "Form S-8 resale prospectus, Selling Stockholders",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074934/anthropicpbc-sx8resale.htm"
+    },
+    "salesforce": {
+      "id": "salesforce",
+      "publisher": "Salesforce Ventures",
+      "title": "Anthropic goes public, March 2023 investment",
+      "date": "2026-11-19",
+      "url": "https://salesforceventures.com/perspectives/anthropic-goes-public/"
+    },
+    "sap": {
+      "id": "sap",
+      "publisher": "SAP",
+      "title": "Strategic investments in Aleph Alpha, Anthropic and Cohere",
+      "date": "2023-07-18",
+      "url": "https://news.sap.com/2023/07/generative-ai-investments-aleph-alpha-anthropic-cohere/"
+    },
+    "series-a": {
+      "id": "series-a",
+      "publisher": "Anthropic",
+      "title": "Series A announcement",
+      "date": "2021-05-28",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    "series-b": {
+      "id": "series-b",
+      "publisher": "Anthropic",
+      "title": "Series B announcement",
+      "date": "2022-04-29",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai"
+    },
+    "series-b-checks": {
+      "id": "series-b-checks",
+      "publisher": "Business Insider",
+      "title": "Investments by Ellison and Singh according to court records",
+      "date": "2026-10-27",
+      "url": "https://www.businessinsider.com/sam-bankman-fried-anthropic-ftx-caroline-ellison-nishad-singh-doj-2026-8"
+    },
+    "series-c": {
+      "id": "series-c",
+      "publisher": "Anthropic",
+      "title": "Series C announcement",
+      "date": "2023-05-23",
+      "url": "https://www.anthropic.com/news/anthropic-series-c"
+    },
+    "seven-rivers": {
+      "id": "seven-rivers",
+      "publisher": "Seven Rivers Capital",
+      "title": "Anthropic portfolio entry and exit",
+      "date": null,
+      "url": "https://seven-rivers-capital.com/portfolio/anthropic/"
+    },
+    "singapore": {
+      "id": "singapore",
+      "publisher": "Anthropic",
+      "title": "Singapore office opening and government MOU",
+      "date": "2026-10-14",
+      "url": "https://www.anthropic.com/news/singapore-office-opening"
+    },
+    "skaala": {
+      "id": "skaala",
+      "publisher": "Ärileht",
+      "title": "Skaala confirms its 2021 Series A participation (Estonian)",
+      "date": "2026-07-08",
+      "url": "https://arileht.delfi.ee/artikkel/120595556/saladuslik-tehing-hinrikuse-skaala-investeeris-maailma-koige-kuumemasse-firmasse-juba-viie-aasta-eest"
+    },
+    "skaala-filing": {
+      "id": "skaala-filing",
+      "publisher": "Skaala Investments OÜ",
+      "title": "2025 annual report, legal business name",
+      "date": null,
+      "url": "https://skaala.org/wp-content/uploads/2026/08/Skaala-Investments-OU-2025-Annual-Report-ENG.pdf"
+    },
+    "skaala-team": {
+      "id": "skaala-team",
+      "publisher": "Estonian World",
+      "title": "Hinrikus and Tamkivi invested via Skaala",
+      "date": "2026-11-19",
+      "url": "https://estonianworld.com/business/the-estonian-who-wants-ai-to-slow-down-is-now-worth-an-estimated-20-billion/"
+    },
+    "skt": {
+      "id": "skt",
+      "publisher": "SK Telecom",
+      "title": "Additional investment following SK Telecom Venture Capital",
+      "date": "2023-08-13",
+      "url": "https://news.sktelecom.com/en/699"
+    },
+    "skt-filing": {
+      "id": "skt-filing",
+      "publisher": "SK Telecom / SEC",
+      "title": "2023 Form 20-F, August minority equity purchase",
+      "date": "2024-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1015650/000119312524119709/d610408d20f.htm"
+    },
+    "skt-kr": {
+      "id": "skt-kr",
+      "publisher": "SK Telecom",
+      "title": "May Series C investment and August strategic deal (Korean)",
+      "date": "2023-08-13",
+      "url": "https://news.sktelecom.com/197426"
+    },
+    "taavet": {
+      "id": "taavet",
+      "publisher": "Scaling Europe",
+      "title": "Taavet Hinrikus on investing in the first round, 05:41",
+      "date": "2026-11-16",
+      "url": "https://scaling-europe.beehiiv.com/podcast/s/scaling_europe/taavet_hinrikus_is_co-founder_and_partner_at_plural_1_billion_for_europes_best_founders"
+    },
+    "tallinn": {
+      "id": "tallinn",
+      "publisher": "Metaplanet",
+      "title": "About Metaplanet and its founder",
+      "date": null,
+      "url": "https://metaplanet.com/about-us"
+    },
+    "tuna": {
+      "id": "tuna",
+      "publisher": "Inside Philanthropy",
+      "title": "How might Anthropic’s other IPO winners give?",
+      "date": "2026-12-02",
+      "url": "https://www.insidephilanthropy.com/home/how-might-anthropics-other-ipo-winners-give"
+    },
+    "weisburd": {
+      "id": "weisburd",
+      "publisher": "David Weisburd",
+      "title": "Personal account of investing in the Series C",
+      "date": "2026-05-30",
+      "url": "https://www.linkedin.com/posts/dweisburd_in-2023-i-invested-in-anthropics-series-activity-7466483307652825088-HVWI"
+    },
+    "wikus": {
+      "id": "wikus",
+      "publisher": "Wikus Ventures",
+      "title": "Retrospective on investing about a year earlier",
+      "date": "2024-03-29",
+      "url": "https://www.linkedin.com/posts/wikusventures_amazon-and-anthropic-deepen-their-shared-activity-7179280805267931136-pKLh"
+    },
+    "xtx": {
+      "id": "xtx",
+      "publisher": "XTX Ventures",
+      "title": "Statement on participating in the $450 million financing",
+      "date": "2023-05-24",
+      "url": "https://www.linkedin.com/posts/xtx-ventures_ex-openai-execs-raise-450-million-for-anthropic-activity-7067090092787392512-F_Fj"
+    }
+  }
+}

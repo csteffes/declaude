@@ -1,0 +1,8 @@
+person_id,name,shares_sold,price_usd,gross_proceeds_usd,estimated_after_underwriting_usd,evidence,source_ids
+dario-amodei,Dario Amodei,3378378,83,280405374,278509361,allocation_close_and_form4,ipo|close|dario-sale
+daniela-amodei,Daniela Amodei,3378378,83,280405374,278509361,allocation_close_and_form4,ipo|close|daniela-sale
+tom-brown,Tom Brown,3378378,83,280405374,278509361,allocation_and_close,ipo|close
+jack-clark,Jack Clark,3378378,83,280405374,278509361,allocation_and_close,ipo|close
+jared-kaplan,Jared Kaplan,3378378,83,280405374,278509361,allocation_and_close,ipo|close
+sam-mccandlish,Sam McCandlish,3378378,83,280405374,278509361,allocation_and_close,ipo|close
+christopher-olah,Christopher Olah,3378378,83,280405374,278509361,allocation_and_close,ipo|close
