@@ -24,7 +24,7 @@ Choose a value to update the URL, then copy the address to share that comparison
 
 Edit [`content.json`](content.json):
 
-- `introduction` — the site’s headline and opening belief statement. Keep the title and social metadata in `index.html` in sync.
+- `introduction` — the homepage headline. Keep the title and social metadata in `index.html` in sync.
 - `valuesSourceUrl` — the company page linked beneath each quotation
 - `values` — each value’s short label, word-for-word statement, editorial reading (`doIntro`, in the first evidence disclosure) and examples
 

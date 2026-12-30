@@ -25,18 +25,12 @@ const els = {
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const narrowIndex = window.matchMedia("(max-width: 519px)");
 
-function setText(id, value) {
-  const node = document.getElementById(id);
-  if (node) node.textContent = value;
-}
-
 function scrollBehavior() {
   return reduceMotion.matches ? "auto" : "smooth";
 }
 
 function renderOverview(data) {
-  setText("headline", data.introduction.headline);
-  setText("intro-body", data.introduction.body);
+  document.getElementById("headline").textContent = data.introduction.headline;
   document.getElementById("values-source").href = data.valuesSourceUrl;
 }
 
