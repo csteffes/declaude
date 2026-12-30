@@ -16,11 +16,18 @@ Then open [http://localhost:4173](http://localhost:4173). A local server is requ
 
 All page copy lives in [`content.json`](content.json):
 
-- `mission` — Anthropic’s mission text and source link
-- `valuesIntro` — the paragraph above the value bar
+- `mission` — Anthropic’s labeled mission sentence, source link, and the note shown in the sources section
+- `valuesIntro` — the line above the value bar
 - `values` — each value’s short label, word-for-word statement, “What they do…” intro, and examples
 
-Each example has a `status` label, a `body`, and a list of `sources` with `label` and `url`. If a value has no well-supported counterexample, leave `examples` empty and explain why in `gap`.
+Each example keeps its `title`, `status` label, full `body`, and `sources`. It also has:
+
+- `takeaway` — one or two sentences that summarize the body and keep essential context visible
+- `keyFact` and `keyFactLabel` — the fact shown in the left column
+- `statusType` — one of `court`, `statement`, `policy`, or `allegation`
+- `sources[].chip` — the short name on the source chip; `label` remains the chip’s accessible name
+
+If a value has no well-supported counterexample, leave `examples` empty and explain why in `gap`.
 
 After editing, reload the local page and click through every value. Keep quotes exact, link every factual claim, and label allegations, lawsuits, and settlements separately from court findings.
 
