@@ -12,20 +12,26 @@ python3 -m http.server 4173
 
 Then open [http://localhost:4173](http://localhost:4173). A local server is required because the page loads `content.json`.
 
+The page serves Public Sans locally from `fonts/public-sans-latin.woff2` (Public Sans 2.001, Latin variable, from `@fontsource-variable/public-sans` 6.0.1). The SIL Open Font License is in [fonts/OFL.txt](fonts/OFL.txt).
+
+## Navigate and share
+
+Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work.
+
 ## Edit the content
 
 Edit [`content.json`](content.json):
 
-- `introduction` — the site’s own label, headline, body and action. Keep the title and social metadata in `index.html` in sync.
+- `introduction` — the site’s headline and one-sentence description. Keep the title and social metadata in `index.html` in sync.
 - `mission` — Anthropic’s labeled mission sentence, source link and note, shown in a disclosure under Sources
 - `values` — each value’s short label, word-for-word statement, editorial reading (`doIntro`, in the first evidence disclosure) and examples
 
 Each example keeps its `title`, `status` label, full `body`, and `sources`. It also has:
 
 - `takeaway` — one or two sentences that summarize the body and keep essential context visible
-- `keyFact` and `keyFactLabel` — the highlighted fact and its qualifier
-- `statusType` — one of `court`, `statement`, `policy`, or `allegation`
-- `sources[].chip` — the short source link text; `label` gives the full source description
+- `sources[].chip` — the short source link text. `label` gives the full source description.
+
+Put important figures and their qualifications directly in the title or takeaway. The original `keyFact`, `keyFactLabel` and `statusType` fields remain in the data for reference. The page shows the finding and status in plain text without separate statistic cards.
 
 If a value has no well-supported counterexample, leave `examples` empty and explain why in `gap`.
 

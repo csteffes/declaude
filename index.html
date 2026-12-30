@@ -3,37 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>The misanthropic side of Anthropic — Effective Authoritarianism</title>
+    <title>Anthropic’s values and the public record — Effective Authoritarianism</title>
     <meta
       name="description"
-      content="Independent commentary comparing Anthropic’s seven stated values with the company’s decisions through court records, policy changes and public statements."
+      content="Independent commentary examining Anthropic’s seven stated values alongside court records, policy changes and the company’s own statements."
     />
-    <meta property="og:title" content="The misanthropic side of Anthropic" />
+    <meta property="og:title" content="Anthropic’s values and the public record" />
     <meta property="og:site_name" content="Effective Authoritarianism" />
     <meta
       property="og:description"
-      content="Independent commentary on Anthropic’s promises and decisions, value by value."
+      content="Independent commentary examining Anthropic’s seven stated values alongside court records, policy changes and the company’s own statements."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="content.json" as="fetch" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body id="about">
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
-        <a class="brand" href="#about">
-          <svg width="30" height="28" viewBox="0 0 30 28" fill="currentColor" aria-hidden="true">
-            <path d="M0 26 12 2h5L5 26zm8 0L20 2h5L13 26zm9-1 5-10 6 11H17z" />
-          </svg>
-          <span>Effective Authoritarianism</span>
-        </a>
+        <a class="brand" href="#about">Effective Authoritarianism</a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="sr-only">Menu</span>
           <span></span><span></span><span></span>
@@ -48,100 +38,65 @@
 
     <main id="main" aria-busy="true">
       <noscript>Enable JavaScript to read the seven comparisons and their sources.</noscript>
-      <section class="hero" aria-labelledby="headline">
-        <div class="wrap hero-inner">
-          <p class="eyebrow" id="intro-label"></p>
-          <h1 id="headline"></h1>
-          <p id="intro-body"></p>
-          <a id="explore" href="#values"></a>
-        </div>
+      <section class="wrap introduction" aria-labelledby="headline">
+        <h1 id="headline"></h1>
+        <p id="intro-body"></p>
       </section>
 
-      <section id="values" class="values-section" aria-label="Anthropic’s stated values">
-        <div class="value-bar-shell" id="value-bar-shell">
+      <section id="values" aria-label="Anthropic’s stated values">
+        <div class="value-bar-shell">
           <div class="wrap value-bar-wrap">
+            <button type="button" id="scroll-left" class="scroll-index" aria-label="Show earlier values" aria-controls="value-bar" hidden></button>
             <div
               class="value-bar"
               role="tablist"
               aria-label="Anthropic’s stated values"
               id="value-bar"
             ></div>
+            <button type="button" id="scroll-right" class="scroll-index" aria-label="Show later values" aria-controls="value-bar" hidden></button>
           </div>
         </div>
 
-        <div
-          class="wrap value-panels"
-          role="tabpanel"
-          id="value-panels"
-          aria-labelledby="tab-global-good"
-        >
+        <div class="wrap" role="tabpanel" id="value-panels" aria-labelledby="tab-global-good" tabindex="0">
           <div class="comparison">
             <div class="say-panel">
               <section aria-labelledby="say-label">
-                <h2 class="eyebrow" id="say-label">
-                  <svg
-                    width="18"
-                    height="16"
-                    viewBox="0 0 18 16"
-                    fill="currentColor"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M1 14V9c0-4 2-6 6-7v2C5 5 4 6 4 8h3v6zm9 0V9c0-4 2-6 6-7v2c-2 1-3 2-3 4h3v6z"
-                    />
-                  </svg>
-                  What they say…
-                </h2>
+                <h2 id="say-label">Anthropic’s words</h2>
                 <h3 id="say-heading"></h3>
                 <blockquote id="say-text"></blockquote>
                 <p class="source-line">
-                  Quoted word for word from
-                  <a id="values-source">Anthropic</a>
+                  <a class="external" id="values-source">Anthropic company page</a>
                 </p>
               </section>
             </div>
             <section class="do-panel" aria-labelledby="do-label">
-              <h2 class="eyebrow" id="do-label">
-                <svg
-                  width="17"
-                  height="17"
-                  viewBox="0 0 18 18"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  aria-hidden="true"
-                >
-                  <path d="M3 1.5h8l4 4v11H3zM10.5 2v4H15M6 9h6m-6 3h6" />
-                </svg>
-                What they do…
-              </h2>
+              <h2 id="do-label">The public record</h2>
               <div id="do-examples"></div>
-              <p class="gap" id="do-gap" hidden></p>
+              <p id="do-gap" hidden></p>
             </section>
           </div>
         </div>
       </section>
 
-      <section id="sources" class="sources-section">
-        <div class="wrap reading-width">
-          <h2>Sources</h2>
-          <p class="section-copy">
-            The mission and values are quoted from Anthropic’s own site. The sections under “What
-            they do…” are commentary drawn from court records, Anthropic’s announcements, and
-            independent reporting. Allegations and pending lawsuits are labeled as such. Settlements
-            are not treated as trial verdicts. Where Anthropic has given a response or a later
-            qualification, it is included.
+      <section id="sources" class="wrap sources-section" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources</h2>
+        <div>
+          <p>
+            The mission and values are quoted from Anthropic’s own site. Our commentary draws
+            on court records, Anthropic’s announcements and independent reporting. We distinguish
+            allegations and pending lawsuits from court findings, and settlements from trial
+            verdicts. Where Anthropic has responded or qualified a statement, we include that context.
           </p>
           <details class="mission">
             <summary id="mission-label"></summary>
             <blockquote id="mission-text"></blockquote>
-            <p class="source-line">Source: <a id="mission-source"></a></p>
+            <p class="source-line"><a class="external" id="mission-source"></a></p>
             <p class="fine" id="mission-note"></p>
           </details>
           <p class="fine">
             This site is independent commentary. It is not affiliated with Anthropic or with Vals.
-            Last checked <span id="checked"></span>.
           </p>
+          <p class="fine">Last checked <span id="checked"></span>.</p>
         </div>
       </section>
     </main>
@@ -149,9 +104,22 @@
     <footer class="site-footer">
       <div class="wrap footer-row">
         <span>effectiveauthoritarianism.org</span>
-        <a href="https://www.anthropic.com/company">Anthropic company page</a>
+        <a href="#about">Back to top ↑</a>
       </div>
     </footer>
+
+    <template id="example-template">
+      <article class="example">
+        <h3></h3>
+        <p class="takeaway"></p>
+        <p class="status"></p>
+        <ul class="source-links" aria-label="Sources for this finding"></ul>
+        <details class="evidence">
+          <summary>Read the evidence</summary>
+          <p></p>
+        </details>
+      </article>
+    </template>
 
     <template id="post-template">
       <figure class="post">
@@ -159,7 +127,7 @@
           <div class="post-byline">
             <strong></strong>
             <time></time>
-            <a target="_blank" rel="noopener noreferrer">Original ↗</a>
+            <a class="external" target="_blank" rel="noopener noreferrer">Original</a>
           </div>
           <p></p>
         </figcaption>
