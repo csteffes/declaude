@@ -4,6 +4,10 @@
 
 The pricing date was November 18, 2026. Nasdaq trading began November 19 under ANT. The offering [closed November 20](https://www.anthropic.com/news/ipo-close).
 
+## Other employees and leadership
+
+[Selected 2024 hires](selected-2024-hires.csv) adds eight notable hires outside the 2021–2023 roster, including Jan Leike, John Schulman, Durk Kingma and Sarah Heck. Dates show when a role was documented or announced. For 2024 executives including Krishna Rao, Hannah Pritchett and Mike Krieger, see the [executive history](../governance/executives.csv). These records establish professional roles only. [Modeled early-team equity](../estimates/) remains separate.
+
 ## Sales in the offering
 
 The prospectus section “Principal and Selling Stockholders” names seven sellers. Their Class A sales sum to 23,648,646 shares. Anthropic sold the other 1,103,351,354 shares, including the underwriters’ option. A concurrent Class N private placement is outside these totals. [Dario Amodei’s Form 4](https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/0002157947-26-000004.txt) and [Daniela Amodei’s Form 4](https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/0002158120-26-000003.txt) provide additional individual confirmation.
@@ -24,4 +28,4 @@ For example, Krishna Rao’s 9,497,900 share equivalents give **$788,325,700** a
 
 For [threshold scenarios](threshold-scenarios.csv), divide $100 million by the difference between the IPO price and exercise price, round down and add one unit. A share has a zero exercise price in this illustration. Option examples use the prospectus stock option activity table’s weighted-average strikes for entire groups. They assume fully vested, retained units and ignore taxes. Grants, vesting, exercises, departures, tenders and transfers can change individual outcomes substantially. No scenario assigns an amount to a named employee.
 
-[Source index](../sources.csv) · [Data guide](../README.md) · [Repository index](../../../README.md)
+[Source index](../sources.csv) · [Data guide](../README.md) · [Stakeholder index](../../../STAKEHOLDERS.md)

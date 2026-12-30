@@ -1,24 +1,26 @@
 # Estimated equity at Anthropic’s IPO
 
-[**Named shortlist**](shortlist.md) · [All 180 results](screen.csv) · [Roles and dates](roles.csv) · [Model inputs](model.json) · [Sources](sources.csv)
+[**Named shortlist**](shortlist.md) · [All 205 results](screen.csv) · [Roles and dates](roles.csv) · [Model inputs](model.json) · [Sources](sources.csv)
 
-**Start with the first 22 names on the shortlist.** Their work histories extend into 2026 and the modeled starting grant clears $100 million even under the smaller-grant test. Another 29 cross in the base case with recent role evidence. For the remaining 23 base-case names, start dates, service or retention after departure need more work.
+**Start with the first 22 names on the shortlist.** Their work histories extend into 2026 and the modeled starting grant clears $100 million even under the smaller-grant test. Another 33 cross in the base case with recent role evidence. For the remaining 24 base-case names, start dates, service or retention after departure need more work.
 
-These are hypotheses about initial option grants. Public work histories do not disclose how much anyone received, exercised, sold, donated or still owned. The [disclosed ownership](../employees/equity-at-ipo.csv) and [actual IPO sales](../employees/ipo-sales.csv) are separate. This directory stays outside the [website export](../../../exports/anthropic.json). Reviewed December 29, 2026.
+These are hypotheses about initial option grants. Public work histories do not disclose how much anyone received, exercised, sold, donated or still owned. The [disclosed ownership](../employees/equity-at-ipo.csv) and [actual IPO sales](../employees/ipo-sales.csv) are separate. This directory stays outside the [website export](../../../exports/anthropic.json). Reviewed December 30, 2026.
 
 ## Reading the results
 
 | Category in [screen.csv](screen.csv) | People | How to use it |
 | --- | ---: | --- |
 | `stronger` | 22 | First leads. Both lower and base scenarios pass, with dated or approximate starts and recent work evidence. |
-| `base` | 29 | Also worth checking. These miss under the lower scenario. |
-| `conditional` | 23 | Base passes, but the start is a proxy, dates conflict, service ended or the last usable evidence predates 2026. |
-| `kept_all` | 10 | Keeping all vested units puts them over the threshold. Keeping 90% leaves them below it. |
-| `higher` | 35 | Need more than the reference grant. Pass with 1.5 times the grant and all vested units kept. |
-| `below` | 49 | None of the tested cases passes. Other awards or different terms could change this. |
-| `unrated` | 12 | No defensible staff grant or duration assumption. Scenario fields are blank. |
+| `base` | 33 | Also worth checking. These miss under the lower scenario. |
+| `conditional` | 24 | Base passes, but the start is a proxy, dates conflict, service ended or the last usable evidence predates 2026. |
+| `kept_all` | 11 | Keeping all vested units puts them over the threshold. Keeping 90% leaves them below it. |
+| `higher` | 45 | Need more than the reference grant. Pass with 1.5 times the grant and all vested units kept. |
+| `below` | 59 | None of the tested cases passes. Other awards or different terms could change this. |
+| `unrated` | 11 | No defensible staff grant or duration assumption. Scenario fields are blank. |
 
-Each person appears once. The first three groups sum to **74**. Of the 23 lower-case passes, one has only older service evidence and therefore stays in `conditional`. Recent means a usable 2026 affiliation signal, including a profile that still listed an ongoing role at review. Evidence quality varies. The categories describe sensitivity to assumptions. There is no calibrated probability for any individual.
+Each person appears once. The first three groups sum to **79**. Of the 23 lower-case passes, one has only older service evidence and therefore stays in `conditional`. Recent means a usable 2026 affiliation signal, including a profile that still listed an ongoing role at review. Evidence quality varies. The categories describe sensitivity to assumptions. There is no calibrated probability for any individual.
+
+The December 30 audit added 24 staff histories and one contractor. Two existing records now use proxy dates. The result increased from 74 to 79 base-case names. Four additions are Kathryn Wright, Jesse Mu, Ruhua Jiang and Thomas Buehner. Cameron McKinnon joins the conditional group using a tentative identity match and start date. The strongest group stayed at 22. The selected 2024 hires are outside this early-work cohort.
 
 ## What would it take?
 
@@ -34,7 +36,7 @@ We model the economic gain on retained options or shares acquired on exercise, n
 
 ### 1. Start with the earliest supportable staff role
 
-Of the [180 affiliations](../research/early-team.csv), 153 have a reported start month, three have a particularly uncertain month and 12 use an explicitly marked proxy. Twelve remain unrated. A directory month may be approximate even when reported. The model starts with regular staff work. It leaves out residencies, consulting and visits, although the stock plan can count certain consulting service. For example, Scott Johnston’s model begins in February 2022 after a residency. For Justin Spahr-Summers, the model begins in May 2023 after contract work. A change of title alone does not end vesting.
+Of the [205 affiliations](../research/early-team.csv), 177 have a reported start month, three have a particularly uncertain month and 14 use an explicitly marked proxy. Eleven remain unrated. A directory month may be approximate even when reported. The model starts with regular staff work. It leaves out residencies, consulting and visits, although the stock plan can count certain consulting service. For example, Scott Johnston’s model begins in February 2022 after a residency. For Justin Spahr-Summers, the model begins in May 2023 after contract work. A change of title alone does not end vesting.
 
 [roles.csv](roles.csv) contains editable evidence and judgments. `staff_start` and `proxy_start` are mutually exclusive. Proxy dates can come from a dated project paired with separate evidence of a staff position, or a tentative career history. `evidence_through` is the month used to cap service in the lower case. It can be a profile observation, directory update or dated work credit, capped at pricing. Later coverage may support the earlier affiliation retrospectively. An open entry in [AI Watch](https://www.causeprioritization.org/?organization=Anthropic) alone goes no further than its May 2025 update. A stale directory, paper or public statement cannot confirm continuous employment.
 
@@ -51,7 +53,7 @@ Of the [180 affiliations](../research/early-team.csv), 153 have a reported start
 | 2023 | 1,500,000 | Published illustrative offer |
 | 2024 | 590,000 | Approximate units implied by the same analysis’s $48.1M illustration at an $81.70 spread |
 
-For scale, the starting grants modeled for the 167 rated 2021–2023 starts total about 343 million options. The prospectus shows 532.827 million options outstanding companywide at year-end 2023. The latter covers a different population and reflects exercises and cancellations, so it cannot validate the grant assumed for a person.
+For scale, the starting grants modeled for the 193 rated 2021–2023 starts total about 376 million options. The prospectus shows 532.827 million options outstanding companywide at year-end 2023. The latter covers a different population and reflects exercises and cancellations, so it cannot validate the grant assumed for a person.
 
 The [model](model.json) interpolates geometrically by month, holds the nearest anchor outside the range and rounds each role grant to the nearest 1,000 units. The model uses the initial job where known. Later promotions do not automatically increase the grant.
 
@@ -93,4 +95,4 @@ python3 scripts/build.py --check
 python3 -B -m unittest discover -s scripts
 ```
 
-[Calculation code](../../../scripts/estimate_equity.py) · [Data guide](../README.md) · [Repository index](../../../README.md)
+[Calculation code](../../../scripts/estimate_equity.py) · [Data guide](../README.md) · [Stakeholder index](../../../STAKEHOLDERS.md)

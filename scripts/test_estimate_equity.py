@@ -67,7 +67,13 @@ class EquityScreenTests(unittest.TestCase):
 
     def test_separate_from_website(self):
         website = (eq.DATA.parents[1] / "exports/anthropic.json").read_text(encoding="utf-8")
+        data = json.loads(website)
+        # A separate public executive appointment can overlap a research name.
+        officers = {r["person_id"] for r in data["governance"]["executives"]}
         for key in eq.records("estimates/roles.csv", "person_id"):
-            self.assertNotIn(f'"{key}"', website)
+            if key not in officers:
+                self.assertNotIn(f'"{key}"', website)
+        self.assertNotIn("min_grant_at_90pct", website)
+        self.assertNotIn("proxy_start", website)
         self.assertNotIn("role_grant_units", website)
         self.assertNotIn("base_over_100m", website)

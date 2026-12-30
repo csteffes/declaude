@@ -1,0 +1,46 @@
+tranche,row,buyer_id,purchaser,name,affiliation,shares,amount_usd,source_ids,related_investor_id
+1,1,atic-third,ATIC Third International Investment Company LLC,ATIC Third International Investment Company LLC,Mubadala,16664167,499999999,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,2,jane-street,"Jane Street Global Trading, LLC","Jane Street Global Trading, LLC",,3332833,99999988,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,3,fidelity-managed-funds,Certain funds managed by Fidelity Management & Research Company LLC,Certain funds managed by Fidelity Management & Research Company LLC,Fidelity Management & Research Company LLC,1499775,44999999,ftx-1-list|ftx-1-psa|ftx-1-order,fidelity
+1,4,hof-capital-af-growth,"HOF Capital AF Growth, LLC","HOF Capital AF Growth, LLC",HOF Capital,999850,29999999,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations,hof-capital
+1,5,ga-ip-opportunities-ii,"GA-IP Opportunities II, LLC","GA-IP Opportunities II, LLC",Golden Arc and Iron Pine,833208,24999989,ftx-1-list|ftx-1-psa|ftx-1-order|ironarc-adv,ironarc
+1,6,forge-fg-blu,"Fund FG-BLU, a Series of Forge Investments LLC","Fund FG-BLU, a Series of Forge Investments LLC",Forge Investments LLC,833201,24999779,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,7,craig-falls,Craig Falls,Craig Falls,,666667,20003010,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,8,mw-lsvc-anthropic,"MW LSVC Anthropic, LLC","MW LSVC Anthropic, LLC",Manhattan West,609908,18299985,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,9,constitutional-ai-governance-fund-2,Constitutional AI Governance Fund 2 LLC,Constitutional AI Governance Fund 2 LLC,Collab LTSE,599910,18000000,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,10,g-24a,G 24A LLC,G 24A LLC,Goanna Capital,500000,15002250,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,11,augment-anthropic-pbc-1,"Augment Collective, LLC Series Anthropic PBC 1","Augment Collective, LLC Series Anthropic PBC 1","Augment Collective, LLC",335000,10051508,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,12,alpha-az,"Alpha AZ, LLC","Alpha AZ, LLC",,333283,9999990,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,13,hermitage-gts-i,"Hermitage GTS I, a Series of CGF2021 LLC","Hermitage GTS I, a Series of CGF2021 LLC",Arceau Capital,333283,9999990,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations,hermitage-affiliates
+1,14,anthropic-pine-road,Anthropic Pine Road LLC,Anthropic Pine Road LLC,QW Ventures,333283,9999990,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,15,hiive-anthropic-ii,"Hiive Anthropic Series II, a Series of Hiive Anthropic, LLC","Hiive Anthropic Series II, a Series of Hiive Anthropic, LLC","Hiive Anthropic, LLC",305319,9160944,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,16,forge-fg-agv,"Fund FG-AGV, a Series of Forge Investments LLC","Fund FG-AGV, a Series of Forge Investments LLC",Forge Investments LLC,192812,5785228,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,17,hiive-anthropic-i,"Hiive Anthropic Series I, a Series of Hiive Anthropic, LLC","Hiive Anthropic Series I, a Series of Hiive Anthropic, LLC","Hiive Anthropic, LLC",177907,5338011,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,18,telesoft-2020,"Telesoft – 2020, LP","TeleSoft-2020, LP",,166642,5000010,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,19,ford-foundation,The Ford Foundation,The Ford Foundation,,166641,4999980,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,20,type-one-soul-studio-3,Type One Soul Studio 3 A Series of Type One Ventures Growth GP LLC,Type One Soul Studio 3 A Series of Type One Ventures Growth GP LLC,Type One Ventures Growth GP LLC,166641,4999980,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,21,id-fund-anthropic,"ID FUND – ANTHROPIC SERIES OF ID FUNDS 3, LLC","ID FUND – ANTHROPIC SERIES OF ID FUNDS 3, LLC",Millennia Capital,166641,4999980,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,22,picton-mahoney-funds,Picton Mahoney Asset Management as trustee on behalf of the Funds,Picton Mahoney Asset Management as trustee on behalf of the Funds,Picton Mahoney Asset Management,165600,4968745,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,23,omidyar-network-fund,Omidyar Network Fund LLC,Omidyar Network Fund LLC,,49992,1499985,ftx-1-list|ftx-1-psa|ftx-1-order,
+1,24,nathan-cummings-foundation,"The Nathan Cummings Foundation, Inc.","The Nathan Cummings Foundation, Inc.",,33328,999990,ftx-1-list|ftx-1-psa|ftx-1-order,
+2,1,g-squared-vi,"G Squared VI Holdco, LLC","G Squared VI Holdco, LLC",G Squared,4499325,134999997,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,2,forge-fg-blu,"Fund FG-BLU, a Series of Forge Investments LLC","Fund FG-BLU, a Series of Forge Investments LLC",Forge Investments LLC,2266141,67994428,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,3,scvc-pv-lxvi,"Fund SCVC-PV-LXVI, a series of SCVC Advisors, LP","Fund SCVC-PV-LXVI, a series of SCVC Advisors, LP",Quickscope Investments,1666416,49999979,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations,scvc
+2,4,manius-invest,Manius Invest Co Ltd,Manius Invest Co Ltd,Damac Capital,1666416,49999979,ftx-2-list|ftx-2-psa|ftx-2-order|damac,
+2,5,constitutional-ai-fund-abundance,"Constitutional AI Fund, a Series of Abundance Master Fund LLC","Constitutional AI Fund, a Series of Abundance Master Fund LLC",Collab LTSE,1067760,32037605,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,6,augment-anthropic-pbc-1,"Augment Collective, LLC Series Anthropic PBC 1","Augment Collective, LLC Series Anthropic PBC 1","Augment Collective, LLC",833208,24999989,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,7,gemini-ventures-1,"Gemini Ventures 1, LLC","Gemini Ventures 1, LLC",,416604,12499995,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,8,mw-lsvc-anthropic,"MW LSVC Anthropic, LLC","MW LSVC Anthropic, LLC",Manhattan West,386000,11581737,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,9,constitutional-ai-governance-fund-2,Constitutional AI Governance Fund 2 LLC,Constitutional AI Governance Fund 2 LLC,Collab LTSE,371430,11144571,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-1-psa,
+2,10,ga-ip-opportunities-ii,"GA-IP Opportunities II, LLC","GA-IP Opportunities II, LLC",Golden Arc and Iron Pine,333284,10000020,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-1-psa|ironarc-adv,ironarc
+2,11,elysium-vc-n,Elysium VC(N) LLC,Elysium VC(N) LLC,,333283,9999990,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,12,kip-re-up-ii,"Korea Investment Partners Co., Ltd. - KIP Re-Up II Fund","Korea Investment Partners Co., Ltd. - KIP Re-Up II Fund","Korea Investment Partners Co., Ltd.",333283,9999990,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,13,agp-v-series-1,A.G.P Alternative Investment Fund V- Series 1 LLC,A.G.P Alternative Investment Fund V- Series 1 LLC,Headwall,283058,8493014,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,14,forge-fg-agv,"Fund FG-AGV, a Series of Forge Investments LLC","Fund FG-AGV, a Series of Forge Investments LLC",Forge Investments LLC,132734,3982617,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,15,telesoft-2020,"TeleSoft-2020, LP","TeleSoft-2020, LP",,103317,3099975,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,16,telesoft-capital,"TeleSoft Capital, LLC","TeleSoft Capital, LLC",,103317,3099975,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,17,green-book-horizon-iii,Green Book Ventures Horizon III LLC,Green Book Ventures Horizon III LLC,,93952,2818983,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,18,scenic-co-invest-anthropic,Scenic Co-Invest Anthropic LLC,Scenic Co-Invest Anthropic LLC,,73322,2199990,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,19,scenic-private-access-i,"Scenic Private Access Fund I, L.P.","Scenic Private Access Fund I, L.P.",,66656,1999980,ftx-2-list|ftx-2-psa|ftx-2-order,
+2,20,scvc-xlviii,"Fund XLVIII, a series of SCVC Advisors, LP","Fund XLVIII, a series of SCVC Advisors, LP",Quickscope Investments,23822,714767,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations,scvc
+2,21,agp-iv-series-4,A.G.P Alternative Investment Fund IV- Series 4 LLC,A.G.P Alternative Investment Fund IV- Series 4 LLC,,20021,600720,ftx-2-list|ftx-2-psa|ftx-2-order,

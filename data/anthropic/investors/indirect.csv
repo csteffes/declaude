@@ -1,0 +1,4 @@
+investor_id,name,by_date,route,notes,source_ids
+raison,Raison,2023-06,partners,Raison dates a $1.5M Series C interest to May or June 2023 in different accounts. Reports selling 87% in December 2023. Partners and buyers unidentified.,raison|raison-sale
+fundrise,"Fundrise Growth Tech Fund, LLC",2023-12-06,single-asset vehicle,Schedule lists a December 6 acquisition date. The 2024 year-end cost is a fund position and cannot be treated as an issuer check.,fundrise
+agc,Australian Gulf Capital,2024-05-13,reported FTX exposure,Reported acquiring Series B shares via FTX. No stand-alone court allocation in this name. Exact chain of intermediaries unconfirmed.,agc|ftx-1-list|ftx-2-list

@@ -1,0 +1,9 @@
+person_id,name,joined_by,role,notes,source_ids
+jan-leike,Jan Leike,2024-05,Alignment team lead,Former OpenAI safety leader. Joined to lead a new alignment team.,staff-jan-leike
+jack-lindsey,Jack Lindsey,2024-05,Interpretability researcher,Model psychology and interpretability work. Month from a research directory.,staff-jack-lindsey|staff-jack-lindsey-2
+jacob-klein,Jacob Klein,2024-06,Safeguards,Joined from trust and safety work. Month of announcement.,staff-jacob-klein
+sarah-heck,Sarah Heck,2024-06,Public policy,Public policy leadership. Announcement month is an upper bound on joining.,staff-sarah-heck|staff-sarah-heck-2
+john-schulman,John Schulman,2024-08,Alignment research,OpenAI co-founder. Departure reported in February 2025.,staff-john-schulman|staff-john-schulman-2
+durk-kingma,Durk Kingma,2024-10,Research,OpenAI co-founder. Move announced in October 2024.,staff-durk-kingma
+julian-schrittwieser,Julian Schrittwieser,2024-10,Research,Joined from Google DeepMind. Date of author announcement.,staff-julian-schrittwieser
+behnam-neyshabur,Behnam Neyshabur,2024,Discovery co-lead,Biography dates the move to late 2024. The title describes subsequent work.,staff-behnam-neyshabur

@@ -6,3 +6,7 @@ c,Series C,2023-05-23,announcement,450000000,"Headline amount. The final prospec
 sk-aug,SK Telecom minority investment,2023-08,month,100000000,Separate from the venture arm’s earlier investment.,skt|skt-filing
 amazon-notes,Amazon convertible notes,2023-09-25,announcement,4000000000,Agreement ceiling. Amazon invested $1.25B in Q3 2023 and $2.75B in Q1 2024.,amazon|amazon-filing|ipo
 google-notes,Google convertible notes,2023-09,agreement_month,2000000000,"Agreement ceiling. Google invested $500M in September 2023, $750M in September 2024 and $750M in September 2025.",ipo
+d,Series D preferred sales,2024-01,first_sale_month,1199540154,"January through May. 39,978,675 Series D-1 and D-3 shares at $30.0045 to 54 accredited investors. The $750M early headline is not the final amount. Excludes SAFE conversions and transfers.",ipo|s1-issuances|database-d
+d-safe,Series D SAFE conversions,2024-01,conversion_month,,"33,328 D-1 shares on $1M of principal to one investor and 4,443,769 D-2 shares on $120M of principal to two investors. Prior capital, holders unnamed here.",s1-issuances
+google-2024,Google additional convertible note,2024-08,agreement_month,1300000000,Approximate principal on a separate note. Excludes the September installment under the 2023 agreement.,ipo
+amazon-2024,Amazon additional convertible notes,2024-11-22,announcement,4000000000,"Separate commitment ceiling. $1.3B issued in November 2024, $1.3B in May 2025 and $1.4B in November 2025.",ipo|amazon-2024|amazon-10k

@@ -1,0 +1,16 @@
+tranche,buyer_id,name,shares,source_ids
+1,fidelity-managed-funds,Fidelity Advisor Series VII: Fidelity Advisor Technology Fund,190100,ftx-1-list|ftx-1-psa
+1,fidelity-managed-funds,Variable Insurance Products Fund IV: VIP Technology Portfolio,78539,ftx-1-list|ftx-1-psa
+1,fidelity-managed-funds,Fidelity Select Portfolios: Select Technology Portfolio,468400,ftx-1-list|ftx-1-psa
+1,fidelity-managed-funds,Fidelity Global Innovators Investment Trust,421436,ftx-1-list|ftx-1-psa
+1,fidelity-managed-funds,Fidelity Canadian Growth Company Fund,257900,ftx-1-list|ftx-1-psa
+1,fidelity-managed-funds,Fidelity Special Situations Fund,83400,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Market Neutral Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Market Neutral Alternative Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Long Short Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Long Short Alternative Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Alpha Extension Alternative Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Multi-Strategy Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Multi-Asset Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Fortified Alpha Alternative Fund,,ftx-1-list|ftx-1-psa
+1,picton-mahoney-funds,Picton Mahoney Absolute Alpha Fund,,ftx-1-list|ftx-1-psa

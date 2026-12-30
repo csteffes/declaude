@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "schema_version": 1,
-    "as_of": "2026-12-29",
-    "early_investor_cutoff": "2023-12-31",
+    "schema_version": 2,
+    "as_of": "2026-12-30",
+    "early_investor_cutoff": "2024-12-31",
     "currency": "USD",
     "company": "Anthropic, PBC",
-    "coverage": "Public sources for the first three funding rounds and other investments through 2023. Historical participation does not establish current ownership.",
+    "coverage": "Reported backing through 2024, including round-linked holdings, indirect interests and the two FTX sales. Governance and leadership have separate dates through the IPO. Historical participation cannot establish current ownership.",
     "employee_measures": {
       "ipo_sales": "Class A shares sold in the offering. Gross proceeds and estimated proceeds after underwriting exclude taxes and cost basis.",
       "equity_at_ipo": "Pro forma beneficial shares after the offering at the IPO price. Includes qualifying options and RSUs. Ignores exercise costs, taxes and restrictions.",
@@ -99,6 +99,54 @@
         "notes": "Agreement ceiling. Google invested $500M in September 2023, $750M in September 2024 and $750M in September 2025.",
         "source_ids": [
           "ipo"
+        ]
+      },
+      {
+        "event_id": "d",
+        "event": "Series D preferred sales",
+        "date": "2024-01",
+        "date_basis": "first_sale_month",
+        "headline_usd": 1199540154,
+        "notes": "January through May. 39,978,675 Series D-1 and D-3 shares at $30.0045 to 54 accredited investors. The $750M early headline is not the final amount. Excludes SAFE conversions and transfers.",
+        "source_ids": [
+          "ipo",
+          "s1-issuances",
+          "database-d"
+        ]
+      },
+      {
+        "event_id": "d-safe",
+        "event": "Series D SAFE conversions",
+        "date": "2024-01",
+        "date_basis": "conversion_month",
+        "headline_usd": null,
+        "notes": "33,328 D-1 shares on $1M of principal to one investor and 4,443,769 D-2 shares on $120M of principal to two investors. Prior capital, holders unnamed here.",
+        "source_ids": [
+          "s1-issuances"
+        ]
+      },
+      {
+        "event_id": "google-2024",
+        "event": "Google additional convertible note",
+        "date": "2024-08",
+        "date_basis": "agreement_month",
+        "headline_usd": 1300000000,
+        "notes": "Approximate principal on a separate note. Excludes the September installment under the 2023 agreement.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "amazon-2024",
+        "event": "Amazon additional convertible notes",
+        "date": "2024-11-22",
+        "date_basis": "announcement",
+        "headline_usd": 4000000000,
+        "notes": "Separate commitment ceiling. $1.3B issued in November 2024, $1.3B in May 2025 and $1.4B in November 2025.",
+        "source_ids": [
+          "ipo",
+          "amazon-2024",
+          "amazon-10k"
         ]
       }
     ],
@@ -577,17 +625,18 @@
         "name": "HOF Capital",
         "type": "venture_firm",
         "event_id": "c",
-        "event_basis": "inferred",
+        "event_basis": "identified",
         "year": 2023,
         "role": "participant",
-        "evidence": "self_report",
+        "evidence": "filing",
         "amount_usd": null,
         "amount_basis": null,
-        "notes": "The firm describes the first VC-led round in early 2023. Series C assignment follows the timing and lead.",
+        "notes": "HOF describes the Spark-led round. A sworn declaration dates group exposure to April 7, 2023 and reports 445,390 C-1 shares held directly or indirectly by affiliates.",
         "source_ids": [
           "hof",
           "newcomer",
-          "series-c"
+          "series-c",
+          "ftx-first-declarations"
         ]
       },
       {
@@ -700,9 +749,10 @@
         "evidence": "self_report",
         "amount_usd": null,
         "amount_basis": null,
-        "notes": "In March 2024 the firm dated its investment to roughly a year earlier.",
+        "notes": "In March 2024 the firm dated its investment to roughly a year earlier. A press list suggests Series C, but the assignment is uncertain.",
         "source_ids": [
-          "wikus"
+          "wikus",
+          "series-c-press"
         ]
       },
       {
@@ -732,10 +782,11 @@
         "evidence": "self_report",
         "amount_usd": null,
         "amount_basis": null,
-        "notes": "Managing partner Tim Suzman describes a 2023 investment. Legal vehicle unspecified.",
+        "notes": "Managing partner Tim Suzman describes a 2023 investment. Legal vehicle unspecified. A press list suggests Series C, but the assignment is uncertain.",
         "source_ids": [
           "pioneer",
-          "database-c"
+          "database-c",
+          "series-c-press"
         ]
       },
       {
@@ -768,6 +819,360 @@
         "notes": "Reports a 2023 investment. Legal vehicle unspecified.",
         "source_ids": [
           "lodin"
+        ]
+      },
+      {
+        "investor_id": "ark-venture-fund",
+        "name": "ARK Venture Fund",
+        "type": "fund",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The fund dates its 89,078 Series C-1 shares to March 31, 2023 and still lists them in October 2024. Acquisition cost may include fees.",
+        "source_ids": [
+          "ark-23",
+          "ark-24"
+        ]
+      },
+      {
+        "investor_id": "ironarc",
+        "name": "IronArc Ventures",
+        "type": "venture_firm",
+        "event_id": "c",
+        "event_basis": "identified",
+        "year": 2023,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Reports an April 2023 first check. Related GA-IP holdings appear in sworn evidence. Count the group once. The FTX allocations were subsequent purchases.",
+        "source_ids": [
+          "ironarc",
+          "ironarc-adv",
+          "ftx-first-declarations",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "investor_id": "scvc",
+        "name": "SCVC Advisors funds and affiliates",
+        "type": "investment_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Saxena declarations, paragraph 6, date group holdings to 2023. Count the group once across the two Quickscope vehicles.",
+        "source_ids": [
+          "ftx-second-declarations",
+          "ftx-2-psa"
+        ]
+      },
+      {
+        "investor_id": "menlo-ventures",
+        "name": "Menlo Ventures",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "lead",
+        "evidence": "self_report",
+        "amount_usd": 500000000,
+        "amount_basis": "reported_floor",
+        "notes": "Menlo reports investing over $500M. Much of the commitment was pooled. Do not add underlying participants to the reported lead amount.",
+        "source_ids": [
+          "menlo",
+          "newcomer"
+        ]
+      },
+      {
+        "investor_id": "spark-capital",
+        "name": "Spark Capital",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "filing",
+        "amount_usd": 74999968,
+        "amount_basis": "disclosed",
+        "notes": "2,499,624 Series D-1 shares across the two Spark IV funds. Separate from the Series C purchase.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "investor_id": "salesforce-ventures",
+        "name": "Salesforce Ventures",
+        "type": "corporate_venture",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The firm explicitly describes investing from Series D through Series G.",
+        "source_ids": [
+          "sf-d"
+        ]
+      },
+      {
+        "investor_id": "lightspeed",
+        "name": "Lightspeed Venture Partners",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The firm dates its entry to Series D in 2024, before leading Series E.",
+        "source_ids": [
+          "lightspeed"
+        ]
+      },
+      {
+        "investor_id": "qualcomm-ventures",
+        "name": "Qualcomm Ventures",
+        "type": "corporate_venture",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "via_vehicle",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Decision in December 2023, closing in January 2024. Reporting describes the Menlo vehicle. The Series A directory attribution is unsupported.",
+        "source_ids": [
+          "qualcomm",
+          "sd-investors",
+          "database-a"
+        ]
+      },
+      {
+        "investor_id": "intuit-ventures",
+        "name": "Intuit Ventures",
+        "type": "corporate_venture",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "via_vehicle",
+        "evidence": "reported",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Reported as investing via the Menlo vehicle. No separate direct check assumed.",
+        "source_ids": [
+          "sd-investors"
+        ]
+      },
+      {
+        "investor_id": "7gc",
+        "name": "7GC",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Fund II reports investing alongside Menlo in the first quarter.",
+        "source_ids": [
+          "7gc"
+        ]
+      },
+      {
+        "investor_id": "mis",
+        "name": "Al Moammar Information Systems Company (MIS)",
+        "type": "corporate",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "filing",
+        "amount_usd": 5000000,
+        "amount_basis": "disclosed",
+        "notes": "The Saudi issuer identifies the round and investment amount.",
+        "source_ids": [
+          "mis",
+          "mis-date"
+        ]
+      },
+      {
+        "investor_id": "bessemer",
+        "name": "Bessemer Venture Partners",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Byron Deeter dates the first investment to spring 2024 at Series D. Grace Ma and the firm corroborate participation.",
+        "source_ids": [
+          "bvp",
+          "bvp-d",
+          "bvp-confirm"
+        ]
+      },
+      {
+        "investor_id": "west-quad",
+        "name": "West Quad Ventures",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "participant",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The general partner dates participation to Series D. An earlier directory places it at Series B without corroboration.",
+        "source_ids": [
+          "west-quad",
+          "database-b"
+        ]
+      },
+      {
+        "investor_id": "hof-capital",
+        "name": "HOF Capital",
+        "type": "venture_firm",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "holder",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Elhaddad declaration, paragraph 6, reports 833,207 D-1 shares held directly or indirectly by HOF affiliates by March. Acquisition route unresolved.",
+        "source_ids": [
+          "ftx-first-declarations"
+        ]
+      },
+      {
+        "investor_id": "google",
+        "name": "Google",
+        "type": "corporate",
+        "event_id": "google-2024",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "strategic",
+        "evidence": "filing",
+        "amount_usd": 1300000000,
+        "amount_basis": "approximate_principal",
+        "notes": "Approximate principal. See separate $750M September 2024 draw on the 2023 agreement.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "investor_id": "amazon",
+        "name": "Amazon",
+        "type": "corporate",
+        "event_id": "amazon-2024",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "strategic",
+        "evidence": "filing",
+        "amount_usd": 1300000000,
+        "amount_basis": "initial_tranche",
+        "notes": "November 2024 draw under the new agreement. The previous commitment was completed earlier that year.",
+        "source_ids": [
+          "ipo",
+          "amazon-2024",
+          "amazon-10k"
+        ]
+      },
+      {
+        "investor_id": "lg-tech",
+        "name": "LG Technology Ventures",
+        "type": "corporate_venture",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "LG confirms an investment by November 2023. The later Series D directory attribution may reflect a repeat investment but remains unverified.",
+        "source_ids": [
+          "lg-2023",
+          "lg",
+          "database-d"
+        ]
+      },
+      {
+        "investor_id": "hermitage-affiliates",
+        "name": "Hermitage GTS I affiliates",
+        "type": "investment_vehicle",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2024,
+        "role": "backer",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Eddy declaration, paragraph 6, dates related holdings to February 2024. Individual affiliate identities and acquisition route uncertain.",
+        "source_ids": [
+          "ftx-first-declarations",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity-managed funds",
+        "type": "asset_manager",
+        "event_id": "d",
+        "event_basis": "identified",
+        "year": 2024,
+        "role": "holder",
+        "evidence": "filing",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "Twelve US portfolios report D holdings acquired May 31. Filing labels establish the security, not the purchase route. Separate from FTX Series B shares.",
+        "source_ids": [
+          "fidelity-overview",
+          "fidelity-d-01",
+          "fidelity-d-02",
+          "fidelity-d-03",
+          "fidelity-d-04",
+          "fidelity-d-05",
+          "fidelity-d-06",
+          "fidelity-d-07",
+          "fidelity-d-08",
+          "fidelity-d-09",
+          "fidelity-d-10",
+          "fidelity-d-11",
+          "fidelity-d-12"
+        ]
+      },
+      {
+        "investor_id": "sv-angel",
+        "name": "SV Angel",
+        "type": "venture_firm",
+        "event_id": null,
+        "event_basis": "unassigned",
+        "year": 2023,
+        "role": "backer",
+        "evidence": "self_report",
+        "amount_usd": null,
+        "amount_basis": null,
+        "notes": "The firm places Anthropic on its 2023 timeline. Press suggests Series C. Keep the exact round open.",
+        "source_ids": [
+          "sv-timeline",
+          "series-c-press",
+          "sv-bloomberg",
+          "seedlist",
+          "database-c",
+          "crunchbase-c"
         ]
       }
     ],
@@ -852,7 +1257,7 @@
         "type": "fund",
         "investor_id": "spark-capital",
         "relationship": "purchasing_fund",
-        "notes": "One of two Series C-1 purchasing funds. No split of the combined amount assumed.",
+        "notes": "One of two Series C-1 and D-1 purchasing funds. No split of the combined prices assumed.",
         "source_ids": [
           "ipo"
         ]
@@ -863,7 +1268,7 @@
         "type": "fund",
         "investor_id": "spark-capital",
         "relationship": "purchasing_fund",
-        "notes": "One of two Series C-1 purchasing funds. No split of the combined amount assumed.",
+        "notes": "One of two Series C-1 and D-1 purchasing funds. No split of the combined prices assumed.",
         "source_ids": [
           "ipo"
         ]
@@ -898,7 +1303,1687 @@
         "type": "subsidiary",
         "investor_id": "google",
         "relationship": "note_purchaser",
-        "notes": "Legal entity for the September 2023 note agreement.",
+        "notes": "Legal counterparty on the September 2023 and August 2024 agreements.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "id": "7gc-ii",
+        "name": "7GC Fund II",
+        "type": "fund",
+        "investor_id": "7gc",
+        "relationship": "purchasing_fund",
+        "notes": "7GC identifies Fund II as its investment vehicle.",
+        "source_ids": [
+          "7gc"
+        ]
+      },
+      {
+        "id": "menlo-spv",
+        "name": "Menlo Ventures special purpose vehicle",
+        "type": "investment_vehicle",
+        "investor_id": "menlo-ventures",
+        "relationship": "pooled_vehicle",
+        "notes": "Descriptive label. The exact legal entity and the full subscriber list are unconfirmed.",
+        "source_ids": [
+          "newcomer",
+          "sd-investors"
+        ]
+      },
+      {
+        "id": "iron-pine-goldenarc",
+        "name": "Anthropic - Iron Pine GoldenArc Co-Invest, LLC",
+        "type": "investment_vehicle",
+        "investor_id": "ironarc",
+        "relationship": "related_vehicle",
+        "notes": "2023 vehicle filing. Exact path of the April investment remains unresolved.",
+        "source_ids": [
+          "ironarc-sec",
+          "ironarc"
+        ]
+      },
+      {
+        "id": "ga-ip-opportunities-ii",
+        "name": "GA-IP Opportunities II, LLC",
+        "type": "investment_vehicle",
+        "investor_id": "ironarc",
+        "relationship": "related_vehicle",
+        "notes": "IronArc brochure lists this vehicle. Dugal declaration dates group exposure to 2023. Both 2024 FTX sales include it.",
+        "source_ids": [
+          "ironarc-adv",
+          "ftx-first-declarations",
+          "ftx-1-list",
+          "ftx-2-list"
+        ]
+      }
+    ],
+    "indirect": [
+      {
+        "investor_id": "raison",
+        "name": "Raison",
+        "by_date": "2023-06",
+        "route": "partners",
+        "notes": "Raison dates a $1.5M Series C interest to May or June 2023 in different accounts. Reports selling 87% in December 2023. Partners and buyers unidentified.",
+        "source_ids": [
+          "raison",
+          "raison-sale"
+        ]
+      },
+      {
+        "investor_id": "fundrise",
+        "name": "Fundrise Growth Tech Fund, LLC",
+        "by_date": "2023-12-06",
+        "route": "single-asset vehicle",
+        "notes": "Schedule lists a December 6 acquisition date. The 2024 year-end cost is a fund position and cannot be treated as an issuer check.",
+        "source_ids": [
+          "fundrise"
+        ]
+      },
+      {
+        "investor_id": "agc",
+        "name": "Australian Gulf Capital",
+        "by_date": "2024-05-13",
+        "route": "reported FTX exposure",
+        "notes": "Reported acquiring Series B shares via FTX. No stand-alone court allocation in this name. Exact chain of intermediaries unconfirmed.",
+        "source_ids": [
+          "agc",
+          "ftx-1-list",
+          "ftx-2-list"
+        ]
+      }
+    ],
+    "note_issuances": [
+      {
+        "event_id": "amazon-notes",
+        "investor_id": "amazon",
+        "period": "2023-Q3",
+        "principal_usd": 1250000000,
+        "precision": "disclosed",
+        "source_ids": [
+          "amazon-filing",
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "google-notes",
+        "investor_id": "google",
+        "period": "2023-09",
+        "principal_usd": 500000000,
+        "precision": "disclosed",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "amazon-notes",
+        "investor_id": "amazon",
+        "period": "2024-Q1",
+        "principal_usd": 2750000000,
+        "precision": "disclosed",
+        "source_ids": [
+          "amazon-filing",
+          "amazon-10k",
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "google-2024",
+        "investor_id": "google",
+        "period": "2024-08",
+        "principal_usd": 1300000000,
+        "precision": "approximate",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "google-notes",
+        "investor_id": "google",
+        "period": "2024-09",
+        "principal_usd": 750000000,
+        "precision": "disclosed",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "amazon-2024",
+        "investor_id": "amazon",
+        "period": "2024-11",
+        "principal_usd": 1300000000,
+        "precision": "disclosed",
+        "source_ids": [
+          "ipo",
+          "amazon-10k"
+        ]
+      }
+    ],
+    "series_d_issuances": [
+      {
+        "event_id": "d",
+        "security": "D-1 and D-3",
+        "first_month": "2024-01",
+        "last_month": "2024-05",
+        "transaction": "preferred_sale",
+        "reported_purchasers": 54,
+        "shares": 39978675,
+        "unit_price_usd_x10000": 300045,
+        "new_capital_usd": 1199540154,
+        "converted_principal_usd": null,
+        "source_ids": [
+          "s1-issuances",
+          "ipo"
+        ]
+      },
+      {
+        "event_id": "d-safe",
+        "security": "D-1",
+        "first_month": "2024-01",
+        "last_month": "2024-01",
+        "transaction": "safe_conversion",
+        "reported_purchasers": 1,
+        "shares": 33328,
+        "unit_price_usd_x10000": 300045,
+        "new_capital_usd": 0,
+        "converted_principal_usd": 1000000,
+        "source_ids": [
+          "s1-issuances"
+        ]
+      },
+      {
+        "event_id": "d-safe",
+        "security": "D-2",
+        "first_month": "2024-01",
+        "last_month": "2024-01",
+        "transaction": "safe_conversion",
+        "reported_purchasers": 2,
+        "shares": 4443769,
+        "unit_price_usd_x10000": 270041,
+        "new_capital_usd": 0,
+        "converted_principal_usd": 120000000,
+        "source_ids": [
+          "s1-issuances"
+        ]
+      }
+    ],
+    "fidelity_series_d": [
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Series Blue Chip Growth Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-10-31",
+        "shares": 67650,
+        "source_ids": [
+          "fidelity-d-01"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Select Portfolios: Technology Portfolio",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-11-30",
+        "shares": 477478,
+        "source_ids": [
+          "fidelity-d-02"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Advisor Growth Opportunities Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-08-31",
+        "shares": 66894,
+        "source_ids": [
+          "fidelity-d-03"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Blue Chip Growth K6 Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-10-31",
+        "shares": 92022,
+        "source_ids": [
+          "fidelity-d-04"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Advisor Series Growth Opportunities Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-08-31",
+        "shares": 2890,
+        "source_ids": [
+          "fidelity-d-05"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Growth Company K6 Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-08-31",
+        "shares": 100142,
+        "source_ids": [
+          "fidelity-d-06"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Series Growth Company Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-08-31",
+        "shares": 65931,
+        "source_ids": [
+          "fidelity-d-07"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity VIP Technology Portfolio",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-09-30",
+        "shares": 79696,
+        "source_ids": [
+          "fidelity-d-08"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity VIP Growth Opportunities Portfolio",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-09-30",
+        "shares": 10536,
+        "source_ids": [
+          "fidelity-d-09"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Blue Chip Growth Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-10-31",
+        "shares": 393051,
+        "source_ids": [
+          "fidelity-d-10"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Advisor Technology Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-10-31",
+        "shares": 195705,
+        "source_ids": [
+          "fidelity-d-11"
+        ]
+      },
+      {
+        "investor_id": "fidelity",
+        "name": "Fidelity Growth Company Fund",
+        "security": "Series D",
+        "acquired": "2024-05-31",
+        "as_of": "2024-08-31",
+        "shares": 235150,
+        "source_ids": [
+          "fidelity-d-12"
+        ]
+      }
+    ],
+    "ftx_sales": [
+      {
+        "tranche": 1,
+        "schedule_date": "2024-03-25",
+        "order_date": "2024-04-08",
+        "shares": 29465891,
+        "amount_usd": 884109327,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "seller_id": "clifton-bay",
+        "unit_price_usd_x10000": 300045
+      },
+      {
+        "tranche": 2,
+        "schedule_date": "2024-05-31",
+        "order_date": "2024-06-13",
+        "shares": 15073349,
+        "amount_usd": 452268300,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "seller_id": "clifton-bay",
+        "unit_price_usd_x10000": 300045
+      }
+    ],
+    "ftx_buyers": [
+      {
+        "tranche": 1,
+        "row": 1,
+        "buyer_id": "atic-third",
+        "purchaser": "ATIC Third International Investment Company LLC",
+        "name": "ATIC Third International Investment Company LLC",
+        "affiliation": "Mubadala",
+        "shares": 16664167,
+        "amount_usd": 499999999,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 2,
+        "buyer_id": "jane-street",
+        "purchaser": "Jane Street Global Trading, LLC",
+        "name": "Jane Street Global Trading, LLC",
+        "affiliation": null,
+        "shares": 3332833,
+        "amount_usd": 99999988,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 3,
+        "buyer_id": "fidelity-managed-funds",
+        "purchaser": "Certain funds managed by Fidelity Management & Research Company LLC",
+        "name": "Certain funds managed by Fidelity Management & Research Company LLC",
+        "affiliation": "Fidelity Management & Research Company LLC",
+        "shares": 1499775,
+        "amount_usd": 44999999,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": "fidelity"
+      },
+      {
+        "tranche": 1,
+        "row": 4,
+        "buyer_id": "hof-capital-af-growth",
+        "purchaser": "HOF Capital AF Growth, LLC",
+        "name": "HOF Capital AF Growth, LLC",
+        "affiliation": "HOF Capital",
+        "shares": 999850,
+        "amount_usd": 29999999,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order",
+          "ftx-first-declarations"
+        ],
+        "related_investor_id": "hof-capital"
+      },
+      {
+        "tranche": 1,
+        "row": 5,
+        "buyer_id": "ga-ip-opportunities-ii",
+        "purchaser": "GA-IP Opportunities II, LLC",
+        "name": "GA-IP Opportunities II, LLC",
+        "affiliation": "Golden Arc and Iron Pine",
+        "shares": 833208,
+        "amount_usd": 24999989,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order",
+          "ironarc-adv"
+        ],
+        "related_investor_id": "ironarc"
+      },
+      {
+        "tranche": 1,
+        "row": 6,
+        "buyer_id": "forge-fg-blu",
+        "purchaser": "Fund FG-BLU, a Series of Forge Investments LLC",
+        "name": "Fund FG-BLU, a Series of Forge Investments LLC",
+        "affiliation": "Forge Investments LLC",
+        "shares": 833201,
+        "amount_usd": 24999779,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 7,
+        "buyer_id": "craig-falls",
+        "purchaser": "Craig Falls",
+        "name": "Craig Falls",
+        "affiliation": null,
+        "shares": 666667,
+        "amount_usd": 20003010,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 8,
+        "buyer_id": "mw-lsvc-anthropic",
+        "purchaser": "MW LSVC Anthropic, LLC",
+        "name": "MW LSVC Anthropic, LLC",
+        "affiliation": "Manhattan West",
+        "shares": 609908,
+        "amount_usd": 18299985,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 9,
+        "buyer_id": "constitutional-ai-governance-fund-2",
+        "purchaser": "Constitutional AI Governance Fund 2 LLC",
+        "name": "Constitutional AI Governance Fund 2 LLC",
+        "affiliation": "Collab LTSE",
+        "shares": 599910,
+        "amount_usd": 18000000,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 10,
+        "buyer_id": "g-24a",
+        "purchaser": "G 24A LLC",
+        "name": "G 24A LLC",
+        "affiliation": "Goanna Capital",
+        "shares": 500000,
+        "amount_usd": 15002250,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 11,
+        "buyer_id": "augment-anthropic-pbc-1",
+        "purchaser": "Augment Collective, LLC Series Anthropic PBC 1",
+        "name": "Augment Collective, LLC Series Anthropic PBC 1",
+        "affiliation": "Augment Collective, LLC",
+        "shares": 335000,
+        "amount_usd": 10051508,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 12,
+        "buyer_id": "alpha-az",
+        "purchaser": "Alpha AZ, LLC",
+        "name": "Alpha AZ, LLC",
+        "affiliation": null,
+        "shares": 333283,
+        "amount_usd": 9999990,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 13,
+        "buyer_id": "hermitage-gts-i",
+        "purchaser": "Hermitage GTS I, a Series of CGF2021 LLC",
+        "name": "Hermitage GTS I, a Series of CGF2021 LLC",
+        "affiliation": "Arceau Capital",
+        "shares": 333283,
+        "amount_usd": 9999990,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order",
+          "ftx-first-declarations"
+        ],
+        "related_investor_id": "hermitage-affiliates"
+      },
+      {
+        "tranche": 1,
+        "row": 14,
+        "buyer_id": "anthropic-pine-road",
+        "purchaser": "Anthropic Pine Road LLC",
+        "name": "Anthropic Pine Road LLC",
+        "affiliation": "QW Ventures",
+        "shares": 333283,
+        "amount_usd": 9999990,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 15,
+        "buyer_id": "hiive-anthropic-ii",
+        "purchaser": "Hiive Anthropic Series II, a Series of Hiive Anthropic, LLC",
+        "name": "Hiive Anthropic Series II, a Series of Hiive Anthropic, LLC",
+        "affiliation": "Hiive Anthropic, LLC",
+        "shares": 305319,
+        "amount_usd": 9160944,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 16,
+        "buyer_id": "forge-fg-agv",
+        "purchaser": "Fund FG-AGV, a Series of Forge Investments LLC",
+        "name": "Fund FG-AGV, a Series of Forge Investments LLC",
+        "affiliation": "Forge Investments LLC",
+        "shares": 192812,
+        "amount_usd": 5785228,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 17,
+        "buyer_id": "hiive-anthropic-i",
+        "purchaser": "Hiive Anthropic Series I, a Series of Hiive Anthropic, LLC",
+        "name": "Hiive Anthropic Series I, a Series of Hiive Anthropic, LLC",
+        "affiliation": "Hiive Anthropic, LLC",
+        "shares": 177907,
+        "amount_usd": 5338011,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 18,
+        "buyer_id": "telesoft-2020",
+        "purchaser": "Telesoft – 2020, LP",
+        "name": "TeleSoft-2020, LP",
+        "affiliation": null,
+        "shares": 166642,
+        "amount_usd": 5000010,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 19,
+        "buyer_id": "ford-foundation",
+        "purchaser": "The Ford Foundation",
+        "name": "The Ford Foundation",
+        "affiliation": null,
+        "shares": 166641,
+        "amount_usd": 4999980,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 20,
+        "buyer_id": "type-one-soul-studio-3",
+        "purchaser": "Type One Soul Studio 3 A Series of Type One Ventures Growth GP LLC",
+        "name": "Type One Soul Studio 3 A Series of Type One Ventures Growth GP LLC",
+        "affiliation": "Type One Ventures Growth GP LLC",
+        "shares": 166641,
+        "amount_usd": 4999980,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 21,
+        "buyer_id": "id-fund-anthropic",
+        "purchaser": "ID FUND – ANTHROPIC SERIES OF ID FUNDS 3, LLC",
+        "name": "ID FUND – ANTHROPIC SERIES OF ID FUNDS 3, LLC",
+        "affiliation": "Millennia Capital",
+        "shares": 166641,
+        "amount_usd": 4999980,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 22,
+        "buyer_id": "picton-mahoney-funds",
+        "purchaser": "Picton Mahoney Asset Management as trustee on behalf of the Funds",
+        "name": "Picton Mahoney Asset Management as trustee on behalf of the Funds",
+        "affiliation": "Picton Mahoney Asset Management",
+        "shares": 165600,
+        "amount_usd": 4968745,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 23,
+        "buyer_id": "omidyar-network-fund",
+        "purchaser": "Omidyar Network Fund LLC",
+        "name": "Omidyar Network Fund LLC",
+        "affiliation": null,
+        "shares": 49992,
+        "amount_usd": 1499985,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 1,
+        "row": 24,
+        "buyer_id": "nathan-cummings-foundation",
+        "purchaser": "The Nathan Cummings Foundation, Inc.",
+        "name": "The Nathan Cummings Foundation, Inc.",
+        "affiliation": null,
+        "shares": 33328,
+        "amount_usd": 999990,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa",
+          "ftx-1-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 1,
+        "buyer_id": "g-squared-vi",
+        "purchaser": "G Squared VI Holdco, LLC",
+        "name": "G Squared VI Holdco, LLC",
+        "affiliation": "G Squared",
+        "shares": 4499325,
+        "amount_usd": 134999997,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 2,
+        "buyer_id": "forge-fg-blu",
+        "purchaser": "Fund FG-BLU, a Series of Forge Investments LLC",
+        "name": "Fund FG-BLU, a Series of Forge Investments LLC",
+        "affiliation": "Forge Investments LLC",
+        "shares": 2266141,
+        "amount_usd": 67994428,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 3,
+        "buyer_id": "scvc-pv-lxvi",
+        "purchaser": "Fund SCVC-PV-LXVI, a series of SCVC Advisors, LP",
+        "name": "Fund SCVC-PV-LXVI, a series of SCVC Advisors, LP",
+        "affiliation": "Quickscope Investments",
+        "shares": 1666416,
+        "amount_usd": 49999979,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order",
+          "ftx-second-declarations"
+        ],
+        "related_investor_id": "scvc"
+      },
+      {
+        "tranche": 2,
+        "row": 4,
+        "buyer_id": "manius-invest",
+        "purchaser": "Manius Invest Co Ltd",
+        "name": "Manius Invest Co Ltd",
+        "affiliation": "Damac Capital",
+        "shares": 1666416,
+        "amount_usd": 49999979,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order",
+          "damac"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 5,
+        "buyer_id": "constitutional-ai-fund-abundance",
+        "purchaser": "Constitutional AI Fund, a Series of Abundance Master Fund LLC",
+        "name": "Constitutional AI Fund, a Series of Abundance Master Fund LLC",
+        "affiliation": "Collab LTSE",
+        "shares": 1067760,
+        "amount_usd": 32037605,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 6,
+        "buyer_id": "augment-anthropic-pbc-1",
+        "purchaser": "Augment Collective, LLC Series Anthropic PBC 1",
+        "name": "Augment Collective, LLC Series Anthropic PBC 1",
+        "affiliation": "Augment Collective, LLC",
+        "shares": 833208,
+        "amount_usd": 24999989,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 7,
+        "buyer_id": "gemini-ventures-1",
+        "purchaser": "Gemini Ventures 1, LLC",
+        "name": "Gemini Ventures 1, LLC",
+        "affiliation": null,
+        "shares": 416604,
+        "amount_usd": 12499995,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 8,
+        "buyer_id": "mw-lsvc-anthropic",
+        "purchaser": "MW LSVC Anthropic, LLC",
+        "name": "MW LSVC Anthropic, LLC",
+        "affiliation": "Manhattan West",
+        "shares": 386000,
+        "amount_usd": 11581737,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 9,
+        "buyer_id": "constitutional-ai-governance-fund-2",
+        "purchaser": "Constitutional AI Governance Fund 2 LLC",
+        "name": "Constitutional AI Governance Fund 2 LLC",
+        "affiliation": "Collab LTSE",
+        "shares": 371430,
+        "amount_usd": 11144571,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order",
+          "ftx-1-psa"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 10,
+        "buyer_id": "ga-ip-opportunities-ii",
+        "purchaser": "GA-IP Opportunities II, LLC",
+        "name": "GA-IP Opportunities II, LLC",
+        "affiliation": "Golden Arc and Iron Pine",
+        "shares": 333284,
+        "amount_usd": 10000020,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order",
+          "ftx-1-psa",
+          "ironarc-adv"
+        ],
+        "related_investor_id": "ironarc"
+      },
+      {
+        "tranche": 2,
+        "row": 11,
+        "buyer_id": "elysium-vc-n",
+        "purchaser": "Elysium VC(N) LLC",
+        "name": "Elysium VC(N) LLC",
+        "affiliation": null,
+        "shares": 333283,
+        "amount_usd": 9999990,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 12,
+        "buyer_id": "kip-re-up-ii",
+        "purchaser": "Korea Investment Partners Co., Ltd. - KIP Re-Up II Fund",
+        "name": "Korea Investment Partners Co., Ltd. - KIP Re-Up II Fund",
+        "affiliation": "Korea Investment Partners Co., Ltd.",
+        "shares": 333283,
+        "amount_usd": 9999990,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 13,
+        "buyer_id": "agp-v-series-1",
+        "purchaser": "A.G.P Alternative Investment Fund V- Series 1 LLC",
+        "name": "A.G.P Alternative Investment Fund V- Series 1 LLC",
+        "affiliation": "Headwall",
+        "shares": 283058,
+        "amount_usd": 8493014,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 14,
+        "buyer_id": "forge-fg-agv",
+        "purchaser": "Fund FG-AGV, a Series of Forge Investments LLC",
+        "name": "Fund FG-AGV, a Series of Forge Investments LLC",
+        "affiliation": "Forge Investments LLC",
+        "shares": 132734,
+        "amount_usd": 3982617,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 15,
+        "buyer_id": "telesoft-2020",
+        "purchaser": "TeleSoft-2020, LP",
+        "name": "TeleSoft-2020, LP",
+        "affiliation": null,
+        "shares": 103317,
+        "amount_usd": 3099975,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 16,
+        "buyer_id": "telesoft-capital",
+        "purchaser": "TeleSoft Capital, LLC",
+        "name": "TeleSoft Capital, LLC",
+        "affiliation": null,
+        "shares": 103317,
+        "amount_usd": 3099975,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 17,
+        "buyer_id": "green-book-horizon-iii",
+        "purchaser": "Green Book Ventures Horizon III LLC",
+        "name": "Green Book Ventures Horizon III LLC",
+        "affiliation": null,
+        "shares": 93952,
+        "amount_usd": 2818983,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 18,
+        "buyer_id": "scenic-co-invest-anthropic",
+        "purchaser": "Scenic Co-Invest Anthropic LLC",
+        "name": "Scenic Co-Invest Anthropic LLC",
+        "affiliation": null,
+        "shares": 73322,
+        "amount_usd": 2199990,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 19,
+        "buyer_id": "scenic-private-access-i",
+        "purchaser": "Scenic Private Access Fund I, L.P.",
+        "name": "Scenic Private Access Fund I, L.P.",
+        "affiliation": null,
+        "shares": 66656,
+        "amount_usd": 1999980,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      },
+      {
+        "tranche": 2,
+        "row": 20,
+        "buyer_id": "scvc-xlviii",
+        "purchaser": "Fund XLVIII, a series of SCVC Advisors, LP",
+        "name": "Fund XLVIII, a series of SCVC Advisors, LP",
+        "affiliation": "Quickscope Investments",
+        "shares": 23822,
+        "amount_usd": 714767,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order",
+          "ftx-second-declarations"
+        ],
+        "related_investor_id": "scvc"
+      },
+      {
+        "tranche": 2,
+        "row": 21,
+        "buyer_id": "agp-iv-series-4",
+        "purchaser": "A.G.P Alternative Investment Fund IV- Series 4 LLC",
+        "name": "A.G.P Alternative Investment Fund IV- Series 4 LLC",
+        "affiliation": null,
+        "shares": 20021,
+        "amount_usd": 600720,
+        "source_ids": [
+          "ftx-2-list",
+          "ftx-2-psa",
+          "ftx-2-order"
+        ],
+        "related_investor_id": null
+      }
+    ],
+    "underlying_funds": [
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Fidelity Advisor Series VII: Fidelity Advisor Technology Fund",
+        "shares": 190100,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Variable Insurance Products Fund IV: VIP Technology Portfolio",
+        "shares": 78539,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Fidelity Select Portfolios: Select Technology Portfolio",
+        "shares": 468400,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Fidelity Global Innovators Investment Trust",
+        "shares": 421436,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Fidelity Canadian Growth Company Fund",
+        "shares": 257900,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "fidelity-managed-funds",
+        "name": "Fidelity Special Situations Fund",
+        "shares": 83400,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Market Neutral Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Market Neutral Alternative Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Long Short Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Long Short Alternative Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Alpha Extension Alternative Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Multi-Strategy Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Multi-Asset Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Fortified Alpha Alternative Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      },
+      {
+        "tranche": 1,
+        "buyer_id": "picton-mahoney-funds",
+        "name": "Picton Mahoney Absolute Alpha Fund",
+        "shares": null,
+        "source_ids": [
+          "ftx-1-list",
+          "ftx-1-psa"
+        ]
+      }
+    ]
+  },
+  "governance": {
+    "board_and_trust": [
+      {
+        "person_id": "dario-amodei",
+        "name": "Dario Amodei",
+        "body": "board",
+        "start_month": "2021-01",
+        "end_month": null,
+        "at_2024_year_end": true,
+        "at_ipo": true,
+        "ipo_electing_class": "A and F",
+        "notes": "Chief executive, co-founder and director. The prospectus also names him as an initial Anthropic Public Benefit Fund manager.",
+        "source_ids": [
+          "ipo",
+          "gov-board",
+          "gov-kreps"
+        ]
+      },
+      {
+        "person_id": "daniela-amodei",
+        "name": "Daniela Amodei",
+        "body": "board",
+        "start_month": "2021-01",
+        "end_month": null,
+        "at_2024_year_end": true,
+        "at_ipo": true,
+        "ipo_electing_class": "A and F",
+        "notes": "President and co-founder. Board chair at IPO. A trust designee before the IPO, then elected by Classes A and F together. Also an initial Anthropic Public Benefit Fund manager.",
+        "source_ids": [
+          "ipo",
+          "gov-board",
+          "gov-kreps"
+        ]
+      },
+      {
+        "person_id": "luke-muehlhauser",
+        "name": "Luke Muehlhauser",
+        "body": "board",
+        "start_month": "2021-01",
+        "end_month": "2024-05",
+        "at_2024_year_end": false,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Professional history supplies the months. Anthropic announced his departure to focus on Open Philanthropy.",
+        "source_ids": [
+          "gov-luke",
+          "gov-kreps"
+        ]
+      },
+      {
+        "person_id": "yasmin-razavi",
+        "name": "Yasmin Razavi",
+        "body": "board",
+        "start_month": "2023-03",
+        "end_month": null,
+        "at_2024_year_end": true,
+        "at_ipo": true,
+        "ipo_electing_class": "A and F",
+        "notes": "Spark Capital general partner. Joined in connection with the Series C announced in May. The prospectus dates service to March. A senior voting preferred designee before the IPO.",
+        "source_ids": [
+          "ipo",
+          "gov-board",
+          "series-c",
+          "gov-kreps"
+        ]
+      },
+      {
+        "person_id": "jay-kreps",
+        "name": "Jay Kreps",
+        "body": "board",
+        "start_month": "2024-05",
+        "end_month": "2026-05",
+        "at_2024_year_end": true,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "The trust appointed the Confluent co-founder in 2024. The prospectus records his May 2026 resignation in the director compensation table.",
+        "source_ids": [
+          "gov-kreps",
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "reed-hastings",
+        "name": "Reed Hastings",
+        "body": "board",
+        "start_month": "2025-05",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": "T",
+        "notes": "The trust appointed the Netflix co-founder.",
+        "source_ids": [
+          "gov-hastings",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "christopher-liddell",
+        "name": "Christopher Liddell",
+        "body": "board",
+        "start_month": "2026-02",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": "T",
+        "notes": "Previously elected as a voting common stock designee. The prospectus names him as the Specified Class T Director at the IPO.",
+        "source_ids": [
+          "gov-liddell",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "vas-narasimhan",
+        "name": "Vas Narasimhan",
+        "body": "board",
+        "start_month": "2026-04",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": "T",
+        "notes": "Vasant “Vas” Narasimhan, CEO of Novartis. Appointed by the trust.",
+        "source_ids": [
+          "gov-vas",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "neil-buddy-shah",
+        "name": "Neil Buddy Shah",
+        "body": "ltbt",
+        "start_month": "2023-06",
+        "end_month": null,
+        "at_2024_year_end": true,
+        "at_ipo": true,
+        "ipo_electing_class": null,
+        "notes": "Founding trustee and chair. The prospectus also names him as an initial Anthropic Public Benefit Fund manager.",
+        "source_ids": [
+          "gov-ltbt",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "jason-matheny",
+        "name": "Jason Matheny",
+        "body": "ltbt",
+        "start_month": null,
+        "end_month": "2023-12",
+        "at_2024_year_end": false,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Founding trustee listed September 2023. Had stepped down before 2024.",
+        "source_ids": [
+          "gov-ltbt"
+        ]
+      },
+      {
+        "person_id": "paul-christiano",
+        "name": "Paul Christiano",
+        "body": "ltbt",
+        "start_month": null,
+        "end_month": "2024-04",
+        "at_2024_year_end": false,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Founding trustee listed September 2023. Stepped down during 2024.",
+        "source_ids": [
+          "gov-ltbt"
+        ]
+      },
+      {
+        "person_id": "kanika-bahl",
+        "name": "Kanika Bahl",
+        "body": "ltbt",
+        "start_month": null,
+        "end_month": "2026-01",
+        "at_2024_year_end": true,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Founding trustee listed September 2023. Anthropic announced the completion of her term in January 2026.",
+        "source_ids": [
+          "gov-ltbt",
+          "gov-tino"
+        ]
+      },
+      {
+        "person_id": "zachary-robinson",
+        "name": "Zachary Robinson",
+        "body": "ltbt",
+        "start_month": null,
+        "end_month": "2026-01",
+        "at_2024_year_end": true,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Founding trustee listed as Zach Robinson in September 2023. His term concluded in January 2026.",
+        "source_ids": [
+          "gov-ltbt",
+          "gov-tino"
+        ]
+      },
+      {
+        "person_id": "richard-fontaine",
+        "name": "Richard Fontaine",
+        "body": "ltbt",
+        "start_month": "2025-04",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": null,
+        "notes": "The prospectus dates his service from April 2025.",
+        "source_ids": [
+          "gov-ltbt",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "mariano-florentino-cuellar",
+        "name": "Mariano-Florentino Cuéllar",
+        "body": "ltbt",
+        "start_month": "2026-01",
+        "end_month": "2026-08",
+        "at_2024_year_end": false,
+        "at_ipo": false,
+        "ipo_electing_class": null,
+        "notes": "Tino Cuéllar left the trust to join Anthropic as chief global affairs officer.",
+        "source_ids": [
+          "gov-ltbt",
+          "gov-tino",
+          "gov-cuellar"
+        ]
+      },
+      {
+        "person_id": "ben-bernanke",
+        "name": "Ben Bernanke",
+        "body": "ltbt",
+        "start_month": "2026-06",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": null,
+        "notes": "Former Federal Reserve chair. The prospectus dates his service from June 2026.",
+        "source_ids": [
+          "gov-ltbt",
+          "ipo",
+          "gov-board"
+        ]
+      },
+      {
+        "person_id": "christopher-stubbs",
+        "name": "Christopher Stubbs",
+        "body": "ltbt",
+        "start_month": "2026-10",
+        "end_month": null,
+        "at_2024_year_end": false,
+        "at_ipo": true,
+        "ipo_electing_class": null,
+        "notes": "Harvard physicist. The prospectus dates his service from October 2026.",
+        "source_ids": [
+          "gov-ltbt",
+          "ipo",
+          "gov-board"
+        ]
+      }
+    ],
+    "executives": [
+      {
+        "person_id": "brian-israel",
+        "name": "Brian Israel",
+        "joined_by": "2022-10",
+        "role": "Chief Legal Officer",
+        "in_ir_roster": true,
+        "notes": "General counsel from October 2022 to July 2025. The early-team roster uses his first role.",
+        "source_ids": [
+          "leaders",
+          "staff-history"
+        ]
+      },
+      {
+        "person_id": "sasha-de-marigny",
+        "name": "Sasha de Marigny",
+        "joined_by": "2023-08",
+        "role": "Chief Brand and Communications Officer",
+        "in_ir_roster": true,
+        "notes": "Joined in communications and brand. The executive promotion was reported in November 2025.",
+        "source_ids": [
+          "leaders",
+          "marigny",
+          "gov-sasha"
+        ]
+      },
+      {
+        "person_id": "hannah-pritchett",
+        "name": "Hannah Pritchett",
+        "joined_by": "2024-01",
+        "role": "Chief People Officer",
+        "in_ir_roster": true,
+        "notes": "Anthropic lists her leadership remit. Her professional profile dates the role to January 2024.",
+        "source_ids": [
+          "leaders",
+          "gov-hannah"
+        ]
+      },
+      {
+        "person_id": "krishna-rao",
+        "name": "Krishna Rao",
+        "joined_by": "2024-04",
+        "role": "Chief Financial Officer",
+        "in_ir_roster": true,
+        "notes": "The prospectus dates his appointment to April, before the May public announcement. See the separate employee ownership table.",
+        "source_ids": [
+          "leaders",
+          "ipo",
+          "gov-rao"
+        ]
+      },
+      {
+        "person_id": "mike-krieger",
+        "name": "Mike Krieger",
+        "joined_by": "2024-05",
+        "role": "Former Chief Product Officer",
+        "in_ir_roster": false,
+        "notes": "Anthropic announced his move to Labs alongside Ben Mann in January 2026. The role change does not establish a departure.",
+        "source_ids": [
+          "gov-krieger",
+          "labs"
+        ]
+      },
+      {
+        "person_id": "paul-smith",
+        "name": "Paul Smith",
+        "joined_by": "2025-08",
+        "role": "Chief Commercial Officer",
+        "in_ir_roster": true,
+        "notes": "First chief commercial officer. Humana dates his tenure from August, following the July announcement.",
+        "source_ids": [
+          "leaders",
+          "gov-smith",
+          "gov-smith-dates"
+        ]
+      },
+      {
+        "person_id": "rahul-patil",
+        "name": "Rahul Patil",
+        "joined_by": "2025-10",
+        "role": "Chief Technology Officer",
+        "in_ir_roster": true,
+        "notes": "Anthropic announced in October 2025 that the former Stripe CTO had joined.",
+        "source_ids": [
+          "leaders",
+          "gov-patil"
+        ]
+      },
+      {
+        "person_id": "ami-vora",
+        "name": "Ami Vora",
+        "joined_by": "2025-12",
+        "role": "Chief Product Officer",
+        "in_ir_roster": true,
+        "notes": "Welcomed as head of product in December 2025. Anthropic announced the transition of product leadership in January 2026.",
+        "source_ids": [
+          "leaders",
+          "gov-vora",
+          "labs"
+        ]
+      },
+      {
+        "person_id": "mariano-florentino-cuellar",
+        "name": "Mariano-Florentino Cuéllar",
+        "joined_by": "2026-08",
+        "role": "Chief Global Affairs Officer",
+        "in_ir_roster": true,
+        "notes": "First chief global affairs officer. Anthropic dates his departure from the trust to join the company to August 2026.",
+        "source_ids": [
+          "leaders",
+          "gov-cuellar",
+          "gov-ltbt"
+        ]
+      }
+    ],
+    "director_holdings": [
+      {
+        "person_id": "reed-hastings",
+        "name": "Reed Hastings",
+        "record_or_vehicle_shares": 0,
+        "rsu_shares": 9410,
+        "prospectus_class_a_after": 9410,
+        "ipo_shares_sold": 0,
+        "notes": "The filing mentions a nonbinding indication of interest by a donor-advised fund. It does not attribute hypothetical purchases to him.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "christopher-liddell",
+        "name": "Christopher Liddell",
+        "record_or_vehicle_shares": 0,
+        "rsu_shares": 9410,
+        "prospectus_class_a_after": 9410,
+        "ipo_shares_sold": 0,
+        "notes": "The prospectus excludes prospective IPO purchases. A later Form 4 reports 60,240 additional shares bought at $83 on November 20, 2026, across direct, spouse and trust accounts.",
+        "source_ids": [
+          "ipo",
+          "gov-liddell-buy"
+        ]
+      },
+      {
+        "person_id": "vas-narasimhan",
+        "name": "Vas Narasimhan",
+        "record_or_vehicle_shares": 169770,
+        "rsu_shares": 6280,
+        "prospectus_class_a_after": 176050,
+        "ipo_shares_sold": 0,
+        "notes": "Bodhi LLC holds the record shares. The related-party disclosures date its Series H-1 purchase to 2026, outside the early investor window.",
+        "source_ids": [
+          "ipo"
+        ]
+      },
+      {
+        "person_id": "yasmin-razavi",
+        "name": "Yasmin Razavi",
+        "record_or_vehicle_shares": 0,
+        "rsu_shares": 0,
+        "prospectus_class_a_after": 0,
+        "ipo_shares_sold": 0,
+        "notes": "The filing expressly excludes Spark Capital affiliate shares from this director’s line. Zero means no Class A shares attributed in this table.",
         "source_ids": [
           "ipo"
         ]
@@ -1005,6 +3090,91 @@
     }
   ],
   "employees": {
+    "selected_2024_hires": [
+      {
+        "person_id": "jan-leike",
+        "name": "Jan Leike",
+        "joined_by": "2024-05",
+        "role": "Alignment team lead",
+        "notes": "Former OpenAI safety leader. Joined to lead a new alignment team.",
+        "source_ids": [
+          "staff-jan-leike"
+        ]
+      },
+      {
+        "person_id": "jack-lindsey",
+        "name": "Jack Lindsey",
+        "joined_by": "2024-05",
+        "role": "Interpretability researcher",
+        "notes": "Model psychology and interpretability work. Month from a research directory.",
+        "source_ids": [
+          "staff-jack-lindsey",
+          "staff-jack-lindsey-2"
+        ]
+      },
+      {
+        "person_id": "jacob-klein",
+        "name": "Jacob Klein",
+        "joined_by": "2024-06",
+        "role": "Safeguards",
+        "notes": "Joined from trust and safety work. Month of announcement.",
+        "source_ids": [
+          "staff-jacob-klein"
+        ]
+      },
+      {
+        "person_id": "sarah-heck",
+        "name": "Sarah Heck",
+        "joined_by": "2024-06",
+        "role": "Public policy",
+        "notes": "Public policy leadership. Announcement month is an upper bound on joining.",
+        "source_ids": [
+          "staff-sarah-heck",
+          "staff-sarah-heck-2"
+        ]
+      },
+      {
+        "person_id": "john-schulman",
+        "name": "John Schulman",
+        "joined_by": "2024-08",
+        "role": "Alignment research",
+        "notes": "OpenAI co-founder. Departure reported in February 2025.",
+        "source_ids": [
+          "staff-john-schulman",
+          "staff-john-schulman-2"
+        ]
+      },
+      {
+        "person_id": "durk-kingma",
+        "name": "Durk Kingma",
+        "joined_by": "2024-10",
+        "role": "Research",
+        "notes": "OpenAI co-founder. Move announced in October 2024.",
+        "source_ids": [
+          "staff-durk-kingma"
+        ]
+      },
+      {
+        "person_id": "julian-schrittwieser",
+        "name": "Julian Schrittwieser",
+        "joined_by": "2024-10",
+        "role": "Research",
+        "notes": "Joined from Google DeepMind. Date of author announcement.",
+        "source_ids": [
+          "staff-julian-schrittwieser"
+        ]
+      },
+      {
+        "person_id": "behnam-neyshabur",
+        "name": "Behnam Neyshabur",
+        "joined_by": "2024",
+        "role": "Discovery co-lead",
+        "notes": "Biography dates the move to late 2024. The title describes subsequent work.",
+        "source_ids": [
+          "staff-behnam-neyshabur"
+        ]
+      }
+    ],
     "offering": {
       "company": "Anthropic, PBC",
       "ticker": "ANT",
@@ -1320,6 +3490,13 @@
     ]
   },
   "sources": {
+    "7gc": {
+      "id": "7gc",
+      "publisher": "7GC",
+      "title": "7GC II portfolio semi-annual update, Q1 investment alongside Menlo",
+      "date": "2024-09-01",
+      "url": "https://www.7gc.co/news/7gc-2024-portfolio-update"
+    },
     "acapital": {
       "id": "acapital",
       "publisher": "A.Capital",
@@ -1327,12 +3504,33 @@
       "date": "2023-10-29",
       "url": "https://acapital.com/portfolio/anthropic"
     },
+    "agc": {
+      "id": "agc",
+      "publisher": "Salman Masaud / Australian Gulf Capital",
+      "title": "Reported Series B share acquisition through FTX liquidation",
+      "date": "2024-05-13",
+      "url": "https://www.linkedin.com/posts/salman-masaud-ca-430b1b44_ai-anthropic-investmentopportunity-activity-7195758761041416192--6k9"
+    },
     "amazon": {
       "id": "amazon",
       "publisher": "Anthropic",
       "title": "Expanding access to safer AI with Amazon",
       "date": "2023-09-25",
       "url": "https://www.anthropic.com/news/anthropic-amazon"
+    },
+    "amazon-10k": {
+      "id": "amazon-10k",
+      "publisher": "Amazon / SEC",
+      "title": "2024 Form 10-K, convertible investments in Anthropic",
+      "date": "2025-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+    },
+    "amazon-2024": {
+      "id": "amazon-2024",
+      "publisher": "Anthropic",
+      "title": "Powering AI development with AWS",
+      "date": "2024-11-22",
+      "url": "https://www.anthropic.com/news/anthropic-amazon-trainium"
     },
     "amazon-filing": {
       "id": "amazon-filing",
@@ -1348,6 +3546,20 @@
       "date": null,
       "url": "https://a16z.com/author/anjney-midha/"
     },
+    "ark-23": {
+      "id": "ark-23",
+      "publisher": "ARK Venture Fund / SEC",
+      "title": "Schedule of investments at October 31, 2023, restricted securities, Anthropic C-1",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1905088/000175272423294340/AIA0010_ARK10.31.23.htm"
+    },
+    "ark-24": {
+      "id": "ark-24",
+      "publisher": "ARK Venture Fund / SEC",
+      "title": "Schedule of investments at October 31, 2024, Anthropic C-1",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1905088/000175272424296178/AIA0010_ARK10.31.2024.htm"
+    },
     "brown": {
       "id": "brown",
       "publisher": "Tom Brown / US District Court for DC",
@@ -1361,6 +3573,27 @@
       "title": "Buckhill Capital invests in Anthropic",
       "date": "2023-06-27",
       "url": "https://www.buckhillcapital.com/buckhill-capital-invests-in-anthropic-to-advance-safety-in-artificial-intelligence-advancements/"
+    },
+    "bvp": {
+      "id": "bvp",
+      "publisher": "Bessemer Venture Partners",
+      "title": "Why we backed Anthropic",
+      "date": "2024-10-22",
+      "url": "https://www.bvp.com/news/why-we-invested-in-anthropic"
+    },
+    "bvp-confirm": {
+      "id": "bvp-confirm",
+      "publisher": "Byron Deeter / Bessemer",
+      "title": "First investment in spring 2024 at Series D",
+      "date": "2026-05-28",
+      "url": "https://www.linkedin.com/posts/byrondeeter_anthropic-raises-65b-in-series-h-funding-activity-7465878243854737408-g7Wz"
+    },
+    "bvp-d": {
+      "id": "bvp-d",
+      "publisher": "Grace Ma / Bessemer Venture Partners",
+      "title": "Describes first participation at Series D",
+      "date": "2026-02-12",
+      "url": "https://www.linkedin.com/posts/gracejhma_anthropic-a-once-in-a-generation-ai-company-activity-7427814260912873473-j02t"
     },
     "clifton": {
       "id": "clifton",
@@ -1383,6 +3616,20 @@
       "date": "2026-11-19",
       "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-could-create-thousands-of-multimillionaire-employees.html"
     },
+    "crunchbase-c": {
+      "id": "crunchbase-c",
+      "publisher": "Crunchbase",
+      "title": "Series C investor database entry",
+      "date": null,
+      "url": "https://www.crunchbase.com/funding_round/anthropic-series-c--c12aea10"
+    },
+    "damac": {
+      "id": "damac",
+      "publisher": "DAMAC Group",
+      "title": "DAMAC reports $50M FTX share purchase",
+      "date": "2024-07-08",
+      "url": "https://www.prnewswire.com/news-releases/damac-group-announces-increased-investment-in-artificial-intelligence-sector-with-notable-investments-in-anthropic-xai-and-mistral-302190907.html"
+    },
     "daniela-sale": {
       "id": "daniela-sale",
       "publisher": "Daniela Amodei / SEC",
@@ -1396,6 +3643,13 @@
       "title": "Form 4, Table I, code S",
       "date": "2026-11-23",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/0002157947-26-000004.txt"
+    },
+    "database-a": {
+      "id": "database-a",
+      "publisher": "Crunchbase",
+      "title": "Series A investor database entry",
+      "date": null,
+      "url": "https://www.crunchbase.com/funding_round/anthropic-series-a--61db4cbd"
     },
     "database-b": {
       "id": "database-b",
@@ -1411,6 +3665,13 @@
       "date": null,
       "url": "https://fsome.com/funding/anthropic-series-c-6472975"
     },
+    "database-d": {
+      "id": "database-d",
+      "publisher": "FSOME",
+      "title": "Series D database entry, 13 listed backers",
+      "date": null,
+      "url": "https://fsome.com/funding/anthropic-series-d-6326271"
+    },
     "dealroom": {
       "id": "dealroom",
       "publisher": "Dealroom",
@@ -1424,6 +3685,97 @@
       "title": "Ian Hogarth’s declared outside interests, section 3.1 (updated)",
       "date": "2025-02-24",
       "url": "https://www.gov.uk/government/publications/ian-hogarths-declared-outside-interests/ian-hogarths-declared-outside-interests"
+    },
+    "fidelity-d-01": {
+      "id": "fidelity-d-01",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Series Blue Chip Growth Fund — schedule at 2024-10-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/754510/000175272424297828/QTLY_2611_20241031.htm"
+    },
+    "fidelity-d-02": {
+      "id": "fidelity-d-02",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Select Portfolios: Technology Portfolio — schedule at 2024-11-30, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/320351/000175272425015334/QTLY_64_20241130.htm"
+    },
+    "fidelity-d-03": {
+      "id": "fidelity-d-03",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Advisor Growth Opportunities Fund — schedule at 2024-08-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/722574/000175272424242855/QTLY_223_20240831.htm"
+    },
+    "fidelity-d-04": {
+      "id": "fidelity-d-04",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Blue Chip Growth K6 Fund — schedule at 2024-10-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/754510/000175272424297805/QTLY_2945_20241031.htm"
+    },
+    "fidelity-d-05": {
+      "id": "fidelity-d-05",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Advisor Series Growth Opportunities Fund — schedule at 2024-08-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/722574/000175272424242854/QTLY_2614_20240831.htm"
+    },
+    "fidelity-d-06": {
+      "id": "fidelity-d-06",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Growth Company K6 Fund — schedule at 2024-08-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/707823/000175272424243097/QTLY_3458_20240831.htm"
+    },
+    "fidelity-d-07": {
+      "id": "fidelity-d-07",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Series Growth Company Fund — schedule at 2024-08-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/707823/000175272424243096/QTLY_2610_20240831.htm"
+    },
+    "fidelity-d-08": {
+      "id": "fidelity-d-08",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity VIP Technology Portfolio — schedule at 2024-09-30, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/720318/000175272424266921/QTLY_154_20240930.htm"
+    },
+    "fidelity-d-09": {
+      "id": "fidelity-d-09",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity VIP Growth Opportunities Portfolio — schedule at 2024-09-30, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/927384/000175272424266884/QTLY_617_20240930.htm"
+    },
+    "fidelity-d-10": {
+      "id": "fidelity-d-10",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Blue Chip Growth Fund — schedule at 2024-10-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/754510/000175272424297827/QTLY_312_20241031.htm"
+    },
+    "fidelity-d-11": {
+      "id": "fidelity-d-11",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Advisor Technology Fund — schedule at 2024-10-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/315700/000175272424297875/QTLY_187_20241031.htm"
+    },
+    "fidelity-d-12": {
+      "id": "fidelity-d-12",
+      "publisher": "Fidelity / SEC",
+      "title": "Fidelity Growth Company Fund — schedule at 2024-08-31, restricted securities",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/707823/000175272424242898/QTLY_25_20240831.htm"
+    },
+    "fidelity-overview": {
+      "id": "fidelity-overview",
+      "publisher": "Morningstar",
+      "title": "How Fidelity built its Anthropic bet",
+      "date": "2026-11-09",
+      "url": "https://www.morningstar.com/funds/how-fidelity-built-its-anthropic-bet"
     },
     "firestreak": {
       "id": "firestreak",
@@ -1439,12 +3791,75 @@
       "date": "2026-10-27",
       "url": "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10"
     },
+    "ftx-1-list": {
+      "id": "ftx-1-list",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 10348-1 — Revised list of purchasers, shares and aggregate purchase price",
+      "date": "2024-03-25",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10348.1.pdf"
+    },
+    "ftx-1-order": {
+      "id": "ftx-1-order",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 11460 — Order authorizing and approving first Anthropic sale",
+      "date": "2024-04-08",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.11460.0.pdf"
+    },
+    "ftx-1-psa": {
+      "id": "ftx-1-psa",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 10348-3 — Revised Schedule A, affiliates and per-share price",
+      "date": "2024-03-25",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10348.3.pdf"
+    },
+    "ftx-2-list": {
+      "id": "ftx-2-list",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 16380-1 — List of purchasers, shares and aggregate purchase price",
+      "date": "2024-05-31",
+      "url": "https://restructuring.ra.kroll.com/FTX/ExternalCall-DownloadPDF?id1=MzExNDkyOA%3D%3D&id2=0"
+    },
+    "ftx-2-order": {
+      "id": "ftx-2-order",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 17380 — Order authorizing and approving second Anthropic sale",
+      "date": "2024-06-13",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.17380.0.pdf"
+    },
+    "ftx-2-psa": {
+      "id": "ftx-2-psa",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, docket 16380-3 — Purchase and sale agreement, Schedule A",
+      "date": "2024-05-31",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.16380.3.pdf"
+    },
+    "ftx-first-declarations": {
+      "id": "ftx-first-declarations",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, 10241-4 — purchaser declarations including HOF, GA-IP and Hermitage",
+      "date": "2024-03-22",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10241.4.pdf"
+    },
     "ftx-sale": {
       "id": "ftx-sale",
       "publisher": "The Block",
       "title": "FTX offloads remaining Anthropic shares",
       "date": "2024-06-01",
       "url": "https://www.theblock.co/news/markets/2024-06-01-ftx-offloads-remaining-anthropic-shares-as-bankruptcy-cost-surpasses-700-million-298010"
+    },
+    "ftx-second-declarations": {
+      "id": "ftx-second-declarations",
+      "publisher": "US Bankruptcy Court, District of Delaware",
+      "title": "FTX 22-11068, 16380-4 — purchaser declarations including both SCVC funds",
+      "date": "2024-05-31",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.16380.4.pdf"
+    },
+    "fundrise": {
+      "id": "fundrise",
+      "publisher": "Fundrise / SEC",
+      "title": "Growth Tech Fund, LLC, schedule at December 31, 2024, restricted investments and note 4",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1867090/000175272425037940/04400.htm"
     },
     "gerko": {
       "id": "gerko",
@@ -1466,6 +3881,132 @@
       "title": "Google’s initial investment, reported at about $300 million",
       "date": "2023-02-03",
       "url": "https://www.theverge.com/2023/2/3/23584540/google-anthropic-investment-300-million-openai-chatgpt-rival-claude"
+    },
+    "gov-board": {
+      "id": "gov-board",
+      "publisher": "Anthropic",
+      "title": "Board of directors and LTBT",
+      "date": null,
+      "url": "https://investor.anthropic.com/leadership-governance/board-of-directors-and-ltbt/default.aspx"
+    },
+    "gov-cuellar": {
+      "id": "gov-cuellar",
+      "publisher": "Anthropic",
+      "title": "Tino Cuéllar to serve as chief global affairs officer",
+      "date": "2026-08-04",
+      "url": "https://www.anthropic.com/news/tino-cuellar"
+    },
+    "gov-hannah": {
+      "id": "gov-hannah",
+      "publisher": "Hannah Pritchett / LinkedIn",
+      "title": "Chief people officer start date",
+      "date": null,
+      "url": "https://linkedin.com/in/hannah-pritchett-261b0a74"
+    },
+    "gov-hastings": {
+      "id": "gov-hastings",
+      "publisher": "Anthropic",
+      "title": "Reed Hastings joins the board",
+      "date": "2025-05-28",
+      "url": "https://www.anthropic.com/news/reed-hastings"
+    },
+    "gov-kreps": {
+      "id": "gov-kreps",
+      "publisher": "Anthropic",
+      "title": "Jay Kreps joins and Luke Muehlhauser steps down",
+      "date": "2024-05-29",
+      "url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors"
+    },
+    "gov-krieger": {
+      "id": "gov-krieger",
+      "publisher": "Anthropic",
+      "title": "Mike Krieger joins as chief product officer",
+      "date": "2024-05-15",
+      "url": "https://www.anthropic.com/news/mike-krieger-joins-anthropic"
+    },
+    "gov-liddell": {
+      "id": "gov-liddell",
+      "publisher": "Anthropic",
+      "title": "Chris Liddell joins the board",
+      "date": "2026-02-13",
+      "url": "https://www.anthropic.com/news/chris-liddell-appointed-anthropic-board"
+    },
+    "gov-liddell-buy": {
+      "id": "gov-liddell-buy",
+      "publisher": "Christopher Liddell / SEC",
+      "title": "Form 4 on November 20 IPO share purchases",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/0001221820-26-000005.txt"
+    },
+    "gov-ltbt": {
+      "id": "gov-ltbt",
+      "publisher": "Anthropic",
+      "title": "The Long-Term Benefit Trust, including October 2026 roster and prior trustee departure footnote",
+      "date": "2023-09-19",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust"
+    },
+    "gov-luke": {
+      "id": "gov-luke",
+      "publisher": "Luke Muehlhauser / LinkedIn",
+      "title": "Anthropic board service dates",
+      "date": null,
+      "url": "https://linkedin.com/in/luke-muehlhauser-15a09b26"
+    },
+    "gov-patil": {
+      "id": "gov-patil",
+      "publisher": "Anthropic",
+      "title": "Rahul Patil joins as chief technology officer",
+      "date": "2025-10-07",
+      "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic"
+    },
+    "gov-rao": {
+      "id": "gov-rao",
+      "publisher": "Anthropic",
+      "title": "Krishna Rao joins as chief financial officer",
+      "date": "2024-05-21",
+      "url": "https://www.anthropic.com/news/krishna-rao-joins-anthropic"
+    },
+    "gov-sasha": {
+      "id": "gov-sasha",
+      "publisher": "Axios",
+      "title": "Anthropic promotes Sasha de Marigny to chief communications officer",
+      "date": "2025-11-20",
+      "url": "https://www.axios.com/2025/11/20/anthropic-sasha-de-marigny-chief-communications-officer"
+    },
+    "gov-smith": {
+      "id": "gov-smith",
+      "publisher": "Anthropic",
+      "title": "Appointment of first chief commercial officer",
+      "date": "2025-07-15",
+      "url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic"
+    },
+    "gov-smith-dates": {
+      "id": "gov-smith-dates",
+      "publisher": "Humana",
+      "title": "Paul J. Smith, board biography",
+      "date": null,
+      "url": "https://humana.gcs-web.com/board-member/paul-smith"
+    },
+    "gov-tino": {
+      "id": "gov-tino",
+      "publisher": "Anthropic",
+      "title": "Mariano-Florentino Cuéllar joins the trust and two initial trustees leave",
+      "date": "2026-01-21",
+      "url": "https://www.anthropic.com/news/mariano-florentino-long-term-benefit-trust"
+    },
+    "gov-vas": {
+      "id": "gov-vas",
+      "publisher": "Anthropic",
+      "title": "Vas Narasimhan joins the board",
+      "date": "2026-04-14",
+      "url": "https://www.anthropic.com/news/narasimhan-board"
+    },
+    "gov-vora": {
+      "id": "gov-vora",
+      "publisher": "Mike Krieger / LinkedIn",
+      "title": "Ami Vora joins Anthropic as head of product",
+      "date": "2025-12-10",
+      "url": "https://www.linkedin.com/posts/mikekrieger_i-couldnt-be-more-excited-to-welcome-ami-activity-7404325430276923392-wtXx"
     },
     "hassabis": {
       "id": "hassabis",
@@ -1509,6 +4050,27 @@
       "date": "2026-11-19",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
     },
+    "ironarc": {
+      "id": "ironarc",
+      "publisher": "IronArc Ventures",
+      "title": "First investment in April 2023 at Series C",
+      "date": "2026-11-19",
+      "url": "https://www.linkedin.com/posts/ironarc-ventures_today-anthropic-is-officially-public-trading-activity-7529324896305364992-mbQZ"
+    },
+    "ironarc-adv": {
+      "id": "ironarc-adv",
+      "publisher": "IronArc Management / SEC IAPD",
+      "title": "September 2026 brochure, Item 4, managed vehicles including GA-IP Opportunities II",
+      "date": null,
+      "url": "https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1058145"
+    },
+    "ironarc-sec": {
+      "id": "ironarc-sec",
+      "publisher": "Iron Pine GoldenArc / SEC",
+      "title": "Anthropic – Iron Pine GoldenArc Co-Invest, LLC, Form D",
+      "date": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1975481/000197548123000001/0001975481-23-000001.txt"
+    },
     "labs": {
       "id": "labs",
       "publisher": "Anthropic",
@@ -1523,6 +4085,27 @@
       "date": null,
       "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
     },
+    "lg": {
+      "id": "lg",
+      "publisher": "Maeil Business Newspaper",
+      "title": "Contemporary account names LG Technology Ventures among investors (Korean)",
+      "date": "2024-09-24",
+      "url": "https://www.mk.co.kr/news/it/11124091"
+    },
+    "lg-2023": {
+      "id": "lg-2023",
+      "publisher": "LG",
+      "title": "LG Technology Ventures expands portfolio to include Anthropic",
+      "date": "2023-11-20",
+      "url": "https://www.lgcorp.com/media/release/27647"
+    },
+    "lightspeed": {
+      "id": "lightspeed",
+      "publisher": "Lightspeed Venture Partners",
+      "title": "Anthropic portfolio record, stage and investment year",
+      "date": null,
+      "url": "https://www.lsvp.com/companies/anthropic.md"
+    },
     "lodin": {
       "id": "lodin",
       "publisher": "Faris Lodin",
@@ -1536,6 +4119,13 @@
       "title": "Anthropic Series A and B participation on the grants page",
       "date": null,
       "url": "https://macroscopic.org/grants"
+    },
+    "marigny": {
+      "id": "marigny",
+      "publisher": "Sasha de Marigny / LinkedIn",
+      "title": "Announcement of communications role",
+      "date": "2023-08-14",
+      "url": "https://www.linkedin.com/posts/sashademarigny_im-happy-to-share-that-ive-joined-anthropic-activity-7096938509881511936-o4kf"
     },
     "menlo": {
       "id": "menlo",
@@ -1558,6 +4148,20 @@
       "date": "2026-11-23",
       "url": "https://ceointerviews.ai/interview/3418876/"
     },
+    "mis": {
+      "id": "mis",
+      "publisher": "Al Moammar Information Systems / Saudi Exchange",
+      "title": "Disclosure of $5 million Anthropic Series D investment",
+      "date": null,
+      "url": "https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?anCat=66&anId=77914&cs=7200&locale=en"
+    },
+    "mis-date": {
+      "id": "mis-date",
+      "publisher": "Argaam",
+      "title": "MIS invests $5M in Anthropic",
+      "date": "2024-01-21",
+      "url": "https://www.argaam.com/en/article/articledetail/id/1699208"
+    },
     "newcomer": {
       "id": "newcomer",
       "publisher": "Newcomer",
@@ -1571,6 +4175,27 @@
       "title": "Pioneer Fund managing partner on the 2023 investment",
       "date": "2026-11-30",
       "url": "https://www.linkedin.com/posts/timsuzman_when-we-invested-in-anthropic-back-in-2023-activity-7533276787317936128-hLAQ"
+    },
+    "qualcomm": {
+      "id": "qualcomm",
+      "publisher": "Qualcomm Ventures",
+      "title": "December 2023 decision and January 2024 Series D close",
+      "date": "2026-11-19",
+      "url": "https://www.qualcommventures.com/insights/blog/anthropics-ipo-a-new-chapter-for-ai-built-on-trust/"
+    },
+    "raison": {
+      "id": "raison",
+      "publisher": "Raison",
+      "title": "Series C investment through partners",
+      "date": "2026-06-02",
+      "url": "https://raison.app/news/portfolio-companies/raison-and-anthropic-43x-in-three-years"
+    },
+    "raison-sale": {
+      "id": "raison-sale",
+      "publisher": "Raison",
+      "title": "Series C entry and sale of 87% in December 2023",
+      "date": "2024-01-25",
+      "url": "https://raison.app/news/news/raison-venture-fund-got-189-net-return-on-anthropic-shares"
     },
     "rao-sale": {
       "id": "rao-sale",
@@ -1600,6 +4225,13 @@
       "date": "2026-11-19",
       "url": "https://www.investing.com/news/stock-market-news/factboxwho-is-getting-rich-from-anthropics-record-ipo-5039646"
     },
+    "s1-issuances": {
+      "id": "s1-issuances",
+      "publisher": "Anthropic / SEC",
+      "title": "Amended registration statement, Item 15 — Series D investors and SAFE conversions",
+      "date": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+    },
     "s8": {
       "id": "s8",
       "publisher": "Anthropic / SEC",
@@ -1620,6 +4252,20 @@
       "title": "Strategic investments in Aleph Alpha, Anthropic and Cohere",
       "date": "2023-07-18",
       "url": "https://news.sap.com/2023/07/generative-ai-investments-aleph-alpha-anthropic-cohere/"
+    },
+    "sd-investors": {
+      "id": "sd-investors",
+      "publisher": "Business of San Diego",
+      "title": "Qualcomm and Intuit Ventures join via Menlo’s vehicle",
+      "date": "2024-02-23",
+      "url": "https://businessofsandiego.substack.com/p/san-diegos-qualcomm-and-intuit-ventures"
+    },
+    "seedlist": {
+      "id": "seedlist",
+      "publisher": "Seedlist",
+      "title": "Anthropic investor directory",
+      "date": null,
+      "url": "https://seedlist.com/startups/anthropic"
     },
     "series-a": {
       "id": "series-a",
@@ -1649,12 +4295,26 @@
       "date": "2023-05-23",
       "url": "https://www.anthropic.com/news/anthropic-series-c"
     },
+    "series-c-press": {
+      "id": "series-c-press",
+      "publisher": "SiliconANGLE",
+      "title": "Retrospective list of reported Series C participants",
+      "date": "2023-12-20",
+      "url": "https://siliconangle.com/2023/12/20/ai-startup-anthropic-reportedly-talks-raise-750m-15b-valuation/"
+    },
     "seven-rivers": {
       "id": "seven-rivers",
       "publisher": "Seven Rivers Capital",
       "title": "Anthropic portfolio entry and exit",
       "date": null,
       "url": "https://seven-rivers-capital.com/portfolio/anthropic/"
+    },
+    "sf-d": {
+      "id": "sf-d",
+      "publisher": "Salesforce Ventures",
+      "title": "Behind the investment, Series C through G",
+      "date": "2026-02-12",
+      "url": "https://salesforceventures.com/perspectives/behind-the-investment-anthropic/"
     },
     "singapore": {
       "id": "singapore",
@@ -1705,6 +4365,104 @@
       "date": "2023-08-13",
       "url": "https://news.sktelecom.com/197426"
     },
+    "staff-behnam-neyshabur": {
+      "id": "staff-behnam-neyshabur",
+      "publisher": "neyshabur.net",
+      "title": "Behnam Neyshabur — 2024 leadership or research role",
+      "date": null,
+      "url": "https://www.neyshabur.net/"
+    },
+    "staff-durk-kingma": {
+      "id": "staff-durk-kingma",
+      "publisher": "techcrunch.com",
+      "title": "Durk Kingma — 2024 leadership or research role",
+      "date": null,
+      "url": "https://techcrunch.com/2024/10/01/anthropic-hires-openai-co-founder-durk-kingma/"
+    },
+    "staff-history": {
+      "id": "staff-history",
+      "publisher": "AI Watch",
+      "title": "Anthropic — list of positions (last major data update)",
+      "date": "2025-05-26",
+      "url": "https://www.causeprioritization.org/?organization=Anthropic"
+    },
+    "staff-jack-lindsey": {
+      "id": "staff-jack-lindsey",
+      "publisher": "jlindsey15.github.io",
+      "title": "Jack Lindsey — 2024 leadership or research role",
+      "date": null,
+      "url": "https://jlindsey15.github.io/"
+    },
+    "staff-jack-lindsey-2": {
+      "id": "staff-jack-lindsey-2",
+      "publisher": "aidb.news",
+      "title": "Jack Lindsey — 2024 leadership or research role",
+      "date": null,
+      "url": "https://aidb.news/researchers/jack-lindsey"
+    },
+    "staff-jacob-klein": {
+      "id": "staff-jacob-klein",
+      "publisher": "linkedin.com",
+      "title": "Jacob Klein — 2024 leadership or research role",
+      "date": null,
+      "url": "https://www.linkedin.com/posts/jacob-klein-4286a226_after-building-the-trust-and-safety-organization-activity-7208131209309081600-oWvG"
+    },
+    "staff-jan-leike": {
+      "id": "staff-jan-leike",
+      "publisher": "techcrunch.com",
+      "title": "Jan Leike — 2024 leadership or research role",
+      "date": null,
+      "url": "https://techcrunch.com/2024/05/28/anthropic-hires-former-openai-safety-lead-to-head-up-new-team/"
+    },
+    "staff-john-schulman": {
+      "id": "staff-john-schulman",
+      "publisher": "techcrunch.com",
+      "title": "John Schulman — 2024 leadership or research role",
+      "date": null,
+      "url": "https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic/"
+    },
+    "staff-john-schulman-2": {
+      "id": "staff-john-schulman-2",
+      "publisher": "techcrunch.com",
+      "title": "John Schulman — 2024 leadership or research role",
+      "date": null,
+      "url": "https://techcrunch.com/2025/02/06/openai-co-founder-john-schulman-leaves-anthropic-after-just-five-months/"
+    },
+    "staff-julian-schrittwieser": {
+      "id": "staff-julian-schrittwieser",
+      "publisher": "julian.ac",
+      "title": "Julian Schrittwieser — 2024 leadership or research role",
+      "date": null,
+      "url": "https://www.julian.ac/blog/2024/10/28/joining-anthropic/"
+    },
+    "staff-sarah-heck": {
+      "id": "staff-sarah-heck",
+      "publisher": "linkedin.com",
+      "title": "Sarah Heck — 2024 leadership or research role",
+      "date": null,
+      "url": "https://linkedin.com/in/hecksk"
+    },
+    "staff-sarah-heck-2": {
+      "id": "staff-sarah-heck-2",
+      "publisher": "linkedin.com",
+      "title": "Sarah Heck — 2024 leadership or research role",
+      "date": null,
+      "url": "https://www.linkedin.com/posts/hecksk_been-in-stealth-mode-at-anthropic-for-a-few-activity-7209590234177519619-eBsC"
+    },
+    "sv-bloomberg": {
+      "id": "sv-bloomberg",
+      "publisher": "Bloomberg via Yahoo Finance",
+      "title": "VC firms backing both Anthropic and OpenAI",
+      "date": "2026-02-11",
+      "url": "https://finance.yahoo.com/news/vcs-break-taboo-backing-both-192807614.html"
+    },
+    "sv-timeline": {
+      "id": "sv-timeline",
+      "publisher": "SV Angel",
+      "title": "Firm timeline, 2023 AI investments",
+      "date": null,
+      "url": "https://svaai.vc/about"
+    },
     "taavet": {
       "id": "taavet",
       "publisher": "Scaling Europe",
@@ -1732,6 +4490,13 @@
       "title": "Personal account of investing in the Series C",
       "date": "2026-05-30",
       "url": "https://www.linkedin.com/posts/dweisburd_in-2023-i-invested-in-anthropics-series-activity-7466483307652825088-HVWI"
+    },
+    "west-quad": {
+      "id": "west-quad",
+      "publisher": "Andreas Penna",
+      "title": "West Quad’s general partner describes participation since Series D",
+      "date": "2025-09-02",
+      "url": "https://www.linkedin.com/posts/andreaspenna_anthropic-raises-13b-series-f-at-183b-valuation-activity-7368686248154144771-R2CD"
     },
     "wikus": {
       "id": "wikus",

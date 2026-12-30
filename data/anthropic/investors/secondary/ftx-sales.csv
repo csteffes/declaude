@@ -1,0 +1,3 @@
+tranche,schedule_date,order_date,shares,amount_usd,source_ids,seller_id,unit_price_usd_x10000
+1,2024-03-25,2024-04-08,29465891,884109327,ftx-1-list|ftx-1-psa|ftx-1-order,clifton-bay,300045
+2,2024-05-31,2024-06-13,15073349,452268300,ftx-2-list|ftx-2-psa|ftx-2-order,clifton-bay,300045

@@ -1,15 +1,27 @@
 id,publisher,title,date,url
+7gc,7GC,"7GC II portfolio semi-annual update, Q1 investment alongside Menlo",2024-09-01,https://www.7gc.co/news/7gc-2024-portfolio-update
 acapital,A.Capital,Anthropic portfolio entry,2023-10-29,https://acapital.com/portfolio/anthropic
+agc,Salman Masaud / Australian Gulf Capital,Reported Series B share acquisition through FTX liquidation,2024-05-13,https://www.linkedin.com/posts/salman-masaud-ca-430b1b44_ai-anthropic-investmentopportunity-activity-7195758761041416192--6k9
 albert-2023,Anthropic / LinkedIn,Anthropic introduces prompt engineer Alex Albert,2023-08-28,https://www.linkedin.com/posts/anthropicresearch_anthropic-prompt-engineer-alex-alberts-top-activity-7101967706651848704-nId5
 amazon,Anthropic,Expanding access to safer AI with Amazon,2023-09-25,https://www.anthropic.com/news/anthropic-amazon
+amazon-10k,Amazon / SEC,"2024 Form 10-K, convertible investments in Anthropic",2025-02-07,https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm
+amazon-2024,Anthropic,Powering AI development with AWS,2024-11-22,https://www.anthropic.com/news/anthropic-amazon-trainium
 amazon-filing,Amazon / SEC,"Q1 2024 Form 10-Q, Financial Instruments, Non-Marketable Investments",2024-05-01,https://www.sec.gov/Archives/edgar/data/1018724/000101872424000083/R9.htm
 ameisen-2023,Emmanuel Ameisen / LinkedIn,Joining Anthropic as a research engineer on the product team,2023-05-04,https://www.linkedin.com/posts/ameisen_im-excited-to-announce-that-ive-recently-activity-7059911322506858496-a7rH
 anjney,Andreessen Horowitz,Anjney Midha biography and angel portfolio,,https://a16z.com/author/anjney-midha/
+ark-23,ARK Venture Fund / SEC,"Schedule of investments at October 31, 2023, restricted securities, Anthropic C-1",,https://www.sec.gov/Archives/edgar/data/1905088/000175272423294340/AIA0010_ARK10.31.23.htm
+ark-24,ARK Venture Fund / SEC,"Schedule of investments at October 31, 2024, Anthropic C-1",,https://www.sec.gov/Archives/edgar/data/1905088/000175272424296178/AIA0010_ARK10.31.2024.htm
+augurey-a,Augurey Ventures / SEC,"III LLC, Series Anthropic A — Form D, first sale May 2024",,https://www.sec.gov/Archives/edgar/data/2025320/0002025345-24-000002.txt
+augurey-b,Augurey Ventures / SEC,"I LLC, Series Anthropic B — Form D, first sale August 2024",,https://www.sec.gov/Archives/edgar/data/2036135/000203613524000001/0002036135-24-000001.txt
+augurey-b2,Augurey Ventures / SEC,"II LLC, Series Anthropic B — Form D, first sale August 2024",,https://www.sec.gov/Archives/edgar/data/2036136/000203613624000001/0002036136-24-000001.txt
 bae,Juhan Bae / LinkedIn,Residency and technical staff dates,,https://www.linkedin.com/in/juhanbae
 balwit,Avital Balwit,How I use Claude,2024-10-09,https://www.avitalbalwit.com/post/how-i-use-claude
 boydas,Sahin Boydas,What I learned from investing in Anthropic,2026-02-11,https://sahin.io/blog/what-i-learned-from-investing-in-anthropic-early
 brown,Tom Brown / US District Court for DC,"Declaration in US v. Google, docket 1165-2, paragraph 11",2025-02-14,https://storage.courtlistener.com/recap/gov.uscourts.dcd.223205/gov.uscourts.dcd.223205.1165.2.pdf
 buckhill,Buckhill Capital,Buckhill Capital invests in Anthropic,2023-06-27,https://www.buckhillcapital.com/buckhill-capital-invests-in-anthropic-to-advance-safety-in-artificial-intelligence-advancements/
+bvp,Bessemer Venture Partners,Why we backed Anthropic,2024-10-22,https://www.bvp.com/news/why-we-invested-in-anthropic
+bvp-confirm,Byron Deeter / Bessemer,First investment in spring 2024 at Series D,2026-05-28,https://www.linkedin.com/posts/byrondeeter_anthropic-raises-65b-in-series-h-funding-activity-7465878243854737408-g7Wz
+bvp-d,Grace Ma / Bessemer Venture Partners,Describes first participation at Series D,2026-02-12,https://www.linkedin.com/posts/gracejhma_anthropic-a-once-in-a-generation-ai-company-activity-7427814260912873473-j02t
 carter,Shan Carter / LinkedIn,Interpretability role history,,https://www.linkedin.com/in/shan-carter
 cheng,Newton Cheng / LinkedIn,Residency and research scientist history,,https://www.linkedin.com/in/newton-cheng-71084a16b
 circuits-2021,Anthropic / Transformer Circuits,A Mathematical Framework for Transformer Circuits,2021-12-22,https://transformer-circuits.pub/2021/framework/
@@ -21,25 +33,68 @@ cnbc,CNBC,Anthropic IPO will create thousands of multimillionaire employees,2026
 constitutional-2022,Anthropic / arXiv,Constitutional AI: Harmlessness from AI Feedback (v1),2022-12-15,https://arxiv.org/pdf/2212.08073v1
 cornell,Cornell University,Particle theory alumni directory,,https://www.classe.cornell.edu/Research/ParticleTheory/TheoryStudents.html
 crunchbase-c,Crunchbase,Series C investor database entry,,https://www.crunchbase.com/funding_round/anthropic-series-c--c12aea10
+crunchbase-d,Crunchbase,Series D database entry,,https://www.crunchbase.com/funding_round/anthropic-series-d--88e90601
+damac,DAMAC Group,DAMAC reports $50M FTX share purchase,2024-07-08,https://www.prnewswire.com/news-releases/damac-group-announces-increased-investment-in-artificial-intelligence-sector-with-notable-investments-in-anthropic-xai-and-mistral-302190907.html
 daniela-sale,Daniela Amodei / SEC,"Form 4, Table I, code S",2026-11-23,https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/0002158120-26-000003.txt
 dario-sale,Dario Amodei / SEC,"Form 4, Table I, code S",2026-11-23,https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/0002157947-26-000004.txt
 database-a,Crunchbase,Series A investor database entry,,https://www.crunchbase.com/funding_round/anthropic-series-a--61db4cbd
 database-b,Crunchbase,Series B investor database entry,,https://www.crunchbase.com/funding_round/anthropic-series-b--cbef655b
 database-c,FSOME,Series C investor database entry,,https://fsome.com/funding/anthropic-series-c-6472975
+database-d,FSOME,"Series D database entry, 13 listed backers",,https://fsome.com/funding/anthropic-series-d-6326271
 dealroom,Dealroom,"Anthropic funding history, May 2021 and April 2022 entries",,https://app.dealroom.co/companies/anthropic1
 decisions-2023,Anthropic / arXiv,Evaluating and Mitigating Discrimination in Language Model Decisions (v1),2023-12-06,https://arxiv.org/pdf/2312.03689v1
 divestment,"UK Department for Science, Innovation and Technology","Ian Hogarth’s declared outside interests, section 3.1 (updated)",2025-02-24,https://www.gov.uk/government/publications/ian-hogarths-declared-outside-interests/ian-hogarths-declared-outside-interests
 early-staff,AI Business,"Eleven OpenAI Employees Break Off to Establish Anthropic, Raise $124 Million",2021-06-02,https://aibusiness.com/verticals/eleven-openai-employees-break-off-to-establish-anthropic-raise-124m
 elhage-2021,Nelson Elhage,Distributed cloud builds for everyone — Life update,2021-06-01,https://buttondown.com/nelhage/archive/blog-post-distributed-cloud-builds-for-everyone/
 evals-2022,Anthropic and collaborators / arXiv,Discovering Language Model Behaviors with Model-Written Evaluations (v1),2022-12-19,https://arxiv.org/pdf/2212.09251v1
+fidelity-d-01,Fidelity / SEC,"Fidelity Series Blue Chip Growth Fund — schedule at 2024-10-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/754510/000175272424297828/QTLY_2611_20241031.htm
+fidelity-d-02,Fidelity / SEC,"Fidelity Select Portfolios: Technology Portfolio — schedule at 2024-11-30, restricted securities",,https://www.sec.gov/Archives/edgar/data/320351/000175272425015334/QTLY_64_20241130.htm
+fidelity-d-03,Fidelity / SEC,"Fidelity Advisor Growth Opportunities Fund — schedule at 2024-08-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/722574/000175272424242855/QTLY_223_20240831.htm
+fidelity-d-04,Fidelity / SEC,"Fidelity Blue Chip Growth K6 Fund — schedule at 2024-10-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/754510/000175272424297805/QTLY_2945_20241031.htm
+fidelity-d-05,Fidelity / SEC,"Fidelity Advisor Series Growth Opportunities Fund — schedule at 2024-08-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/722574/000175272424242854/QTLY_2614_20240831.htm
+fidelity-d-06,Fidelity / SEC,"Fidelity Growth Company K6 Fund — schedule at 2024-08-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/707823/000175272424243097/QTLY_3458_20240831.htm
+fidelity-d-07,Fidelity / SEC,"Fidelity Series Growth Company Fund — schedule at 2024-08-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/707823/000175272424243096/QTLY_2610_20240831.htm
+fidelity-d-08,Fidelity / SEC,"Fidelity VIP Technology Portfolio — schedule at 2024-09-30, restricted securities",,https://www.sec.gov/Archives/edgar/data/720318/000175272424266921/QTLY_154_20240930.htm
+fidelity-d-09,Fidelity / SEC,"Fidelity VIP Growth Opportunities Portfolio — schedule at 2024-09-30, restricted securities",,https://www.sec.gov/Archives/edgar/data/927384/000175272424266884/QTLY_617_20240930.htm
+fidelity-d-10,Fidelity / SEC,"Fidelity Blue Chip Growth Fund — schedule at 2024-10-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/754510/000175272424297827/QTLY_312_20241031.htm
+fidelity-d-11,Fidelity / SEC,"Fidelity Advisor Technology Fund — schedule at 2024-10-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/315700/000175272424297875/QTLY_187_20241031.htm
+fidelity-d-12,Fidelity / SEC,"Fidelity Growth Company Fund — schedule at 2024-08-31, restricted securities",,https://www.sec.gov/Archives/edgar/data/707823/000175272424242898/QTLY_25_20240831.htm
+fidelity-overview,Morningstar,How Fidelity built its Anthropic bet,2026-11-09,https://www.morningstar.com/funds/how-fidelity-built-its-anthropic-bet
 firestreak,Walter Kortschak,Firestreak Ventures and the Series C,2026-11-19,https://www.linkedin.com/posts/wkortschak_congrats-to-dario-and-the-entire-team-at-activity-7529303157173071872-2Ev-
 forfeiture,Business Insider,Government sale of the forfeited Anthropic shares,2026-10-27,https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10
 fort,Stanislav Fort / LinkedIn,Departure from Anthropic,2023-02-15,https://www.linkedin.com/posts/stanislav-fort_im-incredibly-grateful-for-the-enriching-activity-7031654107417337856-mORf
+ftx-1-list,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 10348-1 — Revised list of purchasers, shares and aggregate purchase price",2024-03-25,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10348.1.pdf
+ftx-1-order,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 11460 — Order authorizing and approving first Anthropic sale",2024-04-08,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.11460.0.pdf
+ftx-1-psa,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 10348-3 — Revised Schedule A, affiliates and per-share price",2024-03-25,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10348.3.pdf
+ftx-2-list,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 16380-1 — List of purchasers, shares and aggregate purchase price",2024-05-31,https://restructuring.ra.kroll.com/FTX/ExternalCall-DownloadPDF?id1=MzExNDkyOA%3D%3D&id2=0
+ftx-2-order,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 17380 — Order authorizing and approving second Anthropic sale",2024-06-13,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.17380.0.pdf
+ftx-2-psa,"US Bankruptcy Court, District of Delaware","FTX 22-11068, docket 16380-3 — Purchase and sale agreement, Schedule A",2024-05-31,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.16380.3.pdf
+ftx-first-declarations,"US Bankruptcy Court, District of Delaware","FTX 22-11068, 10241-4 — purchaser declarations including HOF, GA-IP and Hermitage",2024-03-22,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.10241.4.pdf
 ftx-sale,The Block,FTX offloads remaining Anthropic shares,2024-06-01,https://www.theblock.co/news/markets/2024-06-01-ftx-offloads-remaining-anthropic-shares-as-bankruptcy-cost-surpasses-700-million-298010
+ftx-second-declarations,"US Bankruptcy Court, District of Delaware","FTX 22-11068, 16380-4 — purchaser declarations including both SCVC funds",2024-05-31,https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.16380.4.pdf
+fundrise,Fundrise / SEC,"Growth Tech Fund, LLC, schedule at December 31, 2024, restricted investments and note 4",,https://www.sec.gov/Archives/edgar/data/1867090/000175272425037940/04400.htm
 gerko,The Telegraph,British trader set for windfall from Anthropic float,2026-11-15,https://www.telegraph.co.uk/business/2026/11/15/city-set-for-15bn-boost-from-anthropic-float/
 goldie,Anna Goldie / LinkedIn,Technical staff history,,https://www.linkedin.com/in/adgoldie
 google-bloomberg,Bloomberg,Google invests almost $400 million in Anthropic,2023-02-03,https://www.bloomberg.com/news/articles/2023-02-03/google-invests-almost-400-million-in-ai-startup-anthropic
 google-ft,The Verge citing Financial Times,"Google’s initial investment, reported at about $300 million",2023-02-03,https://www.theverge.com/2023/2/3/23584540/google-anthropic-investment-300-million-openai-chatgpt-rival-claude
+gov-board,Anthropic,Board of directors and LTBT,,https://investor.anthropic.com/leadership-governance/board-of-directors-and-ltbt/default.aspx
+gov-cuellar,Anthropic,Tino Cuéllar to serve as chief global affairs officer,2026-08-04,https://www.anthropic.com/news/tino-cuellar
+gov-hannah,Hannah Pritchett / LinkedIn,Chief people officer start date,,https://linkedin.com/in/hannah-pritchett-261b0a74
+gov-hastings,Anthropic,Reed Hastings joins the board,2025-05-28,https://www.anthropic.com/news/reed-hastings
+gov-kreps,Anthropic,Jay Kreps joins and Luke Muehlhauser steps down,2024-05-29,https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors
+gov-krieger,Anthropic,Mike Krieger joins as chief product officer,2024-05-15,https://www.anthropic.com/news/mike-krieger-joins-anthropic
+gov-liddell,Anthropic,Chris Liddell joins the board,2026-02-13,https://www.anthropic.com/news/chris-liddell-appointed-anthropic-board
+gov-liddell-buy,Christopher Liddell / SEC,Form 4 on November 20 IPO share purchases,2026-11-23,https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/0001221820-26-000005.txt
+gov-ltbt,Anthropic,"The Long-Term Benefit Trust, including October 2026 roster and prior trustee departure footnote",2023-09-19,https://www.anthropic.com/news/the-long-term-benefit-trust
+gov-luke,Luke Muehlhauser / LinkedIn,Anthropic board service dates,,https://linkedin.com/in/luke-muehlhauser-15a09b26
+gov-patil,Anthropic,Rahul Patil joins as chief technology officer,2025-10-07,https://www.anthropic.com/news/rahul-patil-joins-anthropic
+gov-rao,Anthropic,Krishna Rao joins as chief financial officer,2024-05-21,https://www.anthropic.com/news/krishna-rao-joins-anthropic
+gov-sasha,Axios,Anthropic promotes Sasha de Marigny to chief communications officer,2025-11-20,https://www.axios.com/2025/11/20/anthropic-sasha-de-marigny-chief-communications-officer
+gov-smith,Anthropic,Appointment of first chief commercial officer,2025-07-15,https://www.anthropic.com/news/paul-smith-to-join-anthropic
+gov-smith-dates,Humana,"Paul J. Smith, board biography",,https://humana.gcs-web.com/board-member/paul-smith
+gov-tino,Anthropic,Mariano-Florentino Cuéllar joins the trust and two initial trustees leave,2026-01-21,https://www.anthropic.com/news/mariano-florentino-long-term-benefit-trust
+gov-vas,Anthropic,Vas Narasimhan joins the board,2026-04-14,https://www.anthropic.com/news/narasimhan-board
+gov-vora,Mike Krieger / LinkedIn,Ami Vora joins Anthropic as head of product,2025-12-10,https://www.linkedin.com/posts/mikekrieger_i-couldnt-be-more-excited-to-welcome-ami-activity-7404325430276923392-wtXx
 graham-2025,U.S. House of Representatives,Logan Graham — witness biography and professional experience,2025-12-17,https://docs.house.gov/meetings/HM/HM08/20251217/118723/HHRG-119-HM08-Bio-GrahamPhDL-20251217.pdf
 greylock,Greylock,"Anthropic portfolio entry, first partnership in Series F",,https://greylock.com/portfolio/anthropic/
 hassabis,ChosunBiz citing Financial Times,Demis Hassabis on investing early in Anthropic,2026-05-19,https://biz.chosun.com/en/en-it/2026/05/19/X4DB7N5LDZHFTFRF4LC34WZ5Z4/
@@ -50,26 +105,39 @@ iaconelli-2023,Diego Iaconelli / LinkedIn,Accepting a role on the technical staf
 ics,ICS,Secondary market exit announcement,2023-11-30,https://www.linkedin.com/posts/ics-growth_time-to-celebrate-we-are-exiting-our-stake-activity-7135828461524242433-KKIp
 influence-2023,Anthropic / arXiv,Studying Large Language Model Generalization with Influence Functions (v1),2023-08-07,https://arxiv.org/pdf/2308.03296v1
 ipo,Anthropic / SEC,"Final IPO prospectus, Form 424B4",2026-11-19,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+ironarc,IronArc Ventures,First investment in April 2023 at Series C,2026-11-19,https://www.linkedin.com/posts/ironarc-ventures_today-anthropic-is-officially-public-trading-activity-7529324896305364992-mbQZ
+ironarc-adv,IronArc Management / SEC IAPD,"September 2026 brochure, Item 4, managed vehicles including GA-IP Opportunities II",,https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1058145
+ironarc-sec,Iron Pine GoldenArc / SEC,"Anthropic – Iron Pine GoldenArc Co-Invest, LLC, Form D",,https://www.sec.gov/Archives/edgar/data/1975481/000197548123000001/0001975481-23-000001.txt
 karina-2022,Karina Nguyen,"I am joining Anthropic, AI safety research lab",2022-10-28,https://karinanguyen.com/writing/joiningsafetylab/
 kvist-2025,VentureBeat,Early Anthropic hire raises $15M to insure AI agents and help startups deploy safely,2025-07-23,https://venturebeat.com/infrastructure/former-anthropic-exec-raises-15m-to-insure-ai-agents-and-help-startups-deploy-safely
 lab-2021,Anthropic / arXiv,A General Language Assistant as a Laboratory for Alignment (v3),2021-12-09,https://arxiv.org/pdf/2112.00861v3
 labs,Anthropic,Introducing Labs,2026-01-13,https://www.anthropic.com/news/introducing-anthropic-labs
 leaders,Anthropic,Co-founders and executives,,https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx
+lg,Maeil Business Newspaper,Contemporary account names LG Technology Ventures among investors (Korean),2024-09-24,https://www.mk.co.kr/news/it/11124091
+lg-2023,LG,LG Technology Ventures expands portfolio to include Anthropic,2023-11-20,https://www.lgcorp.com/media/release/27647
+lightspeed,Lightspeed Venture Partners,"Anthropic portfolio record, stage and investment year",,https://www.lsvp.com/companies/anthropic.md
 lodin,Faris Lodin,Personal account of investing in 2023,2026-11-20,https://www.linkedin.com/posts/farislodin_520x-i-invested-in-anthropic-back-activity-7529338844249313280-liqt
+luigi,Lombardstreet Ventures,Luigi Bajetti biography and investments,,https://lombardstreet.vc/team/luigi-bajetti/
 macroscopic,Macroscopic Ventures,Anthropic Series A and B participation on the grants page,,https://macroscopic.org/grants
 marigny,Sasha de Marigny / LinkedIn,Announcement of communications role,2023-08-14,https://www.linkedin.com/posts/sashademarigny_im-happy-to-share-that-ive-joined-anthropic-activity-7096938509881511936-o4kf
 menlo,Menlo Ventures,An extraordinary journey celebrating Anthropic’s IPO,2026-11-19,https://menlovc.com/perspective/an-extraordinary-journey-celebrating-anthropics-ipo/
 metaplanet,Metaplanet,"Anthropic investment, portfolio year 2021",,https://metaplanet.com/portfolio/anthropic
 midha,20VC via CEOInterviews.AI,Anjney Midha on backing Anthropic in its founding round,2026-11-23,https://ceointerviews.ai/interview/3418876/
 mirhoseini,Azalia Mirhoseini / LinkedIn,Technical staff history,,https://www.linkedin.com/in/azalia-mirhoseini-a5308522
+mis,Al Moammar Information Systems / Saudi Exchange,Disclosure of $5 million Anthropic Series D investment,,https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details?anCat=66&anId=77914&cs=7200&locale=en
+mis-date,Argaam,MIS invests $5M in Anthropic,2024-01-21,https://www.argaam.com/en/article/articledetail/id/1699208
+mvp,Manhattan Venture Partners,Portfolio entry lists Anthropic without a transaction date,,https://www.mvp.vc/companies/anthropic
 nanda,Neel Nanda / LinkedIn,Technical staff dates,,https://www.linkedin.com/in/neel-nanda-993580151
 newcomer,Newcomer,The story of Anthropic’s cap table,2026-10-22,https://www.newcomer.co/p/the-story-of-anthropics-cap-table
+nmjff,CGF2021 / SEC,"Anthropic Series D NMJFF Apr 2024, Form D",,https://www.sec.gov/Archives/edgar/data/2022366/000202236624000001/0002022366-24-000001.txt
+notable,TechCrunch,"How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic",2026-11-22,https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/
 opinions-2023,Anthropic / arXiv,Towards Measuring the Representation of Subjective Global Opinions in Language Models (v1),2023-06-28,https://arxiv.org/pdf/2306.16388v1
 penn-2026,The Skip,"Inside PM at Anthropic: Who Makes It, and Who Doesn’t",2026-10-29,https://theskip.substack.com/p/inside-pm-at-anthropic
 pioneer,Tim Suzman,Pioneer Fund managing partner on the 2023 investment,2026-11-30,https://www.linkedin.com/posts/timsuzman_when-we-invested-in-anthropic-back-in-2023-activity-7533276787317936128-hLAQ
 principles-2023,Anthropic and collaborators / arXiv,Specific versus General Principles for Constitutional AI (v1),2023-10-20,https://arxiv.org/pdf/2310.13798v1
 qualcomm,Qualcomm Ventures,December 2023 decision and January 2024 Series D close,2026-11-19,https://www.qualcommventures.com/insights/blog/anthropics-ipo-a-new-chapter-for-ai-built-on-trust/
 raison,Raison,Series C investment through partners,2026-06-02,https://raison.app/news/portfolio-companies/raison-and-anthropic-43x-in-three-years
+raison-sale,Raison,Series C entry and sale of 87% in December 2023,2024-01-25,https://raison.app/news/news/raison-venture-fund-got-189-net-return-on-anthropic-shares
 rao-sale,Krishna Rao / SEC,"Form 4, Table I, November 27 exercise and sales",2026-12-01,https://www.sec.gov/Archives/edgar/data/2130357/0002158002-26-000003.txt
 reasoning-2023,Anthropic and collaborators / arXiv,Question Decomposition Improves the Faithfulness of Model-Generated Reasoning (v2),2023-07-25,https://arxiv.org/pdf/2307.11768v2
 red-team-2022,Anthropic / arXiv,"Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned (v2)",2022-11-22,https://arxiv.org/pdf/2209.07858v2
@@ -80,16 +148,20 @@ reuters-values,Reuters via Investing.com,Who is getting rich from Anthropic’s 
 rlhf-2022,Anthropic / arXiv,Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback (v1),2022-04-12,https://arxiv.org/pdf/2204.05862v1
 rose,Kevin Rose,Angel investing timeline,,https://www.kevinrose.com/about/timeline/
 roy-2023,Roy Williams / LinkedIn,I’ve joined Anthropic!,2023-05-20,https://www.linkedin.com/pulse/ive-joined-anthropic-roy-williams
+s1-issuances,Anthropic / SEC,"Amended registration statement, Item 15 — Series D investors and SAFE conversions",2026-11-17,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm
 s8,Anthropic / SEC,"Form S-8 resale prospectus, Selling Stockholders",2026-11-19,https://www.sec.gov/Archives/edgar/data/2130357/000162828026074934/anthropicpbc-sx8resale.htm
 sabbatical,NYU,Sam Bowman’s sabbatical as visiting researcher,2022-06-11,https://aiinstitute.nyu.edu/news/sam-bowman-promoted-to-associate-professor
 salesforce,Salesforce Ventures,"Anthropic goes public, March 2023 investment",2026-11-19,https://salesforceventures.com/perspectives/anthropic-goes-public/
 sap,SAP,"Strategic investments in Aleph Alpha, Anthropic and Cohere",2023-07-18,https://news.sap.com/2023/07/generative-ai-investments-aleph-alpha-anthropic-cohere/
+sd-investors,Business of San Diego,Qualcomm and Intuit Ventures join via Menlo’s vehicle,2024-02-23,https://businessofsandiego.substack.com/p/san-diegos-qualcomm-and-intuit-ventures
 seedlist,Seedlist,Anthropic investor directory,,https://seedlist.com/startups/anthropic
 series-a,Anthropic,Series A announcement,2021-05-28,https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems
 series-b,Anthropic,Series B announcement,2022-04-29,https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai
 series-b-checks,Business Insider,Investments by Ellison and Singh according to court records,2026-10-27,https://www.businessinsider.com/sam-bankman-fried-anthropic-ftx-caroline-ellison-nishad-singh-doj-2026-8
 series-c,Anthropic,Series C announcement,2023-05-23,https://www.anthropic.com/news/anthropic-series-c
+series-c-press,SiliconANGLE,Retrospective list of reported Series C participants,2023-12-20,https://siliconangle.com/2023/12/20/ai-startup-anthropic-reportedly-talks-raise-750m-15b-valuation/
 seven-rivers,Seven Rivers Capital,Anthropic portfolio entry and exit,,https://seven-rivers-capital.com/portfolio/anthropic/
+sf-d,Salesforce Ventures,"Behind the investment, Series C through G",2026-02-12,https://salesforceventures.com/perspectives/behind-the-investment-anthropic/
 sharma-2026,Forbes,Anthropic AI Safety Researcher Warns Of World ‘In Peril’ In Resignation,2026-02-09,https://www.forbes.com/sites/conormurray/2026/02/09/anthropic-ai-safety-researcher-warns-of-world-in-peril-in-resignation/
 singapore,Anthropic,Singapore office opening and government MOU,2026-10-14,https://www.anthropic.com/news/singapore-office-opening
 skaala,Ärileht,Skaala confirms its 2021 Series A participation (Estonian),2026-07-08,https://arileht.delfi.ee/artikkel/120595556/saladuslik-tehing-hinrikuse-skaala-investeeris-maailma-koige-kuumemasse-firmasse-juba-viie-aasta-eest
@@ -98,8 +170,77 @@ skaala-team,Estonian World,Hinrikus and Tamkivi invested via Skaala,2026-11-19,h
 skt,SK Telecom,Additional investment following SK Telecom Venture Capital,2023-08-13,https://news.sktelecom.com/en/699
 skt-filing,SK Telecom / SEC,"2023 Form 20-F, August minority equity purchase",2024-04-29,https://www.sec.gov/Archives/edgar/data/1015650/000119312524119709/d610408d20f.htm
 skt-kr,SK Telecom,May Series C investment and August strategic deal (Korean),2023-08-13,https://news.sktelecom.com/197426
+staff-akila-srinivasan,portal.onersac.com,Akila Srinivasan — work history and role evidence,,https://portal.onersac.com/explore/library/participant/E979CCD95B454951B210882D2E4D3386
+staff-akila-srinivasan-2,linkedin.com,Akila Srinivasan — work history and role evidence,,https://linkedin.com/in/akilsrin
+staff-behnam-neyshabur,neyshabur.net,Behnam Neyshabur — 2024 leadership or research role,,https://www.neyshabur.net/
+staff-c-daniel-freeman,linkedin.com,C. Daniel Freeman — work history and role evidence,,https://linkedin.com/in/daniel-freeman-6952136
+staff-c-daniel-freeman-2,anthropic.com,C. Daniel Freeman — work history and role evidence,,https://www.anthropic.com/research/project-fetch-phase-two
+staff-david-duvenaud,linkedin.com,David Duvenaud — work history and role evidence,,https://linkedin.com/in/david-duvenaud-86940438
+staff-david-duvenaud-2,cs.toronto.edu,David Duvenaud — work history and role evidence,,https://www.cs.toronto.edu/%7eduvenaud/resume.pdf
+staff-david-duvenaud-3,web.cs.toronto.edu,David Duvenaud — work history and role evidence,,https://web.cs.toronto.edu/news-events/news/david-duvenaud-wins-cs-can-info-can-outstanding-early-career-computer-science-researcher-award
+staff-durk-kingma,techcrunch.com,Durk Kingma — 2024 leadership or research role,,https://techcrunch.com/2024/10/01/anthropic-hires-openai-co-founder-durk-kingma/
+staff-elena-leichty,linkedin.com,Elena Leichty — work history and role evidence,,https://linkedin.com/in/elena-leichty-a88165b
+staff-elena-leichty-2,news.bloomberglaw.com,Elena Leichty — work history and role evidence,,https://news.bloomberglaw.com/in-house-counsel/anthropic-names-new-general-counsel-ahead-of-long-awaited-ipo
+staff-emma-kennedy,linkedin.com,Emma Kennedy — work history and role evidence,,https://linkedin.com/in/emmahkennedy
+staff-emma-kennedy-2,theorg.com,Emma Kennedy — work history and role evidence,,https://theorg.com/org/anthropic/person/emma-kennedy
+staff-francesco-mosconi,hintwise.ai,Francesco Mosconi — work history and role evidence,,https://www.hintwise.ai/company/anthropic/employees/francesco-mosconi
+staff-francesco-mosconi-2,aventure.vc,Francesco Mosconi — work history and role evidence,,https://aventure.vc/people/francesco-mosconi
+staff-hannah-li,linkedin.com,Hannah Li — work history and role evidence,,https://linkedin.com/in/hli7
+staff-hannah-li-2,zenn.dev,Hannah Li — work history and role evidence,,https://zenn.dev/kmotohas/articles/a36c1e11b3f029
 staff-history,AI Watch,Anthropic — list of positions (last major data update),2025-05-26,https://www.causeprioritization.org/?organization=Anthropic
+staff-ivan-vendrov,linkedin.com,Ivan Vendrov — work history and role evidence,,https://linkedin.com/in/ivanvendrov
+staff-ivan-vendrov-2,vendrov.ai,Ivan Vendrov — work history and role evidence,,https://www.vendrov.ai/
+staff-ivan-vendrov-3,nothinghuman.substack.com,Ivan Vendrov — work history and role evidence,,https://nothinghuman.substack.com/p/some-memories-of-early-anthropic
+staff-jack-lindsey,jlindsey15.github.io,Jack Lindsey — 2024 leadership or research role,,https://jlindsey15.github.io/
+staff-jack-lindsey-2,aidb.news,Jack Lindsey — 2024 leadership or research role,,https://aidb.news/researchers/jack-lindsey
+staff-jacob-klein,linkedin.com,Jacob Klein — 2024 leadership or research role,,https://www.linkedin.com/posts/jacob-klein-4286a226_after-building-the-trust-and-safety-organization-activity-7208131209309081600-oWvG
+staff-jan-leike,techcrunch.com,Jan Leike — 2024 leadership or research role,,https://techcrunch.com/2024/05/28/anthropic-hires-former-openai-safety-lead-to-head-up-new-team/
+staff-jeffrey-ladish,jeffreyladish.com,Jeffrey Ladish — work history and role evidence,,https://jeffreyladish.com/about/
+staff-jeffrey-ladish-2,linkedin.com,Jeffrey Ladish — work history and role evidence,,https://linkedin.com/in/jeffreyladish
+staff-jeffrey-ladish-3,arxiv.org,Jeffrey Ladish — work history and role evidence,,https://arxiv.org/abs/2212.08073
+staff-jesse-mu,eu.36kr.com,Jesse Mu — work history and role evidence,,https://eu.36kr.com/en/p/4079379879252868
+staff-jesse-mu-2,alphaxiv.org,Jesse Mu — work history and role evidence,,https://www.alphaxiv.org/@jesse-mu
+staff-jesse-mu-3,arxiv.org,Jesse Mu — work history and role evidence,,https://arxiv.org/abs/2401.05566
+staff-jesse-mu-4,500ai.org,Jesse Mu — work history and role evidence,,https://www.500ai.org/researchers/jesse-mu
+staff-joe-benton,jbenton1.substack.com,Joe Benton — work history and role evidence,,https://jbenton1.substack.com/p/why-i-left-anthropics-safety-team
+staff-joe-benton-2,joejbenton.com,Joe Benton — work history and role evidence,,https://joejbenton.com/Joe_Benton.pdf
+staff-joe-benton-3,turingtree.com,Joe Benton — work history and role evidence,,https://www.turingtree.com/people/joe-benton
+staff-john-schulman,techcrunch.com,John Schulman — 2024 leadership or research role,,https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic/
+staff-john-schulman-2,techcrunch.com,John Schulman — 2024 leadership or research role,,https://techcrunch.com/2025/02/06/openai-co-founder-john-schulman-leaves-anthropic-after-just-five-months/
+staff-jonathan-marcus,efinancialcareers.com,Jonathan Marcus — work history and role evidence,,https://www.efinancialcareers.com/news/2023/10/jump-trading-crypto-kanav-kariya
+staff-jonathan-marcus-2,linkedin.com,Jonathan Marcus — work history and role evidence,,https://linkedin.com/in/jonathanamarcus
+staff-jonathan-marcus-3,transformer-circuits.pub,Jonathan Marcus — work history and role evidence,,https://transformer-circuits.pub/2024/scaling-monosemanticity/
+staff-julian-schrittwieser,julian.ac,Julian Schrittwieser — 2024 leadership or research role,,https://www.julian.ac/blog/2024/10/28/joining-anthropic/
+staff-kathryn-wright,linkedin.com,Kathryn Wright — work history and role evidence,,https://linkedin.com/in/katyannwright
+staff-kathryn-wright-2,theorg.com,Kathryn Wright — work history and role evidence,,https://theorg.com/org/anthropic/person/kathryn-wright
+staff-kshitij-sachan,kshitijsachan.com,Kshitij Sachan — work history and role evidence,,https://kshitijsachan.com/
+staff-kshitij-sachan-2,linkedin.com,Kshitij Sachan — work history and role evidence,,https://linkedin.com/in/kshitij-sachan-70bb1615b
+staff-kshitij-sachan-3,alphaxiv.org,Kshitij Sachan — work history and role evidence,,https://www.alphaxiv.org/@kshitij-sachan
+staff-mark-pike,linkedin.com,Mark Pike — work history and role evidence,,https://linkedin.com/in/markpike
+staff-mark-pike-2,claude.com,Mark Pike — work history and role evidence,,https://claude.com/resources/articles/how-anthropic-uses-claude-legal
+staff-mike-lewis,linkedin.com,Mike Lewis — work history and role evidence,,https://linkedin.com/in/mikerlewis
+staff-mike-lewis-2,cosign.co,Mike Lewis — work history and role evidence,,https://cosign.co/mikerlewis
+staff-minae-kwon,linkedin.com,Minae Kwon — work history and role evidence,,https://linkedin.com/in/minae-kwon-baaa0b7a
+staff-minae-kwon-2,iliad.stanford.edu,Minae Kwon — work history and role evidence,,https://iliad.stanford.edu/people/
+staff-noah-tan,linkedin.com,Noah Tan — work history and role evidence,,https://linkedin.com/in/noahtan85136
+staff-rebecca-jacobs,linkedin.com,Rebecca Jacobs — work history and role evidence,,https://linkedin.com/in/rebecca-jacobs-7566026
+staff-rebecca-jacobs-2,iapp.org,Rebecca Jacobs — work history and role evidence,,https://iapp.org/conference/iapp-psr25/agenda/like-day-and-night-transformations-in-ai-safety-regulations-from-2024-to-2025
+staff-ruhua-jiang,linkedin.com,Ruhua Jiang — work history and role evidence,,https://linkedin.com/in/ruhua-j-79802454
+staff-ruhua-jiang-2,linkedin.com,Ruhua Jiang — work history and role evidence,,https://www.linkedin.com/posts/ruhua-j-79802454_research-engineer-universes-jobs-activity-7415552433914843136-SvG9
+staff-sarah-heck,linkedin.com,Sarah Heck — 2024 leadership or research role,,https://linkedin.com/in/hecksk
+staff-sarah-heck-2,linkedin.com,Sarah Heck — 2024 leadership or research role,,https://www.linkedin.com/posts/hecksk_been-in-stealth-mode-at-anthropic-for-a-few-activity-7209590234177519619-eBsC
+staff-simon-biggs,linkedin.com,Simon Biggs — work history and role evidence,,https://linkedin.com/in/biggssimon
+staff-simon-biggs-2,alphaxiv.org,Simon Biggs — work history and role evidence,,https://www.alphaxiv.org/@simon-biggs
+staff-simon-kornblith,linkedin.com,Simon Kornblith — work history and role evidence,,https://linkedin.com/in/simon-kornblith-54b2033a
+staff-simon-kornblith-2,simonster.com,Simon Kornblith — work history and role evidence,,https://simonster.com/
+staff-theodore-sumers,hintwise.ai,Theodore Sumers — work history and role evidence,,https://www.hintwise.ai/company/anthropic/employees/theodore-sumers
+staff-theodore-sumers-2,alphaxiv.org,Theodore Sumers — work history and role evidence,,https://www.alphaxiv.org/@theodore-sumers
+staff-thomas-buehner,linkedin.com,Thomas Buehner — work history and role evidence,,https://linkedin.com/in/tbuehner
+staff-thomas-buehner-2,theorg.com,Thomas Buehner — work history and role evidence,,https://theorg.com/org/anthropic/person/thomas-buehner
+staff-umang-shukla,linkedin.com,Umang Shukla — work history and role evidence,,https://linkedin.com/in/umangshukla
+staff-umang-shukla-2,anthropic.com,Umang Shukla — work history and role evidence,,https://www.anthropic.com/events/anthropic-partner-kickoff-2026
 sv-bloomberg,Bloomberg via Yahoo Finance,VC firms backing both Anthropic and OpenAI,2026-02-11,https://finance.yahoo.com/news/vcs-break-taboo-backing-both-192807614.html
+sv-timeline,SV Angel,"Firm timeline, 2023 AI investments",,https://svaai.vc/about
 taavet,Scaling Europe,"Taavet Hinrikus on investing in the first round, 05:41",2026-11-16,https://scaling-europe.beehiiv.com/podcast/s/scaling_europe/taavet_hinrikus_is_co-founder_and_partner_at_plural_1_billion_for_europes_best_founders
 tallinn,Metaplanet,About Metaplanet and its founder,,https://metaplanet.com/about-us
 tuna,Inside Philanthropy,How might Anthropic’s other IPO winners give?,2026-12-02,https://www.insidephilanthropy.com/home/how-might-anthropics-other-ipo-winners-give
