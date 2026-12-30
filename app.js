@@ -37,36 +37,7 @@ function scrollBehavior() {
 function renderOverview(data) {
   setText("headline", data.introduction.headline);
   setText("intro-body", data.introduction.body);
-  renderPrinciples(data.principles);
-  setText("checked", data.site.checked);
-  setText("mission-label", data.mission.eyebrow);
-  setText("mission-text", data.mission.headline);
-  setText("mission-note", data.mission.note);
   document.getElementById("values-source").href = data.valuesSourceUrl;
-  const source = document.getElementById("mission-source");
-  source.href = data.mission.sourceUrl;
-  source.textContent = data.mission.sourceLabel;
-}
-
-function renderPrinciples({ heading, lead, paragraphs, items }) {
-  setText("about-heading", heading);
-  setText("about-lead", lead);
-  const text = document.getElementById("about-text");
-  const list = document.getElementById("principles");
-  for (const paragraph of paragraphs) {
-    const p = document.createElement("p");
-    p.textContent = paragraph;
-    text.append(p);
-  }
-  for (const { name, statement } of items) {
-    const row = document.createElement("div");
-    const term = document.createElement("dt");
-    term.textContent = name;
-    const definition = document.createElement("dd");
-    definition.textContent = statement;
-    row.append(term, definition);
-    list.append(row);
-  }
 }
 
 function renderBar(values) {
@@ -245,7 +216,6 @@ function selectValue(index) {
 }
 
 function activateTab(index) {
-  anchorObserver.disconnect();
   const values = state.data.values;
   const next = (index + values.length) % values.length;
   const id = values[next].id;
@@ -257,17 +227,8 @@ function activateTab(index) {
   els.values.scrollIntoView({ behavior: scrollBehavior() });
 }
 
-// The X widgets above About can change height after an anchor jump. Keep the
-// destination in view until the reader starts navigating on their own.
-const anchorObserver = new ResizeObserver(() => {
-  if (location.hash === "#about" || location.hash === "#sources") {
-    document.getElementById(location.hash.slice(1)).scrollIntoView({ behavior: "instant" });
-  }
-});
-
-// Preserve the selected value when traversing ordinary anchors like #sources.
+// Preserve the selected value when traversing ordinary anchors like #top.
 function restoreLocation() {
-  anchorObserver.disconnect();
   const values = state.data.values;
   const deepLink = location.hash.startsWith("#values/");
   const id = deepLink ? location.hash.slice("#values/".length) : history.state?.value;
@@ -278,9 +239,6 @@ function restoreLocation() {
   if (focusTab) els.bar.children[state.index].focus({ preventScroll: true });
   centerTab();
   if (deepLink) els.values.scrollIntoView({ behavior: "instant" });
-  if (location.hash === "#about" || location.hash === "#sources") {
-    anchorObserver.observe(els.values);
-  }
 }
 
 function onBarKey(event) {
@@ -338,9 +296,6 @@ async function init() {
   els.scrollRight.addEventListener("click", () => moveIndex(1));
   window.addEventListener("resize", () => centerTab());
   window.addEventListener("hashchange", restoreLocation);
-  for (const event of ["wheel", "touchstart", "keydown", "pointerdown"]) {
-    window.addEventListener(event, () => anchorObserver.disconnect(), { passive: true });
-  }
   setupNav();
   restoreLocation();
   document.fonts.ready.then(() => {
