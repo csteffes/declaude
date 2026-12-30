@@ -1,3 +1,5 @@
+import { observePosts } from "./embeds.js";
+
 const state = {
   data: null,
   index: -1,
@@ -7,6 +9,8 @@ const els = {
   bar: document.getElementById("value-bar"),
   barShell: document.getElementById("value-bar-shell"),
   panels: document.getElementById("value-panels"),
+  comparison: document.querySelector(".comparison"),
+  postTemplate: document.getElementById("post-template"),
   sayHeading: document.getElementById("say-heading"),
   sayText: document.getElementById("say-text"),
   doExamples: document.getElementById("do-examples"),
@@ -85,17 +89,53 @@ function isQuoteFact(fact) {
   return /[“”"]/.test(fact) || fact.length > 16;
 }
 
+const postDate = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  day: "numeric",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
+function renderPosts(example) {
+  const row = document.createElement("section");
+  row.className = "posts";
+  row.setAttribute("aria-label", `On X: ${example.title}`);
+  const heading = document.createElement("h3");
+  heading.className = "eyebrow";
+  heading.textContent = "On X";
+  row.append(heading);
+  for (const post of example.posts) {
+    const card = els.postTemplate.content.firstElementChild.cloneNode(true);
+    if (post.preview) card.dataset.preview = post.preview;
+    card.dataset.tweetId = new URL(post.url).pathname.split("/").pop();
+    card.querySelector("strong").textContent = post.author;
+    const date = card.querySelector("time");
+    date.dateTime = post.date;
+    date.textContent = postDate.format(new Date(post.date));
+    const link = card.querySelector("a");
+    link.href = post.url;
+    link.setAttribute("aria-label", `Original post by ${post.author} on X`);
+    card.querySelector("p").textContent = post.context;
+    card.querySelector("blockquote").textContent = post.excerpt;
+    row.append(card);
+  }
+  return row;
+}
+
 function renderExamples(value) {
-  els.doExamples.innerHTML = "";
+  els.panels.replaceChildren(els.comparison);
+  els.doExamples.replaceChildren();
   els.doGap.hidden = true;
   els.doGap.textContent = "";
 
   if (!value.examples.length) {
     els.doGap.hidden = false;
-    els.doGap.textContent = value.gap || "No well-supported counterexample is listed for this value.";
+    els.doGap.textContent =
+      value.gap || "No well-supported counterexample is listed for this value.";
     return;
   }
 
+  let container = els.doExamples;
   value.examples.forEach((example, index) => {
     const article = document.createElement("article");
     article.className = "example";
@@ -133,7 +173,7 @@ function renderExamples(value) {
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = source.chip;
-      link.setAttribute("aria-label", source.label);
+      link.setAttribute("aria-label", `${source.chip}: ${source.label}`);
       item.appendChild(link);
       chips.appendChild(item);
     });
@@ -155,8 +195,17 @@ function renderExamples(value) {
       details.append(reading);
     }
 
-    article.append(title, fact, takeaway, status, chips, details);
-    els.doExamples.appendChild(article);
+    const header = document.createElement("header");
+    header.append(title, fact);
+    const copy = document.createElement("div");
+    copy.append(takeaway, status, chips, details);
+    article.append(header, copy);
+    container.append(article);
+    if (example.posts?.length) {
+      // Break out of the comparison so the pair spans both columns.
+      container = els.panels;
+      container.append(renderPosts(example));
+    }
   });
 }
 
@@ -164,10 +213,7 @@ function updateBarFade() {
   const maxScroll = els.bar.scrollWidth - els.bar.clientWidth;
   const overflow = maxScroll > 4;
   els.barShell.classList.toggle("can-scroll-left", overflow && els.bar.scrollLeft > 4);
-  els.barShell.classList.toggle(
-    "can-scroll-right",
-    overflow && els.bar.scrollLeft < maxScroll - 4
-  );
+  els.barShell.classList.toggle("can-scroll-right", overflow && els.bar.scrollLeft < maxScroll - 4);
 }
 
 function selectValue(index, focusTab) {
@@ -185,6 +231,7 @@ function selectValue(index, focusTab) {
     els.sayText.textContent = value.say;
     els.panels.setAttribute("aria-labelledby", selected.id);
     renderExamples(value);
+    observePosts(els.panels);
   }
   if (focusTab) {
     selected.focus({ preventScroll: true });
@@ -242,12 +289,22 @@ async function init() {
   state.data = await response.json();
   renderOverview(state.data);
   renderBar(state.data.values);
+  document.getElementById("main").removeAttribute("aria-busy");
   els.bar.addEventListener("keydown", onBarKey);
   els.bar.addEventListener("scroll", updateBarFade, { passive: true });
   window.addEventListener("resize", updateBarFade);
   setupNav();
   selectValue(0, false);
-  document.fonts.ready.then(updateBarFade);
+  document.fonts.ready.then(() => {
+    updateBarFade();
+    if (location.hash === "#values" || location.hash === "#sources") {
+      document.querySelector(location.hash).scrollIntoView({ behavior: "instant" });
+    }
+  });
 }
 
-init().catch(() => setText("headline", "Could not load site content. Please reload the page."));
+init().catch(() => {
+  const main = document.getElementById("main");
+  main.removeAttribute("aria-busy");
+  main.textContent = "Could not load site content. Please reload the page.";
+});

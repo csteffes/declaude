@@ -59,6 +59,24 @@
           "takeaway": "Anthropic put Claude on classified military networks under a defense agreement with a $200 million ceiling. The company later refused mass domestic surveillance and fully autonomous weapons, and the department designated it a supply-chain risk.",
           "keyFact": "$200M",
           "keyFactLabel": "ceiling on the defense agreement",
+          "posts": [
+            {
+              "author": "Timnit Gebru",
+              "date": "2024-11-07",
+              "url": "https://x.com/timnitGebru/status/1854644626348818763",
+              "preview": "article",
+              "excerpt": "Look at how they care so much about \"existential risks to humanity.\"",
+              "context": "Gebru questions the Palantir and AWS partnership to give U.S. defense and intelligence agencies access to Claude. Her post predates Anthropic’s refusals."
+            },
+            {
+              "author": "Anthropic",
+              "date": "2026-02-26",
+              "url": "https://x.com/AnthropicAI/status/2027150818575528261",
+              "preview": "article",
+              "excerpt": "A statement from Anthropic CEO, Dario Amodei, on our discussions with the Department of War.",
+              "context": "Amodei’s linked statement rules out mass domestic surveillance and fully autonomous weapons. It does not announce a deployment."
+            }
+          ],
           "body": "Anthropic has put Claude into U.S. defense and intelligence work. In July 2025 it announced a [Department of Defense agreement](https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations) with a $200 million ceiling, and said Claude was already integrated into mission workflows on classified networks through Palantir. In June 2025 it introduced [Claude Gov models](https://www.anthropic.com/news/claude-gov-models-for-u-s-national-security-customers) for national-security customers and said those models “refuse less when engaging with classified information.” In February 2026, Dario Amodei wrote that Claude was deployed across the Department of War for intelligence analysis, modeling and simulation, operational planning, and cyber operations ([Amodei statement](https://www.anthropic.com/news/statement-department-of-war)). Anthropic later refused two uses — mass domestic surveillance and fully autonomous weapons — and the department designated the company a supply-chain risk, which Anthropic said it would challenge in court ([March 2026 update](https://www.anthropic.com/news/where-stand-department-war)). Those later refusals are part of the record. So is the earlier decision to put frontier models into military operations while the company describes itself as safely guiding a technological revolution.",
           "sources": [
             {
@@ -186,6 +204,23 @@
           "takeaway": "Authors whose books were downloaded from pirate libraries are users under Anthropic’s own definition. The court found those downloads were not fair use on the summary-judgment record. Training on books was ruled fair use, and the case ended in a $1.5 billion settlement covering 482,460 works, not a trial verdict.",
           "keyFact": "482,460",
           "keyFactLabel": "works covered",
+          "posts": [
+            {
+              "author": "Mike Konczal",
+              "date": "2026-12-01",
+              "url": "https://x.com/mtkonczal/status/2127799922636570720",
+              "excerpt": "When your Anthropic book settlement nets more than what your book earned out 🤌🤌🤌",
+              "context": "Konczal compares his settlement payment with his book earnings. His personal account does not tell us what a typical author received."
+            },
+            {
+              "author": "Walter Kirn",
+              "date": "2026-12-11",
+              "url": "https://x.com/walterkirn/status/2131275401255366879",
+              "preview": "quote",
+              "excerpt": "Thanks for stealing all my work and writing.",
+              "context": "Reacting to TIME’s Amodei cover, Kirn accuses Anthropic of taking his work. His post establishes neither copying nor participation in the settlement."
+            }
+          ],
           "body": "If users include “anyone impacted by the technology we build,” the authors and publishers in Bartz v. Anthropic are users. The court found that downloading their books from pirate libraries was not fair use on the summary-judgment record ([court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf)). The case ended in a $1.5 billion settlement, not a jury verdict ([final approval](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf)). A company that says going above and beyond for affected people is meeting expectations settled a case about books taken from pirate sites.",
           "sources": [
             {
@@ -232,6 +267,23 @@
           "takeaway": "In 2023 Anthropic tied a race to the top to a pause if safety could not keep up. By 2026 it had replaced that hard commitment with public goals it grades itself against.",
           "keyFact": "2023 to 2026",
           "keyFactLabel": "from a pause commitment to public goals",
+          "posts": [
+            {
+              "author": "Anthropic",
+              "date": "2026-02-24",
+              "url": "https://x.com/AnthropicAI/status/2026393790500540566",
+              "excerpt": "We're updating our Responsible Scaling Policy to its third version.",
+              "context": "Anthropic announces version 3 of its Responsible Scaling Policy and says the update will make the company more transparent."
+            },
+            {
+              "author": "Drake Thomas",
+              "date": "2026-02-24",
+              "url": "https://x.com/MaskedTorah/status/2026512814886768799",
+              "preview": "quote",
+              "excerpt": "unilateral commitments to specific mitigations for predefined capability thresholds are mostly out",
+              "context": "Thomas welcomes what he sees as a shift from preset safeguards toward more detailed safety roadmaps and risk reports. This is his reading, not the policy text."
+            }
+          ],
           "body": "Anthropic’s 2023 RSP announcement said the policy might create a “race to the top” if adopted across frontier labs, and that the system implicitly required a temporary pause if scaling outstripped safety procedures ([2023 announcement](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)). The February 2026 rewrite says other companies did adopt similar frameworks, which is a real result. It also says the new roadmap goals are not hard commitments ([RSP v3](https://www.anthropic.com/news/responsible-scaling-policy-v3)). CNN reported that the pause measure was removed and quoted Kaplan on competitors blazing ahead ([CNN](https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change)). An Anthropic spokesperson told CNN the updated policy was the strongest to date on public accountability and transparency. Transparency reports can raise the bar. Dropping a pause commitment because rivals will not stop is the opposite of forcing competitors to match a safety constraint.",
           "sources": [
             {
