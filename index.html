@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Effective Authoritarianism</title>
+    <meta
+      name="description"
+      content="Anthropic’s stated mission and values, set against the public record of what the company has done."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Effective Authoritarianism</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">Menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#mission">Mission</a>
+          <a href="#values">Values</a>
+          <a href="#sources">Sources</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="wrap hero-inner">
+          <p class="eyebrow" id="mission-eyebrow">Anthropic’s stated mission</p>
+          <h1 id="mission-headline">Loading Anthropic’s mission…</h1>
+          <p class="lede" id="mission-body"></p>
+          <p class="mission-label" id="mission-labeled"></p>
+          <p class="source-line">
+            Source:
+            <a id="mission-source" href="https://www.anthropic.com/company"
+              >anthropic.com/company</a
+            >
+          </p>
+          <p class="fine" id="mission-note"></p>
+        </div>
+      </section>
+
+      <section id="values" class="values-section" aria-labelledby="values-heading">
+        <div class="wrap">
+          <p class="eyebrow">What we value and how we act</p>
+          <h2 id="values-heading">Anthropic’s stated values</h2>
+          <p class="section-copy" id="values-intro"></p>
+        </div>
+
+        <div class="value-bar-shell">
+          <div class="wrap">
+            <div
+              class="value-bar"
+              role="tablist"
+              aria-label="Anthropic’s stated values"
+              id="value-bar"
+            ></div>
+          </div>
+        </div>
+
+        <div class="wrap value-panels">
+          <article
+            class="panel say-panel"
+            role="tabpanel"
+            id="say-panel"
+            aria-labelledby="say-heading"
+          >
+            <p class="eyebrow">What they say…</p>
+            <h3 id="say-heading"></h3>
+            <blockquote id="say-text"></blockquote>
+            <p class="source-line">
+              Quoted word for word from
+              <a href="https://www.anthropic.com/company">anthropic.com/company</a>.
+            </p>
+          </article>
+
+          <article class="panel do-panel" aria-labelledby="do-heading">
+            <p class="eyebrow">What they do…</p>
+            <h3 id="do-heading">The public record</h3>
+            <p class="section-copy" id="do-intro"></p>
+            <div id="do-examples"></div>
+            <p class="gap" id="do-gap" hidden></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sources" class="sources-section">
+        <div class="wrap">
+          <p class="eyebrow">Record</p>
+          <h2>How to read this page</h2>
+          <p class="section-copy">
+            The mission and values are quoted from Anthropic’s own site. The
+            sections under “What they do…” are commentary drawn from court
+            records, Anthropic’s announcements, and independent reporting.
+            Allegations and pending lawsuits are labeled as such. Settlements
+            are not treated as trial verdicts. Where Anthropic has given a
+            response or a later qualification, it is included.
+          </p>
+          <p class="fine">
+            This site is independent commentary. It is not affiliated with
+            Anthropic or with Vals. Last checked December 29, 2026.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <span>effectiveauthoritarianism.org</span>
+        <a href="https://www.anthropic.com/company">Anthropic company page</a>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
