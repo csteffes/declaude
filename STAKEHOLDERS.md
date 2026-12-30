@@ -4,6 +4,10 @@ A public-source record of Anthropic’s early investors, founders and employee e
 
 [Search investor names](data/anthropic/investors/index.csv) · [Website JSON](exports/anthropic.json) · [Source index](data/anthropic/sources.csv) · [Data guide](data/anthropic/README.md) · [Research leads](data/anthropic/research/README.md)
 
+## [Stakeholder activity](data/anthropic/activity/)
+
+Explore the [directory](data/anthropic/activity/stakeholders.csv) and sourced line items for media, nonprofit giving, campaign contributions and business formations from January 2024 onward. [Download the activity export](exports/activity.json).
+
 ## [Early investors](data/anthropic/investors/)
 
 Through **December 31, 2024**, the [participation table](data/anthropic/investors/participation.csv) covers **48 backers and holder groups** across 59 records. The [searchable index](data/anthropic/investors/index.csv) also includes secondary buyers, fund names, family offices, related vehicles and indirect positions. These categories overlap.

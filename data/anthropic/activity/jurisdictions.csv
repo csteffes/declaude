@@ -1,0 +1,47 @@
+code,jurisdiction,portal
+AE,United Arab Emirates,https://www.adgm.com/public-registers
+AE,United Arab Emirates,https://www.difc.com/public-register
+AU,Australia,https://transparency.aec.gov.au/
+AU,Australia,https://www.acnc.gov.au/charity/charities
+AU,Australia,https://abr.business.gov.au/
+BR,Brazil,https://divulgacandcontas.tse.jus.br/
+BR,Brazil,https://www.gov.br/receitafederal/
+CA,Canada,https://www.elections.ca/
+CA,Canada,https://ised-isde.canada.ca/site/corporations-canada/en
+CH,Switzerland,https://www.zefix.ch/
+CR,Costa Rica,https://www.tse.go.cr/
+CZ,Czechia,https://ares.gov.cz/
+DE,Germany,https://www.bundestag.de/parlament/praesidium/parteienfinanzierung
+DE,Germany,https://www.handelsregister.de/
+EE,Estonia,https://ariregister.rik.ee/eng
+EE,Estonia,https://www.erjk.ee/
+FR,France,https://data.inpi.fr/
+FR,France,https://www.cnccfp.fr/
+GB,United Kingdom,https://search.electoralcommission.org.uk/
+GB,United Kingdom,https://find-and-update.company-information.service.gov.uk/
+GB,United Kingdom,https://register-of-charities.charitycommission.gov.uk/
+HK,Hong Kong,https://www.cr.gov.hk/
+IE,Ireland,https://core.cro.ie/
+IL,Israel,https://www.gov.il/
+IN,India,https://www.mca.gov.in/
+IN,India,https://www.eci.gov.in/
+JP,Japan,https://www.houjin-bangou.nta.go.jp/
+JP,Japan,https://www.soumu.go.jp/
+KE,Kenya,https://brs.go.ke/
+KR,South Korea,https://dart.fss.or.kr/
+KR,South Korea,https://www.nec.go.kr/
+MX,Mexico,https://www.ine.mx/
+NL,Netherlands,https://www.kvk.nl/
+SA,Saudi Arabia,https://mc.gov.sa/
+SA,Saudi Arabia,https://ncnp.gov.sa/
+SG,Singapore,https://www.acra.gov.sg/
+TH,Thailand,https://www.dbd.go.th/
+TZ,Tanzania,https://www.brela.go.tz/
+UG,Uganda,https://ursb.go.ug/
+US,United States,https://www.fec.gov/data/receipts/
+US,United States,https://apps.irs.gov/app/eos/
+US,United States,https://www.sec.gov/edgar/search/
+WORLD,any country,https://www.gleif.org/en/lei/search
+WORLD,any country,https://opencorporates.com/
+ZA,South Africa,https://www.elections.org.za/
+ZA,South Africa,https://www.cipc.co.za/

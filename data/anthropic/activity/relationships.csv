@@ -1,0 +1,76 @@
+from_id,to_id,relationship,start,end,show_activity,source_ids
+7gc,7gc-ii,Purchasing fund,,,true,7gc
+alex-gerko,xtx-ventures,Investment through this firm,,,true,gerko|xtx
+amazon,aws,Subsidiary on the note agreement,,,true,ipo|amazon-filing
+anna-goldie,ricursive-intelligence,Co-founder of Ricursive Intelligence,,,true,activity-ricursive-intelligence-5f5ea7b2da
+arceau-capital,hermitage-gts-i,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations
+augment-collective-llc,augment-anthropic-pbc-1,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+azalia-mirhoseini,ricursive-intelligence,Co-founder of Ricursive Intelligence,,,true,activity-ricursive-intelligence-5f5ea7b2da
+cari-tuna,good-ventures,Co-founder of Good Ventures,,,true,activity-good-ventures-c2b191ef41
+collab-ltse,constitutional-ai-fund-abundance,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order
+collab-ltse,constitutional-ai-governance-fund-2,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+damac-capital,manius-invest,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order|damac
+dustin-moskovitz,cari-tuna,Joint investment,,,false,tuna|series-a
+dustin-moskovitz,good-ventures,Co-founder of Good Ventures,,,true,activity-good-ventures-c2b191ef41
+eric-schmidt,hillspire,Family office,,,true,hillspire|series-a
+eric-schmidt,schmidt-sciences,Co-founder with Wendy Schmidt,2024,,true,activity-schmidt-sciences-eae207dd9e
+eric-schmidt,the-schmidt-family-foundation,Co-founder with Wendy Schmidt,,,true,activity-the-schmidt-family-foundatio-02680bd363
+fidelity,fidelity-advisor-growth-opportunities-fund,Managed fund,,,true,fidelity-d-03
+fidelity,fidelity-advisor-series-growth-opportunities-fund,Managed fund,,,true,fidelity-d-05
+fidelity,fidelity-advisor-technology-fund,Managed fund,,,true,fidelity-d-11
+fidelity,fidelity-blue-chip-growth-fund,Managed fund,,,true,fidelity-d-10
+fidelity,fidelity-blue-chip-growth-k6-fund,Managed fund,,,true,fidelity-d-04
+fidelity,fidelity-canadian-growth-company-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+fidelity,fidelity-global-innovators-investment-trust,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+fidelity,fidelity-growth-company-fund,Managed fund,,,true,fidelity-d-12
+fidelity,fidelity-growth-company-k6-fund,Managed fund,,,true,fidelity-d-06
+fidelity,fidelity-select-portfolios-technology-portfolio,Managed fund,,,true,fidelity-d-02
+fidelity,fidelity-series-blue-chip-growth-fund,Managed fund,,,true,fidelity-d-01
+fidelity,fidelity-series-growth-company-fund,Managed fund,,,true,fidelity-d-07
+fidelity,fidelity-special-situations-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+fidelity,fidelity-vip-growth-opportunities-portfolio,Managed fund,,,true,fidelity-d-09
+fidelity,fidelity-vip-technology-portfolio,Managed fund,,,true,fidelity-d-08
+fidelity-management-research-company-llc,fidelity,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+forge-investments-llc,forge-fg-agv,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+forge-investments-llc,forge-fg-blu,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+g-squared,g-squared-vi,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order
+goanna-capital,g-24a,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+golden-arc-and-iron-pine,ga-ip-opportunities-ii,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order|ironarc-adv
+google,google-llc,Subsidiary on the note agreement,,,true,ipo
+google,google-org,Philanthropic arm,,,true,activity-google-60480be8e3
+headwall,agp-v-series-1,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order
+hermitage-affiliates,hermitage-gts-i,Related secondary buyer,,,false,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations
+hiive-anthropic-llc,hiive-anthropic-i,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+hiive-anthropic-llc,hiive-anthropic-ii,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+hof-capital,hof-capital-af-growth,Related secondary buyer,,,false,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations
+ironarc,ga-ip-opportunities-ii,Investment vehicle,,,true,ironarc-adv|ftx-first-declarations|ftx-1-list|ftx-2-list
+ironarc,iron-pine-goldenarc,Investment vehicle,,,true,ironarc-sec|ironarc
+jaan-tallinn,metaplanet,Investment firm,,,true,metaplanet|tallinn|dealroom
+korea-investment-partners-co-ltd,kip-re-up-ii,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order
+manhattan-west,mw-lsvc-anthropic,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+menlo-ventures,menlo-spv,Pooled vehicle,,,false,newcomer|sd-investors
+millennia-capital,id-fund-anthropic,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+mubadala,atic-third,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+omidyar-network-fund,omidyar-network-fund-inc,Identified as a related party in the foundation’s 2021 audited financial statements,,,false,activity-omidyar-network-fund-inc-650705375d
+picton-mahoney-asset-management,picton-mahoney-funds,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+picton-mahoney-funds,picton-mahoney-absolute-alpha-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-alpha-alternative-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-alpha-extension-alternative-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-long-short-alternative-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-market-neutral-alternative-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-multi-asset-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-fortified-multi-strategy-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-long-short-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+picton-mahoney-funds,picton-mahoney-market-neutral-fund,Underlying fund,,,true,ftx-1-list|ftx-1-psa
+quickscope-investments,scvc-pv-lxvi,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+quickscope-investments,scvc-xlviii,Affiliation on FTX schedule,,,false,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+qw-ventures,anthropic-pine-road,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
+sam-bankman-fried,clifton-bay,Historical legal holder,,,false,clifton|series-b|series-b-checks
+scvc,scvc-pv-lxvi,Related secondary buyer,,,false,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+scvc,scvc-xlviii,Related secondary buyer,,,false,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+spark-capital,spark-founders-iv,Purchasing fund,,,true,ipo
+spark-capital,spark-growth-iv,Purchasing fund,,,true,ipo
+stanislav-fort,aisle,Co-founder and chief scientist at AISLE,,,true,activity-aisle-e0b720fd82
+sten-tamkivi,skaala,Investment through this firm,,,true,skaala-team|taavet
+taavet-hinrikus,skaala,Investment through this firm,,,true,skaala-team|taavet
+type-one-ventures-growth-gp-llc,type-one-soul-studio-3,Affiliation on FTX schedule,,,false,ftx-1-list|ftx-1-psa|ftx-1-order
