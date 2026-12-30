@@ -7,13 +7,14 @@
 
 :root {
   --ink: #111;
-  --muted: #555;
+  --muted: #454545;
   --line: #ddd;
-  --blue: #003ea8;
-  --red: #b8202e;
+  --blue: #002868;
+  --red: #bf0a30;
   --gutter: clamp(20px, 4.5vw, 60px);
   --inset: clamp(28px, 3.35vw, 44px);
-  --header: 64px;
+  --rule: 3px;
+  --header: 67px;
   --tabs: 58px;
 }
 
@@ -23,7 +24,7 @@
 html {
   scroll-padding-top: var(--header);
 }
-body, p, h1, h2, h3, blockquote, figure, ul {
+body, p, h1, h2, h3, h4, blockquote, figure, ul, dl, dd {
   margin: 0;
 }
 body {
@@ -88,6 +89,14 @@ button {
   background: white;
   border-bottom: 1px solid var(--ink);
 }
+.site-header::before {
+  content: "";
+  display: block;
+  height: var(--rule);
+  width: 50%;
+  background: var(--blue);
+  box-shadow: 50vw 0 var(--red);
+}
 .header-row,
 .footer-row,
 .site-nav {
@@ -96,7 +105,7 @@ button {
   justify-content: space-between;
 }
 .header-row {
-  height: calc(var(--header) - 1px);
+  height: calc(var(--header) - var(--rule) - 1px);
 }
 .site-header a {
   color: inherit;
@@ -136,7 +145,7 @@ h1 {
 #intro-body {
   margin-top: 16px;
   max-width: 74ch;
-  color: #333;
+  color: var(--muted);
   font-size: clamp(17px, 1.6vw, 20px);
   line-height: 1.45;
   letter-spacing: -0.015em;
@@ -231,7 +240,7 @@ h1 {
 #value-panels, #value-panels :is(a, summary) {
   scroll-margin-top: calc(var(--tabs) + 12px);
 }
-.comparison, .sources-section {
+.comparison, .about-section, .sources-section {
   display: grid;
   grid-template-columns: 40% minmax(0, 1fr);
   padding-block: clamp(28px, 3vw, 38px) var(--inset);
@@ -240,7 +249,7 @@ h1 {
   padding-right: var(--inset);
   border-right: 1px solid var(--line);
 }
-.do-panel, .sources-section > div {
+.do-panel, .about-copy, .sources-section > div {
   padding-left: var(--inset);
 }
 h2 {
@@ -319,6 +328,21 @@ blockquote::after {
 .source-links a {
   display: inline-block;
   line-height: 1.85;
+}
+.why-it-matters {
+  margin: 17px 0 8px;
+  border-left: 2px solid var(--line);
+  padding-left: 16px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.why-it-matters h4 {
+  color: var(--ink);
+  margin-bottom: 3px;
+  font-size: 15px;
+  font-weight: 700;
 }
 summary {
   display: flex;
@@ -419,8 +443,60 @@ details[open] > summary::before {
   max-width: 100% !important;
 }
 
-.sources-section, .site-footer {
+.about-section, .sources-section, .site-footer {
   border-top: 1px solid var(--ink);
+}
+.about-copy {
+  grid-column: 2;
+  text-wrap: pretty;
+}
+#about-lead {
+  margin-top: 20px;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+#about-text p {
+  margin-top: 12px;
+}
+#principles {
+  margin-top: 24px;
+  font-size: 16px;
+}
+#principles > div {
+  border-top: 1px solid var(--line);
+  padding-block: 11px;
+}
+#principles > div:last-child {
+  padding-bottom: 0;
+}
+#principles dt, #principles dd {
+  display: inline;
+}
+#principles dt {
+  font-weight: 700;
+  margin-right: 0.45em;
+}
+#principles dd {
+  color: var(--muted);
+}
+.archive {
+  grid-area: 1 / 1;
+}
+.archive img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.archive figcaption {
+  color: var(--muted);
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.archive figcaption span {
+  display: block;
+  margin-top: 4px;
 }
 .mission {
   margin: 18px 0;
@@ -464,11 +540,18 @@ details[open] > summary::before {
 }
 @media (max-width: 799px) {
   :root {
-    --header: 56px;
+    --header: 59px;
     --tabs: 52px;
   }
-  .comparison, .sources-section, .posts, .post {
+  .comparison, .about-section, .sources-section, .posts, .post {
     display: block;
+  }
+  .about-copy {
+    padding-left: 0;
+  }
+  .archive {
+    max-width: 464px;
+    margin: 28px auto 0;
   }
   .say-panel {
     padding: 0 0 28px;

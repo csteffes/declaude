@@ -16,19 +16,21 @@ The page serves Public Sans locally from `fonts/public-sans-latin.woff2` (Public
 
 ## Navigate and share
 
-Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work.
+Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work. Use `#about` for the editorial principles and `#top` for the introduction.
 
 ## Edit the content
 
 Edit [`content.json`](content.json):
 
-- `introduction` — the site’s headline and one-sentence description. Keep the title and social metadata in `index.html` in sync.
+- `introduction` — the site’s headline and opening belief statement. Keep the title and social metadata in `index.html` in sync.
+- `principles` — the About heading, lead, paragraphs and list of principles with a name and statement for each
 - `mission` — Anthropic’s labeled mission sentence, source link and note, shown in a disclosure under Sources
 - `values` — each value’s short label, word-for-word statement, editorial reading (`doIntro`, in the first evidence disclosure) and examples
 
 Each example keeps its `title`, `status` label, full `body`, and `sources`. It also has:
 
 - `takeaway` — one or two sentences that summarize the body and keep essential context visible
+- `whyItMatters` — one sentence of editorial interpretation beneath the citations. Explain the human stakes without adding factual claims or changing the legal status of the evidence.
 - `sources[].chip` — the short source link text. `label` gives the full source description.
 
 Put important figures and their qualifications directly in the title or takeaway. The original `keyFact`, `keyFactLabel` and `statusType` fields remain in the data for reference. The page shows the finding and status in plain text without separate statistic cards.
@@ -47,7 +49,9 @@ Attach a `posts` array to the single most relevant example, or omit it entirely.
 
 ## Deploy
 
-The Vercel project `declaude` deploys this repository from `main`. The site is static HTML, CSS, and JavaScript, so no build step is required. Do not merge unreviewed example copy to `main`.
+The Vercel project `declaude` previews branches and deploys production from `main`. Review the preview before merging. The source page runs as a static site with the Library of Congress JPEG. For a deployment build, use Node 20 or newer and run `npm ci` followed by `npm run build`. Serve `dist/` to check the result.
+
+The build converts the [Main Reading Room photograph](https://www.loc.gov/item/2016809263/) (LC-DIG-det-4a17345, Detroit Publishing Co., 1900–1910) to an uncropped grayscale WebP with Sharp. It validates the 821 × 1024 JPEG from the Library of Congress and serves the WebP locally. If neither Library host is reachable, the build stops to avoid publishing a broken image. The catalog reports no known restrictions on publication. Preserve the linked credit with the image.
 
 ## Stakeholder research
 
