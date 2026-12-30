@@ -1,0 +1,132 @@
+name,table,lookup_id,affiliation,events,source_ids
+7GC,participation.csv,7gc,,d,7gc
+7GC Fund II,related-parties.csv,7gc-ii,7gc,,7gc
+A.Capital Ventures,participation.csv,acapital,,2023,acapital
+A.G.P Alternative Investment Fund IV- Series 4 LLC,secondary/ftx-buyers.csv,agp-iv-series-4,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+A.G.P Alternative Investment Fund V- Series 1 LLC,secondary/ftx-buyers.csv,agp-v-series-1,Headwall,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+Al Moammar Information Systems Company (MIS),participation.csv,mis,,d,mis|mis-date
+Alex Gerko,related-parties.csv,alex-gerko,xtx-ventures,,gerko|xtx
+"Alpha AZ, LLC",secondary/ftx-buyers.csv,alpha-az,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Amazon,participation.csv,amazon,,amazon-notes|amazon-2024,amazon|amazon-filing|ipo|amazon-2024|amazon-10k
+"Amazon Web Services, Inc.",related-parties.csv,aws,amazon,,ipo|amazon-filing
+Anjney Midha,participation.csv,anjney-midha,,a,midha|newcomer|series-a|anjney
+"Anthropic - Iron Pine GoldenArc Co-Invest, LLC",related-parties.csv,iron-pine-goldenarc,ironarc,,ironarc-sec|ironarc
+Anthropic Pine Road LLC,secondary/ftx-buyers.csv,anthropic-pine-road,QW Ventures,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+ARK Venture Fund,participation.csv,ark-venture-fund,,c,ark-23|ark-24
+ATIC Third International Investment Company LLC,secondary/ftx-buyers.csv,atic-third,Mubadala,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+"Augment Collective, LLC Series Anthropic PBC 1",secondary/ftx-buyers.csv,augment-anthropic-pbc-1,"Augment Collective, LLC",ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+Australian Gulf Capital,indirect.csv,agc,,2024-05-13,agc|ftx-1-list|ftx-2-list
+Bessemer Venture Partners,participation.csv,bessemer,,d,bvp|bvp-d|bvp-confirm
+Buckhill Capital LP,participation.csv,buckhill-capital,,2023,buckhill
+Cari Tuna,related-parties.csv,cari-tuna,dustin-moskovitz,,tuna|series-a
+Caroline Ellison,participation.csv,caroline-ellison,,b,series-b|series-b-checks|forfeiture
+Center for Emerging Risk Research,participation.csv,cerr,,a|b,series-a|registry|macroscopic|series-b
+Certain funds managed by Fidelity Management & Research Company LLC,secondary/ftx-buyers.csv,fidelity-managed-funds,Fidelity Management & Research Company LLC,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Clifton Bay Investments LLC,related-parties.csv,clifton-bay,sam-bankman-fried,,clifton|series-b|series-b-checks
+"Constitutional AI Fund, a Series of Abundance Master Fund LLC",secondary/ftx-buyers.csv,constitutional-ai-fund-abundance,Collab LTSE,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+Constitutional AI Governance Fund 2 LLC,secondary/ftx-buyers.csv,constitutional-ai-governance-fund-2,Collab LTSE,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+Craig Falls,secondary/ftx-buyers.csv,craig-falls,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+David Weisburd,participation.csv,david-weisburd,,c,weisburd
+Demis Hassabis,participation.csv,demis-hassabis,,a,hassabis|dealroom
+Dustin Moskovitz,participation.csv,dustin-moskovitz,,a,series-a|tuna
+Elysium VC(N) LLC,secondary/ftx-buyers.csv,elysium-vc-n,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+Eric Schmidt,participation.csv,eric-schmidt,,a,series-a|hillspire
+Factorial Funds,participation.csv,factorial-funds,,c,newcomer
+Faris Lodin,participation.csv,faris-lodin,,2023,lodin
+Fidelity Advisor Growth Opportunities Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-03
+Fidelity Advisor Series Growth Opportunities Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-05
+Fidelity Advisor Series VII: Fidelity Advisor Technology Fund,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Fidelity Advisor Technology Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-11
+Fidelity Blue Chip Growth Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-10
+Fidelity Blue Chip Growth K6 Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-04
+Fidelity Canadian Growth Company Fund,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Fidelity Global Innovators Investment Trust,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Fidelity Growth Company Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-12
+Fidelity Growth Company K6 Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-06
+Fidelity Select Portfolios: Select Technology Portfolio,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Fidelity Select Portfolios: Technology Portfolio,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-02
+Fidelity Series Blue Chip Growth Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-01
+Fidelity Series Growth Company Fund,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-07
+Fidelity Special Situations Fund,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Fidelity VIP Growth Opportunities Portfolio,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-09
+Fidelity VIP Technology Portfolio,fidelity-series-d.csv,fidelity,,Series D,fidelity-d-08
+Fidelity-managed funds,participation.csv,fidelity,,d,fidelity-overview|fidelity-d-01|fidelity-d-02|fidelity-d-03|fidelity-d-04|fidelity-d-05|fidelity-d-06|fidelity-d-07|fidelity-d-08|fidelity-d-09|fidelity-d-10|fidelity-d-11|fidelity-d-12
+Firestreak Ventures,participation.csv,firestreak,,c,firestreak
+"Fund FG-AGV, a Series of Forge Investments LLC",secondary/ftx-buyers.csv,forge-fg-agv,Forge Investments LLC,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+"Fund FG-BLU, a Series of Forge Investments LLC",secondary/ftx-buyers.csv,forge-fg-blu,Forge Investments LLC,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+"Fund SCVC-PV-LXVI, a series of SCVC Advisors, LP",secondary/ftx-buyers.csv,scvc-pv-lxvi,Quickscope Investments,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+"Fund XLVIII, a series of SCVC Advisors, LP",secondary/ftx-buyers.csv,scvc-xlviii,Quickscope Investments,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order|ftx-second-declarations
+"Fundrise Growth Tech Fund, LLC",indirect.csv,fundrise,,2023-12-06,fundrise
+G 24A LLC,secondary/ftx-buyers.csv,g-24a,Goanna Capital,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+"G Squared VI Holdco, LLC",secondary/ftx-buyers.csv,g-squared-vi,G Squared,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+"GA-IP Opportunities II, LLC",related-parties.csv,ga-ip-opportunities-ii,ironarc,,ironarc-adv|ftx-first-declarations|ftx-1-list|ftx-2-list
+"GA-IP Opportunities II, LLC",secondary/ftx-buyers.csv,ga-ip-opportunities-ii,Golden Arc and Iron Pine,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ironarc-adv|ftx-2-list|ftx-2-psa|ftx-2-order
+"Gemini Ventures 1, LLC",secondary/ftx-buyers.csv,gemini-ventures-1,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+Google,participation.csv,google,,google-equity|c|google-notes|google-2024,brown|google-ft|google-bloomberg|series-c|ipo
+Google LLC,related-parties.csv,google-llc,google,,ipo
+Green Book Ventures Horizon III LLC,secondary/ftx-buyers.csv,green-book-horizon-iii,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+Hermitage GTS I affiliates,participation.csv,hermitage-affiliates,,2024,ftx-first-declarations|ftx-1-psa
+"Hermitage GTS I, a Series of CGF2021 LLC",secondary/ftx-buyers.csv,hermitage-gts-i,Arceau Capital,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations
+"Hiive Anthropic Series I, a Series of Hiive Anthropic, LLC",secondary/ftx-buyers.csv,hiive-anthropic-i,"Hiive Anthropic, LLC",ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+"Hiive Anthropic Series II, a Series of Hiive Anthropic, LLC",secondary/ftx-buyers.csv,hiive-anthropic-ii,"Hiive Anthropic, LLC",ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Hillspire,related-parties.csv,hillspire,eric-schmidt,,hillspire|series-a
+HOF Capital,participation.csv,hof-capital,,c|d,hof|newcomer|series-c|ftx-first-declarations
+"HOF Capital AF Growth, LLC",secondary/ftx-buyers.csv,hof-capital-af-growth,HOF Capital,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-first-declarations
+Ian Hogarth,participation.csv,ian-hogarth,,a,hogarth|divestment|series-a
+ICS,participation.csv,ics,,2023,ics
+"ID FUND – ANTHROPIC SERIES OF ID FUNDS 3, LLC",secondary/ftx-buyers.csv,id-fund-anthropic,Millennia Capital,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Intuit Ventures,participation.csv,intuit-ventures,,d,sd-investors
+IronArc Ventures,participation.csv,ironarc,,c,ironarc|ironarc-adv|ftx-first-declarations|ftx-1-psa
+Jaan Tallinn,participation.csv,jaan-tallinn,,a|b,series-a|series-b
+James McClave,participation.csv,james-mcclave,,a|b,series-a|series-b|database-b
+"Jane Street Global Trading, LLC",secondary/ftx-buyers.csv,jane-street,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+"Korea Investment Partners Co., Ltd. - KIP Re-Up II Fund",secondary/ftx-buyers.csv,kip-re-up-ii,"Korea Investment Partners Co., Ltd.",ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+LG Technology Ventures,participation.csv,lg-tech,,2023,lg-2023|lg|database-d
+Lightspeed Venture Partners,participation.csv,lightspeed,,d,lightspeed
+Manius Invest Co Ltd,secondary/ftx-buyers.csv,manius-invest,Damac Capital,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order|damac
+Menlo Ventures,participation.csv,menlo-ventures,,c|d,menlo|newcomer
+Menlo Ventures special purpose vehicle,related-parties.csv,menlo-spv,menlo-ventures,,newcomer|sd-investors
+Metaplanet Holdings OÜ,related-parties.csv,metaplanet,jaan-tallinn,,metaplanet|tallinn|dealroom
+"MW LSVC Anthropic, LLC",secondary/ftx-buyers.csv,mw-lsvc-anthropic,Manhattan West,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+Nishad Singh,participation.csv,nishad-singh,,b,series-b|series-b-checks|forfeiture
+Omidyar Network Fund LLC,secondary/ftx-buyers.csv,omidyar-network-fund,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Picton Mahoney Absolute Alpha Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Asset Management as trustee on behalf of the Funds,secondary/ftx-buyers.csv,picton-mahoney-funds,Picton Mahoney Asset Management,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Picton Mahoney Fortified Alpha Alternative Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Fortified Alpha Extension Alternative Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Fortified Long Short Alternative Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Fortified Market Neutral Alternative Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Fortified Multi-Asset Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Fortified Multi-Strategy Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Long Short Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Picton Mahoney Market Neutral Fund,secondary/underlying-funds.csv,picton-mahoney-funds,,ftx-1,ftx-1-list|ftx-1-psa
+Pioneer Fund,participation.csv,pioneer,,2023,pioneer|database-c|series-c-press
+Qualcomm Ventures,participation.csv,qualcomm-ventures,,d,qualcomm|sd-investors|database-a
+Raison,indirect.csv,raison,,2023-06,raison|raison-sale
+Salesforce Ventures,participation.csv,salesforce-ventures,,c|d,series-c|salesforce|sf-d
+Sam Bankman-Fried,participation.csv,sam-bankman-fried,,b,series-b|clifton|ftx-sale|series-b-checks
+SAP SE,participation.csv,sap,,2023,sap
+Scenic Co-Invest Anthropic LLC,secondary/ftx-buyers.csv,scenic-co-invest-anthropic,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+"Scenic Private Access Fund I, L.P.",secondary/ftx-buyers.csv,scenic-private-access-i,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+SCVC Advisors funds and affiliates,participation.csv,scvc,,2023,ftx-second-declarations|ftx-2-psa
+Seven Rivers Capital,participation.csv,seven-rivers,,c,seven-rivers|series-c
+SK Telecom,participation.csv,sk-telecom,,sk-aug,skt-filing|skt
+SK Telecom Venture Capital,participation.csv,sktvc,,c,skt|skt-kr
+Skaala Investments OÜ,participation.csv,skaala,,a,skaala|skaala-team|skaala-filing|taavet
+Sound Ventures,participation.csv,sound-ventures,,c,series-c|newcomer
+Spark Capital,participation.csv,spark-capital,,c|d,series-c|ipo
+"Spark Capital Growth Founders’ Fund IV, L.P.",related-parties.csv,spark-founders-iv,spark-capital,,ipo
+"Spark Capital Growth Fund IV, L.P.",related-parties.csv,spark-growth-iv,spark-capital,,ipo
+Sten Tamkivi,related-parties.csv,sten-tamkivi,skaala,,skaala-team|taavet
+SV Angel,participation.csv,sv-angel,,2023,sv-timeline|series-c-press|sv-bloomberg|seedlist|database-c|crunchbase-c
+Taavet Hinrikus,related-parties.csv,taavet-hinrikus,skaala,,skaala-team|taavet
+"TeleSoft Capital, LLC",secondary/ftx-buyers.csv,telesoft-capital,,ftx-2,ftx-2-list|ftx-2-psa|ftx-2-order
+"TeleSoft-2020, LP",secondary/ftx-buyers.csv,telesoft-2020,,ftx-1|ftx-2,ftx-1-list|ftx-1-psa|ftx-1-order|ftx-2-list|ftx-2-psa|ftx-2-order
+The Ford Foundation,secondary/ftx-buyers.csv,ford-foundation,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+"The Nathan Cummings Foundation, Inc.",secondary/ftx-buyers.csv,nathan-cummings-foundation,,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Type One Soul Studio 3 A Series of Type One Ventures Growth GP LLC,secondary/ftx-buyers.csv,type-one-soul-studio-3,Type One Ventures Growth GP LLC,ftx-1,ftx-1-list|ftx-1-psa|ftx-1-order
+Variable Insurance Products Fund IV: VIP Technology Portfolio,secondary/underlying-funds.csv,fidelity-managed-funds,,ftx-1,ftx-1-list|ftx-1-psa
+West Quad Ventures,participation.csv,west-quad,,d,west-quad|database-b
+Wikus Ventures,participation.csv,wikus,,2023,wikus|series-c-press
+XTX Ventures,participation.csv,xtx-ventures,,c,xtx|gerko
+Zoom Ventures,participation.csv,zoom-ventures,,c,series-c

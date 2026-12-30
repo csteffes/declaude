@@ -1,0 +1,4 @@
+event_id,security,first_month,last_month,transaction,reported_purchasers,shares,unit_price_usd_x10000,new_capital_usd,converted_principal_usd,source_ids
+d,D-1 and D-3,2024-01,2024-05,preferred_sale,54,39978675,300045,1199540154,,s1-issuances|ipo
+d-safe,D-1,2024-01,2024-01,safe_conversion,1,33328,300045,0,1000000,s1-issuances
+d-safe,D-2,2024-01,2024-01,safe_conversion,2,4443769,270041,0,120000000,s1-issuances

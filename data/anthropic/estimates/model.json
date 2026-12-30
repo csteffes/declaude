@@ -1,0 +1,40 @@
+{
+  "technical_grant_by_month": {
+    "2021-07": 6000000,
+    "2022-07": 3000000,
+    "2023-07": 1500000,
+    "2024-07": 590000
+  },
+  "role_factor": {
+    "technical": 1,
+    "executive": 1.5,
+    "lead": 0.75,
+    "product": 0.65,
+    "operations": 0.375,
+    "sales_support": 0.25
+  },
+  "cliff_months": 12,
+  "vesting_months": 48,
+  "cases": {
+    "lower": {
+      "grant_percent": 50,
+      "kept_percent": 75
+    },
+    "half_kept": {
+      "grant_percent": 100,
+      "kept_percent": 50
+    },
+    "base": {
+      "grant_percent": 100,
+      "kept_percent": 90
+    },
+    "kept_all": {
+      "grant_percent": 100,
+      "kept_percent": 100
+    },
+    "higher": {
+      "grant_percent": 150,
+      "kept_percent": 100
+    }
+  }
+}

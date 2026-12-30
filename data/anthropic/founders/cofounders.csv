@@ -1,0 +1,9 @@
+person_id,name,also_known_as,role,founder_llc_at_ipo,basis,source_ids
+dario-amodei,Dario Amodei,,Chief Executive Officer and director,true,Named in the prospectus founder group.,ipo|leaders
+daniela-amodei,Daniela Amodei,,President and board chair,true,Named in the prospectus founder group.,ipo|leaders
+tom-brown,Tom Brown,,Chief Compute Officer,true,Named in the prospectus founder group.,ipo|leaders
+jack-clark,Jack Clark,,Head of Public Benefit,true,Named in the prospectus founder group.,ipo|leaders
+jared-kaplan,Jared Kaplan,,Chief Science Officer,true,Named in the prospectus founder group.,ipo|leaders
+sam-mccandlish,Sam McCandlish,,Chief Architect,true,Named in the prospectus founder group.,ipo|leaders
+christopher-olah,Christopher Olah,Chris Olah,Interpretability Research Lead,true,Named in the prospectus founder group.,ipo|leaders
+benjamin-mann,Benjamin Mann,Ben Mann,Anthropic Labs,false,"Called a co-founder by Anthropic. The prospectus explains his separate status in Our Co-Founders, footnote 19.",singapore|ipo|labs

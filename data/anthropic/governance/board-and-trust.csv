@@ -1,0 +1,18 @@
+person_id,name,body,start_month,end_month,at_2024_year_end,at_ipo,ipo_electing_class,notes,source_ids
+dario-amodei,Dario Amodei,board,2021-01,,true,true,A and F,"Chief executive, co-founder and director. The prospectus also names him as an initial Anthropic Public Benefit Fund manager.",ipo|gov-board|gov-kreps
+daniela-amodei,Daniela Amodei,board,2021-01,,true,true,A and F,"President and co-founder. Board chair at IPO. A trust designee before the IPO, then elected by Classes A and F together. Also an initial Anthropic Public Benefit Fund manager.",ipo|gov-board|gov-kreps
+luke-muehlhauser,Luke Muehlhauser,board,2021-01,2024-05,false,false,,Professional history supplies the months. Anthropic announced his departure to focus on Open Philanthropy.,gov-luke|gov-kreps
+yasmin-razavi,Yasmin Razavi,board,2023-03,,true,true,A and F,Spark Capital general partner. Joined in connection with the Series C announced in May. The prospectus dates service to March. A senior voting preferred designee before the IPO.,ipo|gov-board|series-c|gov-kreps
+jay-kreps,Jay Kreps,board,2024-05,2026-05,true,false,,The trust appointed the Confluent co-founder in 2024. The prospectus records his May 2026 resignation in the director compensation table.,gov-kreps|ipo
+reed-hastings,Reed Hastings,board,2025-05,,false,true,T,The trust appointed the Netflix co-founder.,gov-hastings|ipo|gov-board
+christopher-liddell,Christopher Liddell,board,2026-02,,false,true,T,Previously elected as a voting common stock designee. The prospectus names him as the Specified Class T Director at the IPO.,gov-liddell|ipo|gov-board
+vas-narasimhan,Vas Narasimhan,board,2026-04,,false,true,T,"Vasant “Vas” Narasimhan, CEO of Novartis. Appointed by the trust.",gov-vas|ipo|gov-board
+neil-buddy-shah,Neil Buddy Shah,ltbt,2023-06,,true,true,,Founding trustee and chair. The prospectus also names him as an initial Anthropic Public Benefit Fund manager.,gov-ltbt|ipo|gov-board
+jason-matheny,Jason Matheny,ltbt,,2023-12,false,false,,Founding trustee listed September 2023. Had stepped down before 2024.,gov-ltbt
+paul-christiano,Paul Christiano,ltbt,,2024-04,false,false,,Founding trustee listed September 2023. Stepped down during 2024.,gov-ltbt
+kanika-bahl,Kanika Bahl,ltbt,,2026-01,true,false,,Founding trustee listed September 2023. Anthropic announced the completion of her term in January 2026.,gov-ltbt|gov-tino
+zachary-robinson,Zachary Robinson,ltbt,,2026-01,true,false,,Founding trustee listed as Zach Robinson in September 2023. His term concluded in January 2026.,gov-ltbt|gov-tino
+richard-fontaine,Richard Fontaine,ltbt,2025-04,,false,true,,The prospectus dates his service from April 2025.,gov-ltbt|ipo|gov-board
+mariano-florentino-cuellar,Mariano-Florentino Cuéllar,ltbt,2026-01,2026-08,false,false,,Tino Cuéllar left the trust to join Anthropic as chief global affairs officer.,gov-ltbt|gov-tino|gov-cuellar
+ben-bernanke,Ben Bernanke,ltbt,2026-06,,false,true,,Former Federal Reserve chair. The prospectus dates his service from June 2026.,gov-ltbt|ipo|gov-board
+christopher-stubbs,Christopher Stubbs,ltbt,2026-10,,false,true,,Harvard physicist. The prospectus dates his service from October 2026.,gov-ltbt|ipo|gov-board

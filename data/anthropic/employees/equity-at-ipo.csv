@@ -1,0 +1,9 @@
+person_id,name,record_or_trust_shares,option_shares,rsu_shares,class_a_before,ipo_shares_sold,class_a_after,gross_reference_value_usd,notes,source_ids
+dario-amodei,Dario Amodei,237813080,2185400,639500,240637980,3378378,237259602,19692546966,"Excludes 4,621,120 shares subject only to voting proxies.",ipo
+daniela-amodei,Daniela Amodei,238319540,2315950,773450,241408940,3378378,238030562,19756536646,"Includes 130,550 options and 133,950 RSUs attributed to her spouse.",ipo
+tom-brown,Tom Brown,241348140,2185400,639500,244173040,3378378,240794662,19985956946,Includes shares held directly or through trusts.,ipo
+jack-clark,Jack Clark,239446940,2185400,639500,242271840,3378378,238893462,19828157346,Includes shares held directly or through a trust.,ipo
+jared-kaplan,Jared Kaplan,239526270,2185400,639500,242351170,3378378,238972792,19834741736,Includes shares held directly or through trusts with shared control.,ipo
+sam-mccandlish,Sam McCandlish,240558950,2185400,639500,243383850,3378378,240005472,19920454176,Shares held by trusts with shared control.,ipo
+christopher-olah,Christopher Olah,240057520,2185400,639500,242882420,3378378,239504042,19878835486,Shares held of record directly.,ipo
+krishna-rao,Krishna Rao,153960,9343940,0,9497900,0,9497900,788325700,"CFO. Includes 1,500,000 options held through a trust. No IPO sale. A separate November 27 Form 4 transaction covers 830,000 shares sold after the IPO.",ipo|s8|reuters-values|rao-sale

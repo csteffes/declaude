@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-30",
+  "early_investor_cutoff": "2024-12-31",
+  "currency": "USD",
+  "company": "Anthropic, PBC",
+  "coverage": "Reported backing through 2024, including round-linked holdings, indirect interests and the two FTX sales. Governance and leadership have separate dates through the IPO. Historical participation cannot establish current ownership.",
+  "employee_measures": {
+    "ipo_sales": "Class A shares sold in the offering. Gross proceeds and estimated proceeds after underwriting exclude taxes and cost basis.",
+    "equity_at_ipo": "Pro forma beneficial shares after the offering at the IPO price. Includes qualifying options and RSUs. Ignores exercise costs, taxes and restrictions.",
+    "cohort_estimates": "Third-party estimates of people with at least $100M in equity. These groups overlap and do not identify individuals."
+  }
+}

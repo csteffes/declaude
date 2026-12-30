@@ -1,0 +1,10 @@
+person_id,name,joined_by,role,in_ir_roster,notes,source_ids
+brian-israel,Brian Israel,2022-10,Chief Legal Officer,true,General counsel from October 2022 to July 2025. The early-team roster uses his first role.,leaders|staff-history
+sasha-de-marigny,Sasha de Marigny,2023-08,Chief Brand and Communications Officer,true,Joined in communications and brand. The executive promotion was reported in November 2025.,leaders|marigny|gov-sasha
+hannah-pritchett,Hannah Pritchett,2024-01,Chief People Officer,true,Anthropic lists her leadership remit. Her professional profile dates the role to January 2024.,leaders|gov-hannah
+krishna-rao,Krishna Rao,2024-04,Chief Financial Officer,true,"The prospectus dates his appointment to April, before the May public announcement. See the separate employee ownership table.",leaders|ipo|gov-rao
+mike-krieger,Mike Krieger,2024-05,Former Chief Product Officer,false,Anthropic announced his move to Labs alongside Ben Mann in January 2026. The role change does not establish a departure.,gov-krieger|labs
+paul-smith,Paul Smith,2025-08,Chief Commercial Officer,true,"First chief commercial officer. Humana dates his tenure from August, following the July announcement.",leaders|gov-smith|gov-smith-dates
+rahul-patil,Rahul Patil,2025-10,Chief Technology Officer,true,Anthropic announced in October 2025 that the former Stripe CTO had joined.,leaders|gov-patil
+ami-vora,Ami Vora,2025-12,Chief Product Officer,true,Welcomed as head of product in December 2025. Anthropic announced the transition of product leadership in January 2026.,leaders|gov-vora|labs
+mariano-florentino-cuellar,Mariano-Florentino Cuéllar,2026-08,Chief Global Affairs Officer,true,First chief global affairs officer. Anthropic dates his departure from the trust to join the company to August 2026.,leaders|gov-cuellar|gov-ltbt

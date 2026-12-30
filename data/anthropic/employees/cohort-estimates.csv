@@ -1,0 +1,3 @@
+id,population,people,qualifier,threshold_usd,metric,notes,source_ids
+cnbc-investors,Early employees excluding founders,400,at_least,100000000,estimated_equity_at_least,CNBC cites investors using the $83 IPO price. No list of individuals.,cnbc
+hill-model,Non-founder employees,598,estimate,100000000,estimated_equity_at_least,Hill model reported by Reuters. Reuters could not independently verify it. No list of individuals.,reuters-hill

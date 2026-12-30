@@ -1,0 +1,16 @@
+id,name,type,investor_id,relationship,notes,source_ids
+metaplanet,Metaplanet Holdings OÜ,investment_firm,jaan-tallinn,related_vehicle,"Tallinn founded Metaplanet, whose portfolio lists Anthropic in 2021. Dealroom lists both A and B. No separate check assumed.",metaplanet|tallinn|dealroom
+hillspire,Hillspire,family_office,eric-schmidt,related_vehicle,CNBC includes Anthropic in the family office’s investment history. The date and exact holding entity for Schmidt’s A investment remain unclear.,hillspire|series-a
+cari-tuna,Cari Tuna,individual,dustin-moskovitz,joint_backer,Moskovitz described investing jointly. Anthropic names Moskovitz alone for this position.,tuna|series-a
+taavet-hinrikus,Taavet Hinrikus,individual,skaala,via_firm,Joint backing through Skaala.,skaala-team|taavet
+sten-tamkivi,Sten Tamkivi,individual,skaala,via_firm,Joint backing through Skaala.,skaala-team|taavet
+clifton-bay,Clifton Bay Investments LLC,investment_vehicle,sam-bankman-fried,legal_holder,"Formerly Alameda Research Ventures LLC. The FTX debtors identify a $500M modified SAFE on October 5, 2021, converted to 44,539,240 pre-split Series B shares on May 13, 2022.",clifton|series-b|series-b-checks
+spark-founders-iv,"Spark Capital Growth Founders’ Fund IV, L.P.",fund,spark-capital,purchasing_fund,One of two Series C-1 and D-1 purchasing funds. No split of the combined prices assumed.,ipo
+spark-growth-iv,"Spark Capital Growth Fund IV, L.P.",fund,spark-capital,purchasing_fund,One of two Series C-1 and D-1 purchasing funds. No split of the combined prices assumed.,ipo
+alex-gerko,Alex Gerko,individual,xtx-ventures,via_firm,The Telegraph attributes the 2023 investment to Gerko via his venture fund.,gerko|xtx
+aws,"Amazon Web Services, Inc.",subsidiary,amazon,note_purchaser,Anthropic identifies AWS as Amazon’s counterparty entity for the note agreement.,ipo|amazon-filing
+google-llc,Google LLC,subsidiary,google,note_purchaser,Legal counterparty on the September 2023 and August 2024 agreements.,ipo
+7gc-ii,7GC Fund II,fund,7gc,purchasing_fund,7GC identifies Fund II as its investment vehicle.,7gc
+menlo-spv,Menlo Ventures special purpose vehicle,investment_vehicle,menlo-ventures,pooled_vehicle,Descriptive label. The exact legal entity and the full subscriber list are unconfirmed.,newcomer|sd-investors
+iron-pine-goldenarc,"Anthropic - Iron Pine GoldenArc Co-Invest, LLC",investment_vehicle,ironarc,related_vehicle,2023 vehicle filing. Exact path of the April investment remains unresolved.,ironarc-sec|ironarc
+ga-ip-opportunities-ii,"GA-IP Opportunities II, LLC",investment_vehicle,ironarc,related_vehicle,IronArc brochure lists this vehicle. Dugal declaration dates group exposure to 2023. Both 2024 FTX sales include it.,ironarc-adv|ftx-first-declarations|ftx-1-list|ftx-2-list

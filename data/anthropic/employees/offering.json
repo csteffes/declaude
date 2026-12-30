@@ -1,0 +1,20 @@
+{
+  "company": "Anthropic, PBC",
+  "ticker": "ANT",
+  "exchange": "Nasdaq",
+  "pricing_date": "2026-11-18",
+  "first_trading_date": "2026-11-19",
+  "closing_date": "2026-11-20",
+  "price_usd": 83,
+  "total_ipo_shares": 1127000000,
+  "issuer_shares": 1103351354,
+  "selling_stockholder_shares": 23648646,
+  "threshold_usd": 100000000,
+  "beneficial_ownership_as_of": "2026-09-30",
+  "source_ids": [
+    "ipo",
+    "close"
+  ],
+  "selling_stockholder_proceeds_before_expenses_usd": 1949565525,
+  "pricing_basis": "Gross at the offer price. Seller proceeds before expenses reflect the underwriting discount. Cost basis and personal taxes are unknown."
+}

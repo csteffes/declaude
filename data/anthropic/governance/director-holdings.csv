@@ -1,0 +1,5 @@
+person_id,name,record_or_vehicle_shares,rsu_shares,prospectus_class_a_after,ipo_shares_sold,notes,source_ids
+reed-hastings,Reed Hastings,0,9410,9410,0,The filing mentions a nonbinding indication of interest by a donor-advised fund. It does not attribute hypothetical purchases to him.,ipo
+christopher-liddell,Christopher Liddell,0,9410,9410,0,"The prospectus excludes prospective IPO purchases. A later Form 4 reports 60,240 additional shares bought at $83 on November 20, 2026, across direct, spouse and trust accounts.",ipo|gov-liddell-buy
+vas-narasimhan,Vas Narasimhan,169770,6280,176050,0,"Bodhi LLC holds the record shares. The related-party disclosures date its Series H-1 purchase to 2026, outside the early investor window.",ipo
+yasmin-razavi,Yasmin Razavi,0,0,0,0,The filing expressly excludes Spark Capital affiliate shares from this director’s line. Zero means no Class A shares attributed in this table.,ipo

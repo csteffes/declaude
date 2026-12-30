@@ -1,0 +1,7 @@
+event_id,investor_id,period,principal_usd,precision,source_ids
+amazon-notes,amazon,2023-Q3,1250000000,disclosed,amazon-filing|ipo
+google-notes,google,2023-09,500000000,disclosed,ipo
+amazon-notes,amazon,2024-Q1,2750000000,disclosed,amazon-filing|amazon-10k|ipo
+google-2024,google,2024-08,1300000000,approximate,ipo
+google-notes,google,2024-09,750000000,disclosed,ipo
+amazon-2024,amazon,2024-11,1300000000,disclosed,ipo|amazon-10k

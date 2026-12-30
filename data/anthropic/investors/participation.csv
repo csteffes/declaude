@@ -1,0 +1,60 @@
+investor_id,name,type,event_id,event_basis,year,role,evidence,amount_usd,amount_basis,notes,source_ids
+jaan-tallinn,Jaan Tallinn,individual,a,identified,2021,lead,issuer,,,Also participated in Series B. See Metaplanet in the related parties table.,series-a|series-b
+james-mcclave,James McClave,individual,a,identified,2021,participant,issuer,,,The Series A release uses James and the Series B release uses Jim.,series-a|series-b|database-b
+dustin-moskovitz,Dustin Moskovitz,individual,a,identified,2021,participant,issuer,,,Described the investment as shared with Cari Tuna. They transferred their position to a nonprofit in 2025.,series-a|tuna
+cerr,Center for Emerging Risk Research,nonprofit,a,identified,2021,participant,issuer,,,"Swiss association, also known as CERR, Polaris Ventures and Macroscopic Ventures.",series-a|registry|macroscopic
+eric-schmidt,Eric Schmidt,individual,a,identified,2021,participant,issuer,,,Personal attribution in the Series A announcement. Hillspire appears separately as a related family office.,series-a|hillspire
+ian-hogarth,Ian Hogarth,individual,a,inferred,2021,participant,self_report,,,Describes his first-round angel investment. His UK government disclosure confirms divestment.,hogarth|divestment|series-a
+anjney-midha,Anjney Midha,individual,a,inferred,2021,participant,self_report,,,Anj Midha identifies his 2021 founding-round investment. Mapped to the first announced round.,midha|newcomer|series-a|anjney
+skaala,Skaala Investments OÜ,investment_firm,a,identified,2021,participant,reported,,,Investment head confirms Series A. Taavet Hinrikus and Sten Tamkivi invested together through Skaala.,skaala|skaala-team|skaala-filing|taavet
+demis-hassabis,Demis Hassabis,individual,a,tentative,2021,participant,reported,,,"Press reports an early personal angel investment. Dealroom alone dates it to Series A, so the precise round is tentative. Separate from Google.",hassabis|dealroom
+sam-bankman-fried,Sam Bankman-Fried,individual,b,identified,2022,lead,issuer,500000000,vehicle,"Announced lead. The amount belongs to the Clifton Bay vehicle, formerly Alameda Research Ventures. The estate sold its remaining position in 2024.",series-b|clifton|ftx-sale|series-b-checks
+caroline-ellison,Caroline Ellison,individual,b,identified,2022,participant,issuer,10000000,reported,Shares later forfeited and sold by the US government.,series-b|series-b-checks|forfeiture
+james-mcclave,James McClave,individual,b,identified,2022,participant,issuer,,,Named as Jim McClave.,series-b|series-a|database-b
+nishad-singh,Nishad Singh,individual,b,identified,2022,participant,issuer,40000000,reported,Shares later forfeited and sold by the US government.,series-b|series-b-checks|forfeiture
+jaan-tallinn,Jaan Tallinn,individual,b,identified,2022,participant,issuer,,,Returning Series A lead.,series-b|series-a
+cerr,Center for Emerging Risk Research,nonprofit,b,identified,2022,participant,issuer,,,Returning Series A investor.,series-b|series-a|macroscopic
+google,Google,corporate,google-equity,identified,2022,strategic,filing,,,Investment predates the cloud partnership announcement. Initial amount disputed.,brown|google-ft|google-bloomberg
+spark-capital,Spark Capital,venture_firm,c,identified,2023,lead,issuer,74999991,disclosed,"Combined price for 6,680,859 Series C-1 shares purchased through two funds. See Equity Financings in the prospectus.",series-c|ipo
+google,Google,corporate,c,identified,2023,participant,issuer,,,Separately named by Anthropic as a participant in the Series C.,series-c
+salesforce-ventures,Salesforce Ventures,corporate_venture,c,identified,2023,participant,issuer,50000000,disclosed,The fund dates its first investment to March 2023.,series-c|salesforce
+sound-ventures,Sound Ventures,venture_firm,c,identified,2023,participant,issuer,35000000,reported,Newcomer reports the investment amount.,series-c|newcomer
+zoom-ventures,Zoom Ventures,corporate_venture,c,identified,2023,participant,issuer,,,Named by Anthropic.,series-c
+menlo-ventures,Menlo Ventures,venture_firm,c,identified,2023,participant,self_report,10000000,reported_approx,Menlo confirms the round. Newcomer estimates the amount.,menlo|newcomer
+factorial-funds,Factorial Funds,venture_firm,c,identified,2023,participant,reported,50000000,reported_approx,Newcomer reports both the round and approximate check size.,newcomer
+sktvc,SK Telecom Venture Capital,corporate_venture,c,identified,2023,participant,self_report,,,SK Telecom identifies its venture arm in English and the May round in Korean.,skt|skt-kr
+xtx-ventures,XTX Ventures,venture_firm,c,identified,2023,participant,self_report,10000000,reported,Fund posted about the raise. The Telegraph attributes the investment to Alex Gerko through his venture fund.,xtx|gerko
+firestreak,Firestreak Ventures,venture_firm,c,identified,2023,participant,self_report,,,Walter Kortschak says Firestreak started at Series C.,firestreak
+seven-rivers,Seven Rivers Capital,investment_firm,c,identified,2023,participant,self_report,,,Portfolio identifies the May Spark-led round and marks the investment exited.,seven-rivers|series-c
+hof-capital,HOF Capital,venture_firm,c,identified,2023,participant,filing,,,"HOF describes the Spark-led round. A sworn declaration dates group exposure to April 7, 2023 and reports 445,390 C-1 shares held directly or indirectly by affiliates.",hof|newcomer|series-c|ftx-first-declarations
+david-weisburd,David Weisburd,individual,c,identified,2023,participant,self_report,,,Reports investing in Series C. Legal vehicle unspecified.,weisburd
+sk-telecom,SK Telecom,corporate,sk-aug,identified,2023,strategic,filing,100000000,disclosed,August 2023 minority equity acquisition.,skt-filing|skt
+amazon,Amazon,corporate,amazon-notes,identified,2023,strategic,issuer,1250000000,initial_tranche,First tranche through Amazon Web Services. See the financing table for the full commitment.,amazon|amazon-filing|ipo
+google,Google,corporate,google-notes,identified,2023,strategic,filing,500000000,initial_tranche,First tranche through Google LLC. See Google 2023 NPA in the prospectus.,ipo
+buckhill-capital,Buckhill Capital LP,investment_firm,,unassigned,2023,backer,self_report,,,Announced by June 27. The announcement does not identify a round.,buckhill
+sap,SAP SE,corporate,,unassigned,2023,strategic,self_report,,,Announced July 18. The $1B figure in the announcement refers to a separate Sapphire Ventures commitment.,sap
+wikus,Wikus Ventures,venture_firm,,unassigned,2023,backer,self_report,,,"In March 2024 the firm dated its investment to roughly a year earlier. A press list suggests Series C, but the assignment is uncertain.",wikus|series-c-press
+acapital,A.Capital Ventures,venture_firm,,unassigned,2023,backer,self_report,,,Portfolio entry dated October 29. Exact investment date unknown.,acapital
+pioneer,Pioneer Fund,venture_firm,,unassigned,2023,backer,self_report,,,"Managing partner Tim Suzman describes a 2023 investment. Legal vehicle unspecified. A press list suggests Series C, but the assignment is uncertain.",pioneer|database-c|series-c-press
+ics,ICS,investment_firm,,unassigned,2023,backer,self_report,,,Announced a secondary exit on November 30 after roughly six months.,ics
+faris-lodin,Faris Lodin,individual,,unassigned,2023,backer,self_report,,,Reports a 2023 investment. Legal vehicle unspecified.,lodin
+ark-venture-fund,ARK Venture Fund,fund,c,identified,2023,participant,filing,,,"The fund dates its 89,078 Series C-1 shares to March 31, 2023 and still lists them in October 2024. Acquisition cost may include fees.",ark-23|ark-24
+ironarc,IronArc Ventures,venture_firm,c,identified,2023,participant,self_report,,,Reports an April 2023 first check. Related GA-IP holdings appear in sworn evidence. Count the group once. The FTX allocations were subsequent purchases.,ironarc|ironarc-adv|ftx-first-declarations|ftx-1-psa
+scvc,SCVC Advisors funds and affiliates,investment_firm,,unassigned,2023,backer,filing,,,"Saxena declarations, paragraph 6, date group holdings to 2023. Count the group once across the two Quickscope vehicles.",ftx-second-declarations|ftx-2-psa
+menlo-ventures,Menlo Ventures,venture_firm,d,identified,2024,lead,self_report,500000000,reported_floor,Menlo reports investing over $500M. Much of the commitment was pooled. Do not add underlying participants to the reported lead amount.,menlo|newcomer
+spark-capital,Spark Capital,venture_firm,d,identified,2024,participant,filing,74999968,disclosed,"2,499,624 Series D-1 shares across the two Spark IV funds. Separate from the Series C purchase.",ipo
+salesforce-ventures,Salesforce Ventures,corporate_venture,d,identified,2024,participant,self_report,,,The firm explicitly describes investing from Series D through Series G.,sf-d
+lightspeed,Lightspeed Venture Partners,venture_firm,d,identified,2024,participant,self_report,,,"The firm dates its entry to Series D in 2024, before leading Series E.",lightspeed
+qualcomm-ventures,Qualcomm Ventures,corporate_venture,d,identified,2024,via_vehicle,self_report,,,"Decision in December 2023, closing in January 2024. Reporting describes the Menlo vehicle. The Series A directory attribution is unsupported.",qualcomm|sd-investors|database-a
+intuit-ventures,Intuit Ventures,corporate_venture,d,identified,2024,via_vehicle,reported,,,Reported as investing via the Menlo vehicle. No separate direct check assumed.,sd-investors
+7gc,7GC,venture_firm,d,identified,2024,participant,self_report,,,Fund II reports investing alongside Menlo in the first quarter.,7gc
+mis,Al Moammar Information Systems Company (MIS),corporate,d,identified,2024,participant,filing,5000000,disclosed,The Saudi issuer identifies the round and investment amount.,mis|mis-date
+bessemer,Bessemer Venture Partners,venture_firm,d,identified,2024,participant,self_report,,,Byron Deeter dates the first investment to spring 2024 at Series D. Grace Ma and the firm corroborate participation.,bvp|bvp-d|bvp-confirm
+west-quad,West Quad Ventures,venture_firm,d,identified,2024,participant,self_report,,,The general partner dates participation to Series D. An earlier directory places it at Series B without corroboration.,west-quad|database-b
+hof-capital,HOF Capital,venture_firm,d,identified,2024,holder,filing,,,"Elhaddad declaration, paragraph 6, reports 833,207 D-1 shares held directly or indirectly by HOF affiliates by March. Acquisition route unresolved.",ftx-first-declarations
+google,Google,corporate,google-2024,identified,2024,strategic,filing,1300000000,approximate_principal,Approximate principal. See separate $750M September 2024 draw on the 2023 agreement.,ipo
+amazon,Amazon,corporate,amazon-2024,identified,2024,strategic,filing,1300000000,initial_tranche,November 2024 draw under the new agreement. The previous commitment was completed earlier that year.,ipo|amazon-2024|amazon-10k
+lg-tech,LG Technology Ventures,corporate_venture,,unassigned,2023,backer,self_report,,,LG confirms an investment by November 2023. The later Series D directory attribution may reflect a repeat investment but remains unverified.,lg-2023|lg|database-d
+hermitage-affiliates,Hermitage GTS I affiliates,investment_vehicle,,unassigned,2024,backer,filing,,,"Eddy declaration, paragraph 6, dates related holdings to February 2024. Individual affiliate identities and acquisition route uncertain.",ftx-first-declarations|ftx-1-psa
+fidelity,Fidelity-managed funds,asset_manager,d,identified,2024,holder,filing,,,"Twelve US portfolios report D holdings acquired May 31. Filing labels establish the security, not the purchase route. Separate from FTX Series B shares.",fidelity-overview|fidelity-d-01|fidelity-d-02|fidelity-d-03|fidelity-d-04|fidelity-d-05|fidelity-d-06|fidelity-d-07|fidelity-d-08|fidelity-d-09|fidelity-d-10|fidelity-d-11|fidelity-d-12
+sv-angel,SV Angel,venture_firm,,unassigned,2023,backer,self_report,,,The firm places Anthropic on its 2023 timeline. Press suggests Series C. Keep the exact round open.,sv-timeline|series-c-press|sv-bloomberg|seedlist|database-c|crunchbase-c

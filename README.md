@@ -52,3 +52,9 @@ Attach a `posts` array to the single most relevant example, or omit it entirely.
 The Vercel project `declaude` previews branches and deploys production from `main`. Review the preview before merging. The source page runs as a static site with the Library of Congress JPEG. For a deployment build, use Node 20 or newer and run `npm ci` followed by `npm run build`. Serve `dist/` to check the result.
 
 The build converts the [Main Reading Room photograph](https://www.loc.gov/item/2016809263/) (LC-DIG-det-4a17345, Detroit Publishing Co., 1900–1910) to an uncropped grayscale WebP with Sharp. It validates the 821 × 1024 JPEG from the Library of Congress and serves the WebP locally. If neither Library host is reachable, the build stops to avoid publishing a broken image. The catalog reports no known restrictions on publication. Preserve the linked credit with the image.
+
+## Stakeholder research
+
+[Anthropic stakeholder index](STAKEHOLDERS.md) · [Data guide](data/anthropic/README.md) · [Website dataset](exports/anthropic.json)
+
+The research files are maintained separately from the live comparison in `content.json`. See the index for scope, sources and verification commands.

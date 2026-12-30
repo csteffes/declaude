@@ -1,0 +1,26 @@
+id,name,claim,status,reason,source_ids
+greylock,Greylock,2021,outside_cutoff,The firm dates its first partnership to Series F.,greylock|seedlist
+kevin-rose,Kevin Rose,2022,timing_unverified,Own portfolio confirms Anthropic. Only a directory supplied the early year.,rose|seedlist
+sahin-boydas,Sahin Boydas,Series D,timing_unverified,Public reference supports an investment. Directory round assignment needs dated confirmation.,boydas|database-d|crunchbase-d
+samsung-catalyst-fund,Samsung Catalyst Fund,Series A,directory_only,Seek confirmation of the round and the investment vehicle.,database-a
+dnx-ventures,DNX Ventures,Series A,directory_only,Seek confirmation of the round and the investment vehicle.,database-a
+augurey-ventures,Augurey Ventures,Series A or D,vehicle_only,2024 filings show sales of interests in Anthropic-named vehicles. A and B label vehicles. Neither the underlying purchases nor their rounds are established.,database-a|database-d|augurey-a|augurey-b|augurey-b2
+rolls-chain-capital,Rolls Chain Capital,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+cold-start-ventures,Cold Start Ventures,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+dragon-capital,Dragon Capital,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+inertia-ventures,Inertia Ventures,Series B,directory_only,Seek confirmation of the round and the investment vehicle.,database-b
+cedar-springs-capital-llc,Cedar Springs Capital LLC,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+edelweiss-capital,Edelweiss Capital,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+gg-1978,GG 1978,Series C,reported_unverified,"A press list and directory name the investor, but the list also includes a disputed Microsoft attribution. Seek independent evidence.",database-c|series-c-press
+next-level-ventures,Next Level Ventures,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+pario-ventures,Pario Ventures,Series C,directory_only,Seek confirmation of the round and the investment vehicle.,database-c
+alkeon,Alkeon Capital,Series D,directory_only,No corroborating dated participation record found.,database-d
+bossa,Bossa Invest,Series D,directory_only,No corroborating dated participation record found.,database-d
+vention,Ventioneers,Series D,directory_only,No corroborating dated participation record found.,database-d|crunchbase-d
+peakview,Peakview Capital,Series D,directory_only,No corroborating dated participation record found.,database-d|crunchbase-d
+finsight,FinSight Ventures,Series D,directory_only,No corroborating dated participation record found.,database-d|crunchbase-d
+luigi-bajetti,Luigi Bajetti,Series D,timing_unverified,Public reference supports an investment. Directory round assignment needs dated confirmation.,luigi|database-d|crunchbase-d
+mvp,Manhattan Venture Partners,Series D,timing_unverified,Public reference supports an investment. Directory round assignment needs dated confirmation.,mvp|database-d|crunchbase-d
+gic,GIC,2024 discussions,outside_cutoff,Research began in 2024. Reported first investment in Series F in 2025.,notable
+notable,Notable Capital,Early VC,outside_cutoff,Reported Series E commitment in 2025. No earlier holding established.,notable
+nmjff,"Anthropic Series D NMJFF Apr 2024, a Series of CGF2021 LLC",Series D,vehicle_only,Filing names a vehicle. Check for overlap with Hermitage before counting a separate purchase.,nmjff|ftx-1-list
