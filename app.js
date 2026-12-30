@@ -27,11 +27,15 @@ function scrollBehavior() {
   return reduceMotion.matches ? "auto" : "smooth";
 }
 
-function renderMission(data) {
-  setText("mission-eyebrow", data.mission.eyebrow);
-  setText("mission-headline", data.mission.headline);
+function renderOverview(data) {
+  setText("intro-label", data.introduction.label);
+  setText("headline", data.introduction.headline);
+  setText("intro-body", data.introduction.body);
+  setText("explore", data.introduction.action);
+  setText("checked", data.site.checked);
+  setText("mission-label", data.mission.eyebrow);
+  setText("mission-text", data.mission.headline);
   setText("mission-note", data.mission.note);
-  setText("values-intro", data.valuesIntro);
   const source = document.getElementById("mission-source");
   source.href = data.mission.sourceUrl;
   source.textContent = data.mission.sourceLabel;
@@ -240,12 +244,9 @@ function setupNav() {
 
 async function init() {
   const response = await fetch("content.json");
-  if (!response.ok) {
-    setText("mission-headline", "Could not load site content.");
-    return;
-  }
+  if (!response.ok) throw new Error("Could not load site content.");
   state.data = await response.json();
-  renderMission(state.data);
+  renderOverview(state.data);
   renderBar(state.data.values);
   els.bar.addEventListener("keydown", onBarKey);
   els.bar.addEventListener("scroll", updateBarFade, { passive: true });
@@ -254,4 +255,4 @@ async function init() {
   selectValue(0, false);
 }
 
-init();
+init().catch(() => setText("headline", "Could not load site content. Please reload the page."));

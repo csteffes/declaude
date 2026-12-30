@@ -3,11 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Effective Authoritarianism</title>
+    <title>The misanthropic side of Anthropic — Effective Authoritarianism</title>
     <meta
       name="description"
-      content="Anthropic’s stated mission and values, set against the public record of what the company has done."
+      content="Independent commentary comparing Anthropic’s seven stated values with the company’s decisions through court records, policy changes and public statements."
     />
+    <meta property="og:title" content="The misanthropic side of Anthropic" />
+    <meta property="og:site_name" content="Effective Authoritarianism" />
+    <meta property="og:description" content="Independent commentary on Anthropic’s promises and decisions, value by value." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,11 +20,11 @@
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body id="about">
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
-        <a class="brand" href="#top">
+        <a class="brand" href="#about">
           <span class="brand-mark" aria-hidden="true"></span>
           <span>Effective Authoritarianism</span>
         </a>
@@ -35,7 +38,7 @@
           <span></span><span></span><span></span>
         </button>
         <nav id="site-nav" class="site-nav" aria-label="Primary">
-          <a href="#mission">Mission</a>
+          <a href="#about">About</a>
           <a href="#values">Values</a>
           <a href="#sources">Sources</a>
         </nav>
@@ -43,26 +46,16 @@
     </header>
 
     <main id="main">
-      <section id="top" class="hero">
+      <section class="hero" aria-labelledby="headline">
         <div class="wrap hero-inner">
-          <p class="eyebrow" id="mission-eyebrow">Anthropic’s stated mission</p>
-          <h1 id="mission-headline">Loading Anthropic’s mission…</h1>
-          <p class="source-line">
-            Source:
-            <a id="mission-source" href="https://www.anthropic.com/company"
-              >anthropic.com/company</a
-            >
-          </p>
+          <p class="eyebrow" id="intro-label"></p>
+          <h1 id="headline"></h1>
+          <p id="intro-body"></p>
+          <a id="explore" href="#values"></a>
         </div>
       </section>
 
-      <section id="values" class="values-section" aria-labelledby="values-heading">
-        <div class="wrap">
-          <p class="eyebrow">What we value and how we act</p>
-          <h2 id="values-heading">Anthropic’s stated values</h2>
-          <p class="section-copy" id="values-intro"></p>
-        </div>
-
+      <section id="values" class="values-section" aria-label="Anthropic’s stated values">
         <div class="value-bar-shell" id="value-bar-shell">
           <div class="wrap value-bar-wrap">
             <div
@@ -105,8 +98,7 @@
 
       <section id="sources" class="sources-section">
         <div class="wrap">
-          <p class="eyebrow">Record</p>
-          <h2>How to read this page</h2>
+          <h2>Sources</h2>
           <p class="section-copy">
             The mission and values are quoted from Anthropic’s own site. The
             sections under “What they do…” are commentary drawn from court
@@ -115,10 +107,15 @@
             are not treated as trial verdicts. Where Anthropic has given a
             response or a later qualification, it is included.
           </p>
-          <p class="fine" id="mission-note"></p>
+          <details class="mission">
+            <summary id="mission-label"></summary>
+            <blockquote id="mission-text"></blockquote>
+            <p class="source-line">Source: <a id="mission-source"></a></p>
+            <p class="fine" id="mission-note"></p>
+          </details>
           <p class="fine">
             This site is independent commentary. It is not affiliated with
-            Anthropic or with Vals. Last checked December 29, 2026.
+            Anthropic or with Vals. Last checked <span id="checked"></span>.
           </p>
         </div>
       </section>

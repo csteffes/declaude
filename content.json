@@ -2,8 +2,13 @@
   "site": {
     "name": "Effective Authoritarianism",
     "domain": "effectiveauthoritarianism.org",
-    "tagline": "What Anthropic says, and what the public record shows.",
     "checked": "December 29, 2026"
+  },
+  "introduction": {
+    "label": "Independent commentary",
+    "headline": "The misanthropic side of Anthropic",
+    "body": "This site puts Anthropic’s promises next to its decisions. We follow the court records, policy changes and public statements to ask who benefits, who pays the price, and where the company falls short of its own values.",
+    "action": "Explore the seven values ↓"
   },
   "mission": {
     "eyebrow": "Anthropic’s stated mission",
@@ -12,7 +17,6 @@
     "sourceUrl": "https://www.anthropic.com/company",
     "note": "This sentence is the labeled mission on Anthropic’s site. It was checked against the live page on December 29, 2026."
   },
-  "valuesIntro": "Choose a value to read Anthropic’s wording, then the public record beside it.",
   "valuesSourceUrl": "https://www.anthropic.com/company",
   "values": [
     {
