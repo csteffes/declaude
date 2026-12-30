@@ -1,6 +1,6 @@
 const state = {
   data: null,
-  index: 0,
+  index: -1,
 };
 
 const els = {
@@ -9,7 +9,6 @@ const els = {
   panels: document.getElementById("value-panels"),
   sayHeading: document.getElementById("say-heading"),
   sayText: document.getElementById("say-text"),
-  doIntro: document.getElementById("do-intro"),
   doExamples: document.getElementById("do-examples"),
   doGap: document.getElementById("do-gap"),
   navToggle: document.querySelector(".nav-toggle"),
@@ -36,6 +35,7 @@ function renderOverview(data) {
   setText("mission-label", data.mission.eyebrow);
   setText("mission-text", data.mission.headline);
   setText("mission-note", data.mission.note);
+  document.getElementById("values-source").href = data.valuesSourceUrl;
   const source = document.getElementById("mission-source");
   source.href = data.mission.sourceUrl;
   source.textContent = data.mission.sourceLabel;
@@ -49,9 +49,10 @@ function renderBar(values) {
     button.role = "tab";
     button.id = `tab-${value.id}`;
     button.setAttribute("aria-controls", "value-panels");
-    button.setAttribute("aria-selected", index === 0 ? "true" : "false");
-    button.tabIndex = index === 0 ? 0 : -1;
-    button.textContent = value.short;
+    const number = document.createElement("span");
+    number.setAttribute("aria-hidden", "true");
+    number.textContent = String(index + 1).padStart(2, "0");
+    button.append(number, value.short);
     button.addEventListener("click", () => selectValue(index, true));
     els.bar.appendChild(button);
   });
@@ -95,7 +96,7 @@ function renderExamples(value) {
     return;
   }
 
-  value.examples.forEach((example) => {
+  value.examples.forEach((example, index) => {
     const article = document.createElement("article");
     article.className = "example";
 
@@ -114,10 +115,7 @@ function renderExamples(value) {
     status.className = `status status-${example.statusType}`;
     status.textContent = example.status;
 
-    fact.append(keyFact, keyLabel, status);
-
-    const copy = document.createElement("div");
-    copy.className = "example-copy";
+    fact.append(keyFact, keyLabel);
 
     const title = document.createElement("h3");
     title.textContent = example.title;
@@ -127,7 +125,7 @@ function renderExamples(value) {
     takeaway.textContent = example.takeaway;
 
     const chips = document.createElement("ul");
-    chips.className = "source-chips";
+    chips.className = "source-links";
     example.sources.forEach((source) => {
       const item = document.createElement("li");
       const link = document.createElement("a");
@@ -148,8 +146,16 @@ function renderExamples(value) {
     appendLinkedText(body, example.body);
     details.append(summary, body);
 
-    copy.append(title, takeaway, chips, details);
-    article.append(fact, copy);
+    if (index === 0) {
+      const reading = document.createElement("p");
+      const label = document.createElement("strong");
+      label.textContent = "Our reading: ";
+      reading.append(label);
+      appendLinkedText(reading, value.doIntro);
+      details.append(reading);
+    }
+
+    article.append(title, fact, takeaway, status, chips, details);
     els.doExamples.appendChild(article);
   });
 }
@@ -164,50 +170,31 @@ function updateBarFade() {
   );
 }
 
-function applySelection(index, focusTab) {
+function selectValue(index, focusTab) {
   const values = state.data.values;
-  state.index = (index + values.length) % values.length;
-  const value = values[state.index];
-
-  [...els.bar.querySelectorAll("button")].forEach((button, buttonIndex) => {
-    const selected = buttonIndex === state.index;
-    button.setAttribute("aria-selected", selected ? "true" : "false");
-    button.tabIndex = selected ? 0 : -1;
-    if (selected && focusTab) button.focus();
-  });
-
-  els.sayHeading.textContent = value.title;
-  els.sayText.textContent = value.say;
-  els.doIntro.replaceChildren();
-  appendLinkedText(els.doIntro, value.doIntro);
-  els.panels.setAttribute("aria-labelledby", `tab-${value.id}`);
-  renderExamples(value);
-
-  const selected = els.bar.querySelector('[aria-selected="true"]');
-  if (selected) {
-    selected.scrollIntoView({
-      inline: "center",
-      block: "nearest",
+  const next = (index + values.length) % values.length;
+  const selected = els.bar.children[next];
+  if (next !== state.index) {
+    state.index = next;
+    const value = values[next];
+    for (const button of els.bar.children) {
+      button.setAttribute("aria-selected", String(button === selected));
+      button.tabIndex = button === selected ? 0 : -1;
+    }
+    els.sayHeading.textContent = value.title;
+    els.sayText.textContent = value.say;
+    els.panels.setAttribute("aria-labelledby", selected.id);
+    renderExamples(value);
+  }
+  if (focusTab) {
+    selected.focus({ preventScroll: true });
+    els.bar.scrollTo({
+      left: selected.offsetLeft + (selected.offsetWidth - els.bar.clientWidth) / 2,
       behavior: scrollBehavior(),
     });
+    document.getElementById("values").scrollIntoView({ behavior: scrollBehavior() });
   }
   updateBarFade();
-  if (focusTab) {
-    els.panels.scrollIntoView({ block: "start", behavior: scrollBehavior() });
-  }
-}
-
-function selectValue(index, focusTab) {
-  if (!focusTab || reduceMotion.matches) {
-    applySelection(index, focusTab);
-    return;
-  }
-
-  els.panels.classList.add("is-fading");
-  window.setTimeout(() => {
-    applySelection(index, focusTab);
-    els.panels.classList.remove("is-fading");
-  }, 140);
 }
 
 function onBarKey(event) {
@@ -217,7 +204,7 @@ function onBarKey(event) {
     ArrowLeft: -1,
     ArrowUp: -1,
   };
-  if (event.key in keys) {
+  if (Object.hasOwn(keys, event.key)) {
     event.preventDefault();
     selectValue(state.index + keys[event.key], true);
   } else if (event.key === "Home") {
@@ -234,11 +221,18 @@ function setupNav() {
     const open = els.nav.classList.toggle("open");
     els.navToggle.setAttribute("aria-expanded", open ? "true" : "false");
   });
-  els.nav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      els.nav.classList.remove("open");
-      els.navToggle.setAttribute("aria-expanded", "false");
-    });
+  function closeMenu() {
+    els.nav.classList.remove("open");
+    els.navToggle.setAttribute("aria-expanded", "false");
+  }
+  document.addEventListener("click", (event) => {
+    if (!els.navToggle.contains(event.target)) closeMenu();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && els.nav.classList.contains("open")) {
+      closeMenu();
+      els.navToggle.focus();
+    }
   });
 }
 
@@ -253,6 +247,7 @@ async function init() {
   window.addEventListener("resize", updateBarFade);
   setupNav();
   selectValue(0, false);
+  document.fonts.ready.then(updateBarFade);
 }
 
 init().catch(() => setText("headline", "Could not load site content. Please reload the page."));
