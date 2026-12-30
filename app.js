@@ -7,7 +7,10 @@ const state = {
 
 const els = {
   bar: document.getElementById("value-bar"),
-  barShell: document.getElementById("value-bar-shell"),
+  scrollLeft: document.getElementById("scroll-left"),
+  scrollRight: document.getElementById("scroll-right"),
+  values: document.getElementById("values"),
+  exampleTemplate: document.getElementById("example-template"),
   panels: document.getElementById("value-panels"),
   comparison: document.querySelector(".comparison"),
   postTemplate: document.getElementById("post-template"),
@@ -20,6 +23,7 @@ const els = {
 };
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const narrowIndex = window.matchMedia("(max-width: 519px)");
 
 function setText(id, value) {
   const node = document.getElementById(id);
@@ -31,10 +35,8 @@ function scrollBehavior() {
 }
 
 function renderOverview(data) {
-  setText("intro-label", data.introduction.label);
   setText("headline", data.introduction.headline);
   setText("intro-body", data.introduction.body);
-  setText("explore", data.introduction.action);
   setText("checked", data.site.checked);
   setText("mission-label", data.mission.eyebrow);
   setText("mission-text", data.mission.headline);
@@ -50,17 +52,16 @@ function renderBar(values) {
   values.forEach((value, index) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.role = "tab";
+    button.setAttribute("role", "tab");
     button.id = `tab-${value.id}`;
     button.setAttribute("aria-controls", "value-panels");
     const number = document.createElement("span");
     number.setAttribute("aria-hidden", "true");
     number.textContent = String(index + 1).padStart(2, "0");
     button.append(number, value.short);
-    button.addEventListener("click", () => selectValue(index, true));
+    button.addEventListener("click", () => activateTab(index));
     els.bar.appendChild(button);
   });
-  updateBarFade();
 }
 
 function appendLinkedText(parent, text) {
@@ -85,10 +86,6 @@ function appendLinkedText(parent, text) {
   }
 }
 
-function isQuoteFact(fact) {
-  return /[“”"]/.test(fact) || fact.length > 16;
-}
-
 const postDate = new Intl.DateTimeFormat("en-US", {
   month: "short",
   day: "numeric",
@@ -101,7 +98,6 @@ function renderPosts(example) {
   row.className = "posts";
   row.setAttribute("aria-label", `On X: ${example.title}`);
   const heading = document.createElement("h3");
-  heading.className = "eyebrow";
   heading.textContent = "On X";
   row.append(heading);
   for (const post of example.posts) {
@@ -135,57 +131,28 @@ function renderExamples(value) {
     return;
   }
 
-  let container = els.doExamples;
   value.examples.forEach((example, index) => {
-    const article = document.createElement("article");
-    article.className = "example";
+    const article = els.exampleTemplate.content.firstElementChild.cloneNode(true);
+    article.querySelector("h3").textContent = example.title;
+    article.querySelector(".takeaway").textContent = example.takeaway;
+    article.querySelector(".status").textContent = example.status;
 
-    const fact = document.createElement("div");
-    fact.className = "example-fact";
-
-    const keyFact = document.createElement("p");
-    keyFact.className = isQuoteFact(example.keyFact) ? "key-fact is-quote" : "key-fact";
-    keyFact.textContent = example.keyFact;
-
-    const keyLabel = document.createElement("p");
-    keyLabel.className = "key-fact-label";
-    keyLabel.textContent = example.keyFactLabel;
-
-    const status = document.createElement("p");
-    status.className = `status status-${example.statusType}`;
-    status.textContent = example.status;
-
-    fact.append(keyFact, keyLabel);
-
-    const title = document.createElement("h3");
-    title.textContent = example.title;
-
-    const takeaway = document.createElement("p");
-    takeaway.className = "takeaway";
-    takeaway.textContent = example.takeaway;
-
-    const chips = document.createElement("ul");
-    chips.className = "source-links";
-    example.sources.forEach((source) => {
+    const sources = article.querySelector(".source-links");
+    for (const source of example.sources) {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.href = source.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
+      link.className = "external";
       link.textContent = source.chip;
       link.setAttribute("aria-label", `${source.chip}: ${source.label}`);
-      item.appendChild(link);
-      chips.appendChild(item);
-    });
+      item.append(link);
+      sources.append(item);
+    }
 
-    const details = document.createElement("details");
-    details.className = "evidence";
-    const summary = document.createElement("summary");
-    summary.textContent = "Read the evidence";
-    const body = document.createElement("p");
-    appendLinkedText(body, example.body);
-    details.append(summary, body);
-
+    const details = article.querySelector("details");
+    appendLinkedText(details.querySelector("p"), example.body);
     if (index === 0) {
       const reading = document.createElement("p");
       const label = document.createElement("strong");
@@ -195,53 +162,89 @@ function renderExamples(value) {
       details.append(reading);
     }
 
-    const header = document.createElement("header");
-    header.append(title, fact);
-    const copy = document.createElement("div");
-    copy.append(takeaway, status, chips, details);
-    article.append(header, copy);
-    container.append(article);
-    if (example.posts?.length) {
-      // Break out of the comparison so the pair spans both columns.
-      container = els.panels;
-      container.append(renderPosts(example));
-    }
+    els.doExamples.append(article);
+    // Keep the findings together, then show their context across both columns.
+    if (example.posts?.length) els.panels.append(renderPosts(example));
   });
 }
 
-function updateBarFade() {
-  const maxScroll = els.bar.scrollWidth - els.bar.clientWidth;
-  const overflow = maxScroll > 4;
-  els.barShell.classList.toggle("can-scroll-left", overflow && els.bar.scrollLeft > 4);
-  els.barShell.classList.toggle("can-scroll-right", overflow && els.bar.scrollLeft < maxScroll - 4);
+function updateScrollButtons() {
+  const { scrollLeft, scrollWidth, clientWidth } = els.bar;
+  els.scrollLeft.hidden = scrollLeft <= 1;
+  els.scrollRight.hidden = scrollWidth - clientWidth - scrollLeft <= 1;
+
+  // Keep fragments of long names from peeking out behind the controls.
+  const start = scrollLeft + els.scrollLeft.offsetWidth;
+  const end = scrollLeft + clientWidth - els.scrollRight.offsetWidth;
+  for (const tab of els.bar.children) {
+    const x = tab.offsetLeft;
+    tab.classList.toggle("clipped", x < start - 1 || x + tab.offsetWidth > end + 1);
+  }
 }
 
-function selectValue(index, focusTab) {
+function centerTab(tab = els.bar.children[state.index], behavior = "instant") {
+  els.bar.scrollTo({
+    left: tab.offsetLeft + (tab.offsetWidth - els.bar.clientWidth) / 2,
+    behavior,
+  });
+  updateScrollButtons();
+}
+
+function moveIndex(step) {
+  // With room for only one or two labels, the chevrons are previous/next.
+  if (narrowIndex.matches) {
+    activateTab(state.index + step);
+    return;
+  }
+  // On wider screens, reveal the next group without changing the reading.
+  const tabs = Array.from(els.bar.children);
+  if (step < 0) tabs.reverse();
+  const lastVisible = tabs.findLastIndex((tab) => !tab.classList.contains("clipped"));
+  const target = tabs[lastVisible + 1];
+  if (target) centerTab(target, scrollBehavior());
+}
+
+function selectValue(index) {
+  if (index === state.index) return;
+
+  state.index = index;
+  const value = state.data.values[index];
+  const selected = els.bar.children[index];
+  for (const button of els.bar.children) {
+    button.setAttribute("aria-selected", String(button === selected));
+    button.tabIndex = button === selected ? 0 : -1;
+  }
+  els.sayHeading.textContent = value.title;
+  els.sayText.textContent = value.say;
+  els.panels.setAttribute("aria-labelledby", selected.id);
+  renderExamples(value);
+  observePosts(els.panels);
+}
+
+function activateTab(index) {
   const values = state.data.values;
   const next = (index + values.length) % values.length;
-  const selected = els.bar.children[next];
-  if (next !== state.index) {
-    state.index = next;
-    const value = values[next];
-    for (const button of els.bar.children) {
-      button.setAttribute("aria-selected", String(button === selected));
-      button.tabIndex = button === selected ? 0 : -1;
-    }
-    els.sayHeading.textContent = value.title;
-    els.sayText.textContent = value.say;
-    els.panels.setAttribute("aria-labelledby", selected.id);
-    renderExamples(value);
-    observePosts(els.panels);
-  }
-  if (focusTab) {
-    selected.focus({ preventScroll: true });
-    els.bar.scrollTo({
-      left: selected.offsetLeft + (selected.offsetWidth - els.bar.clientWidth) / 2,
-      behavior: scrollBehavior(),
-    });
-    document.getElementById("values").scrollIntoView({ behavior: scrollBehavior() });
-  }
-  updateBarFade();
+  const id = values[next].id;
+  const hash = `#values/${id}`;
+  if (location.hash !== hash) history.pushState({ value: id }, "", hash);
+  selectValue(next);
+  els.bar.children[next].focus({ preventScroll: true });
+  centerTab(els.bar.children[next], scrollBehavior());
+  els.values.scrollIntoView({ behavior: scrollBehavior() });
+}
+
+// Preserve the selected value when traversing ordinary anchors like #sources.
+function restoreLocation() {
+  const values = state.data.values;
+  const deepLink = location.hash.startsWith("#values/");
+  const id = deepLink ? location.hash.slice("#values/".length) : history.state?.value;
+  const index = id ? values.findIndex((value) => value.id === id) : state.index;
+  const focusTab = els.bar.contains(document.activeElement);
+  selectValue(Math.max(0, index));
+  history.replaceState({ value: values[state.index].id }, "");
+  if (focusTab) els.bar.children[state.index].focus({ preventScroll: true });
+  centerTab();
+  if (deepLink) els.values.scrollIntoView({ behavior: "instant" });
 }
 
 function onBarKey(event) {
@@ -253,13 +256,13 @@ function onBarKey(event) {
   };
   if (Object.hasOwn(keys, event.key)) {
     event.preventDefault();
-    selectValue(state.index + keys[event.key], true);
+    activateTab(state.index + keys[event.key]);
   } else if (event.key === "Home") {
     event.preventDefault();
-    selectValue(0, true);
+    activateTab(0);
   } else if (event.key === "End") {
     event.preventDefault();
-    selectValue(state.data.values.length - 1, true);
+    activateTab(state.data.values.length - 1);
   }
 }
 
@@ -291,14 +294,22 @@ async function init() {
   renderBar(state.data.values);
   document.getElementById("main").removeAttribute("aria-busy");
   els.bar.addEventListener("keydown", onBarKey);
-  els.bar.addEventListener("scroll", updateBarFade, { passive: true });
-  window.addEventListener("resize", updateBarFade);
+  els.bar.addEventListener("focusin", (event) => {
+    if (event.target.classList.contains("clipped")) centerTab(event.target);
+  });
+  els.bar.addEventListener("scroll", updateScrollButtons, { passive: true });
+  els.scrollLeft.addEventListener("click", () => moveIndex(-1));
+  els.scrollRight.addEventListener("click", () => moveIndex(1));
+  window.addEventListener("resize", () => centerTab());
+  window.addEventListener("hashchange", restoreLocation);
   setupNav();
-  selectValue(0, false);
+  restoreLocation();
   document.fonts.ready.then(() => {
-    updateBarFade();
-    if (location.hash === "#values" || location.hash === "#sources") {
-      document.querySelector(location.hash).scrollIntoView({ behavior: "instant" });
+    centerTab();
+    if (location.hash.startsWith("#values/") || location.hash === "#values") {
+      els.values.scrollIntoView({ behavior: "instant" });
+    } else if (location.hash === "#sources") {
+      document.getElementById("sources").scrollIntoView({ behavior: "instant" });
     }
   });
 }
