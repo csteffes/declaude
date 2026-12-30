@@ -18,15 +18,14 @@ The page serves Public Sans locally from `fonts/public-sans-latin.woff2` (Public
 
 ## Navigate and share
 
-Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work. Use `#about` for the editorial principles and `#top` for the introduction.
+Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work. Use `#top` for the introduction.
 
 ## Edit the content
 
 Edit [`content.json`](content.json):
 
 - `introduction` — the site’s headline and opening belief statement. Keep the title and social metadata in `index.html` in sync.
-- `principles` — the About heading, lead, paragraphs and list of principles with a name and statement for each
-- `mission` — Anthropic’s labeled mission sentence, source link and note, shown in a disclosure under Sources
+- `valuesSourceUrl` — the company page linked beneath each quotation
 - `values` — each value’s short label, word-for-word statement, editorial reading (`doIntro`, in the first evidence disclosure) and examples
 
 Each example keeps its `title`, `status` label, full `body`, and `sources`. It also has:
@@ -51,9 +50,7 @@ Attach a `posts` array to the single most relevant example, or omit it entirely.
 
 ## Deploy
 
-The Vercel project `declaude` previews branches and deploys production from `main`. Review the preview before merging. The source page runs as a static site with the Library of Congress JPEG. For a deployment build, use Node 20 or newer and run `npm ci` followed by `npm run build`. Serve `dist/` to check the result.
-
-The build converts the [Main Reading Room photograph](https://www.loc.gov/item/2016809263/) (LC-DIG-det-4a17345, Detroit Publishing Co., 1900–1910) to an uncropped grayscale WebP with Sharp. It validates the 821 × 1024 JPEG from the Library of Congress and serves the WebP locally. If neither Library host is reachable, the build stops to avoid publishing a broken image. The catalog reports no known restrictions on publication. Preserve the linked credit with the image.
+The Vercel project `declaude` previews branches and deploys production from `main`. Review the preview before merging. Use Node 20 or newer to run `npm run build`. Serve `dist/` to check the homepage, Activity pages and their public data.
 
 ## Stakeholder research
 

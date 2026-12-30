@@ -1,49 +1,11 @@
 {
   "site": {
     "name": "Effective Authoritarianism",
-    "domain": "effectiveauthoritarianism.org",
-    "checked": "December 29, 2026"
+    "domain": "effectiveauthoritarianism.org"
   },
   "introduction": {
     "headline": "Anthropic’s values and the public record",
     "body": "We believe advanced AI should strengthen human agency, protect individual liberty, and uphold the principles of Western liberal democracy."
-  },
-  "principles": {
-    "heading": "What we stand for",
-    "lead": "We are pro-West and pro-human.",
-    "paragraphs": [
-      "We believe the development of artificial intelligence should serve human flourishing, preserve individual freedom, and strengthen the democratic institutions that make open societies possible.",
-      "Our name, Effective Authoritarianism, is a warning about what happens when a few companies make decisions for millions of people without answering to them. We examine Anthropic’s decisions against its own stated values and the principles we believe should govern powerful institutions."
-    ],
-    "items": [
-      {
-        "name": "Human agency",
-        "statement": "People should retain meaningful control over the technology they use."
-      },
-      {
-        "name": "Individual liberty",
-        "statement": "We defend privacy, free expression and freedom of inquiry."
-      },
-      {
-        "name": "The rule of law",
-        "statement": "Powerful companies should answer to the same laws as everyone else."
-      },
-      {
-        "name": "Western liberal democracy",
-        "statement": "Citizens and their elected representatives should have the power to challenge decisions that affect their lives."
-      },
-      {
-        "name": "Intellectual honesty",
-        "statement": "Readers should be able to check the evidence, weigh competing interpretations and see what we’ve corrected."
-      }
-    ]
-  },
-  "mission": {
-    "eyebrow": "Anthropic’s stated mission",
-    "headline": "Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.",
-    "sourceLabel": "anthropic.com/company",
-    "sourceUrl": "https://www.anthropic.com/company",
-    "note": "This sentence is the labeled mission on Anthropic’s site. It was checked against the live page on December 29, 2026."
   },
   "valuesSourceUrl": "https://www.anthropic.com/company",
   "values": [

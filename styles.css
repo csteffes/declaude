@@ -24,7 +24,7 @@
 html {
   scroll-padding-top: var(--header);
 }
-body, p, h1, h2, h3, h4, blockquote, figure, ul, dl, dd {
+body, p, h1, h2, h3, h4, blockquote, figure, ul {
   margin: 0;
 }
 body {
@@ -240,7 +240,7 @@ h1 {
 #value-panels, #value-panels :is(a, summary) {
   scroll-margin-top: calc(var(--tabs) + 12px);
 }
-.comparison, .about-section, .sources-section {
+.comparison {
   display: grid;
   grid-template-columns: 40% minmax(0, 1fr);
   padding-block: clamp(28px, 3vw, 38px) var(--inset);
@@ -249,7 +249,7 @@ h1 {
   padding-right: var(--inset);
   border-right: 1px solid var(--line);
 }
-.do-panel, .about-copy, .sources-section > div {
+.do-panel {
   padding-left: var(--inset);
 }
 h2 {
@@ -280,7 +280,7 @@ blockquote::before {
 blockquote::after {
   content: "”";
 }
-.source-line, .status, .fine, .footer-row, .post-byline {
+.source-line, .status, .footer-row, .post-byline {
   font-size: 14px;
   color: var(--muted);
 }
@@ -443,74 +443,8 @@ details[open] > summary::before {
   max-width: 100% !important;
 }
 
-.about-section, .sources-section, .site-footer {
+.site-footer {
   border-top: 1px solid var(--ink);
-}
-.about-copy {
-  grid-column: 2;
-  text-wrap: pretty;
-}
-#about-lead {
-  margin-top: 20px;
-  font-size: 21px;
-  font-weight: 650;
-  letter-spacing: -0.025em;
-}
-#about-text p {
-  margin-top: 12px;
-}
-#principles {
-  margin-top: 24px;
-  font-size: 16px;
-}
-#principles > div {
-  border-top: 1px solid var(--line);
-  padding-block: 11px;
-}
-#principles > div:last-child {
-  padding-bottom: 0;
-}
-#principles dt, #principles dd {
-  display: inline;
-}
-#principles dt {
-  font-weight: 700;
-  margin-right: 0.45em;
-}
-#principles dd {
-  color: var(--muted);
-}
-.archive {
-  grid-area: 1 / 1;
-}
-.archive img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.archive figcaption {
-  color: var(--muted);
-  margin-top: 10px;
-  font-size: 13px;
-  line-height: 1.45;
-}
-.archive figcaption span {
-  display: block;
-  margin-top: 4px;
-}
-.mission {
-  margin: 18px 0;
-  padding-block: 6px;
-  border-block: 1px solid var(--line);
-}
-.mission[open] {
-  padding-bottom: 18px;
-}
-.mission blockquote {
-  margin-top: 8px;
-}
-.fine + .fine {
-  margin-top: 6px;
 }
 .footer-row {
   gap: 10px;
@@ -543,22 +477,15 @@ details[open] > summary::before {
     --header: 59px;
     --tabs: 52px;
   }
-  .comparison, .about-section, .sources-section, .posts, .post {
+  .comparison, .posts, .post {
     display: block;
-  }
-  .about-copy {
-    padding-left: 0;
-  }
-  .archive {
-    max-width: 464px;
-    margin: 28px auto 0;
   }
   .say-panel {
     padding: 0 0 28px;
     border-right: 0;
     border-bottom: 1px solid var(--ink);
   }
-  .do-panel, .sources-section > div {
+  .do-panel {
     padding: 24px 0 0;
   }
   .comparison h2 {
