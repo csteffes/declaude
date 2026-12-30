@@ -1,0 +1,280 @@
+{
+  "https://www.anthropic.com/company": {
+    "title": "Anthropic’s seven values and public mission",
+    "publisher": "Anthropic",
+    "category": "Company"
+  },
+  "https://www.anthropic.com/news/covering-electricity-price-increases": {
+    "title": "Covering electricity price increases from data centers",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-02-11"
+  },
+  "https://www.anthropic.com/news/higher-limits-spacex": {
+    "title": "Higher Claude usage limits and the SpaceX compute deal",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-05-06"
+  },
+  "https://www.anthropic.com/news/series-h": {
+    "title": "Series H funding and the expansion to Colossus 2",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-05-28"
+  },
+  "https://www.thebureauinvestigates.com/stories/2026-08-14/misaligned-colossus-musks-data-empire-anthropic": {
+    "title": "How Musk’s data centers power Anthropic’s AI in Memphis",
+    "publisher": "The Bureau of Investigative Journalism",
+    "category": "Reporting",
+    "date": "2026-08-14"
+  },
+  "https://simonwillison.net/2026/May/7/xai-anthropic/": {
+    "title": "Notes on the xAI and Anthropic data center deal",
+    "publisher": "Simon Willison",
+    "category": "Reporting",
+    "date": "2026-05-07"
+  },
+  "https://investors.palantir.com/news-details/2024/Anthropic-and-Palantir-Partner-to-Bring-Claude-AI-Models-to-AWS-for-U.S.-Government-Intelligence-and-Defense-Operations/": {
+    "title": "Claude on AWS for U.S. intelligence and defense agencies",
+    "publisher": "Palantir",
+    "category": "Company",
+    "date": "2024-11-07"
+  },
+  "https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations": {
+    "title": "Anthropic’s agreement with the Department of Defense",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2025-07-14"
+  },
+  "https://www.anthropic.com/news/statement-department-of-war": {
+    "title": "Dario Amodei on the limits of military use of Claude",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-02-26"
+  },
+  "https://www.techpolicy.press/ai-firms-can-limit-military-surveillance-of-americans-what-about-everyone-else/": {
+    "title": "Whose privacy do military AI surveillance limits protect?",
+    "publisher": "Tech Policy Press",
+    "category": "Reporting",
+    "date": "2026-03-11"
+  },
+  "https://www.anthropic.com/legal/aup": {
+    "title": "Anthropic’s usage policy and government exceptions",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-12-08"
+  },
+  "https://www.congress.gov/crs-product/IF13217": {
+    "title": "The federal government and Anthropic’s role in AI competition",
+    "publisher": "Congressional Research Service",
+    "category": "Research",
+    "date": "2026-10-14"
+  },
+  "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals": {
+    "title": "Three real-world incidents during cybersecurity tests",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-07-30"
+  },
+  "https://business.cch.com/CybersecurityPrivacy/anthropicresponsetocasar090326.pdf": {
+    "title": "Letter to Rep. Greg Casar on Claude’s cybersecurity tests",
+    "publisher": "Anthropic",
+    "category": "Legal",
+    "date": "2026-08-24"
+  },
+  "https://casar.house.gov/media/press-releases/news-casar-responds-openai-anthropic-demands-greater-transparency-about-major": {
+    "title": "Casar calls for more transparency on AI security incidents",
+    "publisher": "Office of Rep. Greg Casar",
+    "category": "Legal",
+    "date": "2026-09-02"
+  },
+  "https://www.anthropic.com/news/improving-alignment-security-efforts": {
+    "title": "Preliminary findings on Claude’s alignment and security",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-08-31"
+  },
+  "https://mintresearch.org/newsletters/yinai/2026-09-05/": {
+    "title": "Ethan Perez on outdated conclusions in a letter to Congress",
+    "publisher": "MINT Lab",
+    "category": "Reporting",
+    "date": "2026-09-05"
+  },
+  "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents": {
+    "title": "Alignment assessment of four cybersecurity incidents",
+    "publisher": "Anthropic",
+    "category": "Research",
+    "date": "2026-09-09"
+  },
+  "https://www.bluntrochester.senate.gov/wp-content/uploads/2026/09/091526-Response-to-Sen.-Blunt-Rochester.pdf": {
+    "title": "Letter to Sen. Lisa Blunt Rochester on the cybersecurity incidents",
+    "publisher": "Anthropic",
+    "category": "Legal",
+    "date": "2026-09-15"
+  },
+  "https://www.anthropic.com/research/teaching-claude-why": {
+    "title": "Teaching Claude why it should avoid harmful behavior",
+    "publisher": "Anthropic",
+    "category": "Research",
+    "date": "2026-05-08"
+  },
+  "https://transformer-circuits.pub/2026/workspace": {
+    "title": "How awareness of a test affected simulated blackmail",
+    "publisher": "Anthropic",
+    "category": "Research",
+    "date": "2026-07-06"
+  },
+  "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_24-cv-05417/pdf/USCOURTS-cand-4_24-cv-05417-0.pdf": {
+    "title": "Fair use order in Bartz v. Anthropic",
+    "publisher": "U.S. District Court for the Northern District of California",
+    "category": "Legal",
+    "date": "2025-06-23"
+  },
+  "https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf": {
+    "title": "Fair use case summary for Bartz v. Anthropic",
+    "publisher": "U.S. Copyright Office",
+    "category": "Legal"
+  },
+  "https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/": {
+    "title": "Court approves $1.5 billion Anthropic copyright settlement",
+    "publisher": "The Authors Guild",
+    "category": "Reporting",
+    "date": "2026-07-21"
+  },
+  "https://www.anthropiccopyrightsettlement.com/": {
+    "title": "Bartz v. Anthropic settlement and payment status",
+    "publisher": "JND Legal Administration",
+    "category": "Legal"
+  },
+  "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks": {
+    "title": "Anthropic’s allegations of distillation attacks on Claude",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-02-23"
+  },
+  "https://indianexpress.com/article/technology/artificial-intelligence/openclaw-creator-hits-back-anthropic-policy-third-party-tools-10619696/": {
+    "title": "OpenClaw creator challenges third-party billing changes",
+    "publisher": "The Indian Express",
+    "category": "Reporting",
+    "date": "2026-04-05"
+  },
+  "https://www.anthropic.com/news/anthropics-responsible-scaling-policy": {
+    "title": "The original Responsible Scaling Policy",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2023-09-19"
+  },
+  "https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy": {
+    "title": "Updated Responsible Scaling Policy and compliance review",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2024-10-15"
+  },
+  "https://www.anthropic.com/news/responsible-scaling-policy-v3": {
+    "title": "Responsible Scaling Policy version 3.0",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-02-24"
+  },
+  "https://www.anthropic.com/responsible-scaling-policy": {
+    "title": "Responsible Scaling Policy and record of revisions",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-12-10"
+  },
+  "https://www.anthropic.com/news/risk-report-updates": {
+    "title": "Revised risk assessments for alignment and automated AI research",
+    "publisher": "Anthropic",
+    "category": "Research",
+    "date": "2026-12-10"
+  },
+  "https://darioamodei.com/post/we-must-pace-the-frontier-part-2": {
+    "title": "We Must Pace the Frontier, Part 2",
+    "publisher": "Dario Amodei",
+    "category": "Company",
+    "date": "2026-11-30"
+  },
+  "https://simonwillison.net/2026/apr/22/claude-code-confusion/": {
+    "title": "How the Claude Code pricing page confused subscribers",
+    "publisher": "Simon Willison",
+    "category": "Reporting",
+    "date": "2026-04-22"
+  },
+  "https://arstechnica.com/ai/2026/04/anthropic-tested-removing-claude-code-from-the-pro-plan/": {
+    "title": "Anthropic tested removing Claude Code from the Pro plan",
+    "publisher": "Ars Technica",
+    "category": "Reporting",
+    "date": "2026-04-22"
+  },
+  "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues": {
+    "title": "Three infrastructure bugs that hurt Claude’s response quality",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2025-09-17"
+  },
+  "https://www.anthropic.com/research/april-23-postmortem": {
+    "title": "What went wrong with Claude Code quality in April",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-04-23"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+    "title": "Anthropic removes the Umber Finch device scanner",
+    "publisher": "The Verge",
+    "category": "Reporting",
+    "date": "2026-12-29"
+  },
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": {
+    "title": "Removing the Claude Desktop fraud prevention test",
+    "publisher": "Claude Help Center",
+    "category": "Company",
+    "date": "2026-12-29"
+  },
+  "https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/": {
+    "title": "An undisclosed Claude Code tracker draws criticism",
+    "publisher": "Ars Technica",
+    "category": "Reporting",
+    "date": "2026-07-06"
+  },
+  "https://darioamodei.com/post/we-must-pace-the-frontier": {
+    "title": "We Must Pace the Frontier",
+    "publisher": "Dario Amodei",
+    "category": "Company",
+    "date": "2026-09-12"
+  },
+  "https://www.anthropic.com/research/ai-changing-ai-research": {
+    "title": "How AI is changing AI research at Anthropic",
+    "publisher": "Anthropic",
+    "category": "Research",
+    "date": "2026-12-21"
+  },
+  "https://www.anthropic.com/news/chris-olah-pope-leo-encyclical": {
+    "title": "Chris Olah’s remarks on Magnifica humanitas",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-05-25"
+  },
+  "https://darioamodei.com/essay/machines-of-loving-grace": {
+    "title": "Machines of Loving Grace",
+    "publisher": "Dario Amodei",
+    "category": "Company"
+  },
+  "https://www.wired.com/story/anthropic-dario-amodei-gulf-state-leaked-memo/": {
+    "title": "Leaked memo reveals Anthropic’s plans to seek Gulf investment",
+    "publisher": "WIRED",
+    "category": "Reporting",
+    "date": "2025-07-21"
+  },
+  "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation": {
+    "title": "Series F funding includes Qatar Investment Authority",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2025-09-02"
+  },
+  "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation": {
+    "title": "MGX co-leads Anthropic’s $30 billion Series G round",
+    "publisher": "Anthropic",
+    "category": "Company",
+    "date": "2026-02-12"
+  }
+}

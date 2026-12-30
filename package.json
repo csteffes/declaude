@@ -1,0 +1,19 @@
+{
+  "name": "declaude",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node serve.mjs",
+    "start": "node serve.mjs",
+    "test": "node build.mjs && node --test",
+    "standalone": "node build.mjs && node standalone.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.2",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "marked": "^18.4.5"
+  }
+}
