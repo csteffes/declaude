@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic vs. Anthropic — Declaude</title>
+  <meta name="description" content="How do Anthropic’s decisions measure up against its seven stated values? Read the cases, compare posts and check the original sources.">
+  <meta property="og:title" content="Anthropic vs. Anthropic">
+  <meta property="og:description" content="Seven core values. Let’s see how they’re doing. An independent investigation by Declaude.">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#f8f6ef">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="embeds.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#values">Skip to the seven values</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      {{brand}}
+      <nav class="primary-nav" aria-label="Main">
+        <div class="dropdown">
+          <button type="button" id="browse" aria-expanded="false" aria-controls="value-menu">The values {{chevron}}</button>
+          <div id="value-menu" class="popover" hidden>
+            {{links}}
+          </div>
+        </div>
+        <button type="button" data-open="receipts">Receipts</button>
+        <button type="button" data-open="about">About</button>
+      </nav>
+      <button type="button" class="primary-button" data-share="top">{{share}} Share</button>
+      <button type="button" class="mobile-only toggle button-icon" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">{{bars}}{{close}}</button>
+      <div class="progress" aria-hidden="true"></div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+      <div class="wrap">
+        <div class="mobile-actions"><button data-open="receipts">Receipts {{folder}}</button><button data-open="about">About {{info}}</button></div>
+        <p class="label">The seven values</p>
+        {{links}}
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap">
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <div class="label kicker">An independent investigation</div>
+          <h1 id="headline">Anthropic<br><em>vs.</em> Anthropic</h1>
+          <p>Seven core values. Let’s see how they’re doing.</p>
+          <div class="stats">
+            <a href="#values">{{book}} {{caseCount}} cases</a>
+            <button data-open="receipts" data-kind="X posts">{{x}} {{postCount}} posts</button>
+            <button data-open="receipts" data-kind="Documents">{{file}} {{sourceCount}} sources</button>
+          </div>
+        </div>
+        <img class="cover" src="assets/face-off.webp" width="1536" height="1024" alt="Two halftone marble heads face each other. A torn strip of red paper covers the eyes of one." fetchpriority="high">
+      </section>
+    </div>
+    <div class="wrap reader" id="values">
+      <aside>
+        <div class="sidebar">
+          <div class="index-title label">{{list}} The seven values</div>
+          <nav class="side-index" aria-label="Values index">{{links}}</nav>
+          <button class="browse-all" data-open="receipts">{{folder}} All receipts {{arrowRight}}</button>
+        </div>
+      </aside>
+      <div class="story">{{sections}}</div>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-row">{{brand}}<a href="#top">Back to top {{up}}</a></div>
+      <div class="foot-row"><p>Independent research. Unaffiliated with Anthropic.</p><p>Updated December 29, 2026</p></div>
+    </div>
+  </footer>
+  <dialog id="receipts" aria-labelledby="receipt-title">
+    <div class="dialog-head">
+      <div class="top-line"><h2 id="receipt-title">Receipts</h2>{{dismiss}}</div>
+      <div class="search-field">{{search}}<input id="search" placeholder="Search titles, publishers, posts…" type="search" aria-label="Search receipts" autocomplete="off"></div>
+      <div class="filter-row">
+        <label><select id="which-value" aria-label="Filter receipts by value"><option value="all">All values</option>{{options}}</select>{{chevron}}</label>
+        <label><select id="which-kind" aria-label="Filter receipts by type">
+          <option value="all">All types</option><option>Documents</option><option>X posts</option>
+          <option>Company</option><option>Reporting</option><option>Legal</option><option>Research</option>
+        </select>{{chevron}}</label>
+        <button class="reset" type="button">Reset</button>
+      </div>
+      <p class="results-summary" aria-live="polite"></p>
+    </div>
+    <div id="results">
+      <div class="empty" hidden><h3>No matching receipts</h3><p>Try another search or clear the filters.</p></div>
+      {{directory}}
+    </div>
+  </dialog>
+  <dialog id="about" class="compact" aria-labelledby="about-title">
+    <div class="top-line"><h2 id="about-title">About Declaude</h2>{{dismiss}}</div>
+    <p>Declaude is an independent investigation into the gap between <a href="https://www.anthropic.com/company" target="_blank" rel="noopener noreferrer">Anthropic’s stated values {{external}}</a> and its decisions. We have no affiliation with Anthropic.</p>
+    <h3>How to read the evidence</h3>
+    <p>Each section opens with Anthropic’s words. The cases draw on court records, policy documents, company statements and reporting through December 29, 2026. We include counterevidence and distinguish our judgments from documented events.</p>
+    <p>Posts on X show what people said. Employee opinions can differ from company policy. Each post links to the original and to a public copy used to check its wording. If X is unavailable, a short excerpt takes its place. Dates use UTC.</p>
+    <h3>Check the record</h3>
+    <p>The receipts index includes all {{sourceCount}} documents and {{postCount}} posts. Each case also has a permanent link you can share.</p>
+    <div class="dialog-actions"><button class="primary-button" data-open="receipts">{{folder}} Browse receipts</button><a class="underlined" href="research/x-posts.csv" download>Download post index {{download}}</a></div>
+  </dialog>
+  <dialog id="share" class="compact" aria-labelledby="share-title">
+    <div class="top-line"><h2 id="share-title">Share this story</h2>{{dismiss}}</div>
+    <p id="share-heading"></p>
+    <div class="copy-field"><input aria-label="Link to share" readonly><button class="primary-button" data-copy>{{copy}} Copy link</button></div>
+    <p class="share-status" role="status"></p>
+    <a class="underlined" id="share-x" target="_blank" rel="noopener noreferrer">Share on X {{external}}</a>
+  </dialog>
+  <div class="notice" role="status"></div>
+</body>
+</html>

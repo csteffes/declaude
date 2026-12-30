@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A source-linked review of seven Anthropic values, with dated decisions, primary documents and 36 posts from X."><title>Anthropic vs. Anthropic · Declaude research</title>
+<style>
+:root{--page:#faf8f2;--ink:#1c2525;--muted:#53605c;--line:#c6cac0;--accent:#9c3526;--green:#0a625d;--paper:#fffefa;--mono:ui-monospace,'Liberation Mono',monospace;--sans:Inter,'Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:24px}
+body{font:19px/1.61 Georgia,'Liberation Serif',serif;margin:0;background:var(--page);color:var(--ink);overflow-wrap:anywhere}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header,.wrap{max-width:1152px;margin:auto;padding:0 6%}
+header{padding-top:36px}
+.kicker,.marker,.xhead,.metadata{display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.075em;color:var(--accent)}
+.kicker{padding-bottom:16px;border-bottom:2px solid var(--ink);color:var(--ink)}
+.kicker span{display:flex;align-items:center;gap:10px}
+.kicker b{background:var(--accent);width:13px;height:13px}
+.kicker time{color:var(--muted)}
+h1,h2,h3{font-weight:400;line-height:1.05;text-wrap:balance;letter-spacing:-.036em}
+h1{margin:46px 0 18px;font-size:clamp(60px,7.8vw,102px);letter-spacing:-.06em}
+h1 i{color:var(--accent)}
+.deck{font:400 clamp(21px,2.1vw,28px)/1.33 var(--sans);max-width:780px;color:var(--muted);letter-spacing:-.025em;margin:0 0 37px}
+.wrap{display:grid;grid-template-columns:192px minmax(0,1fr);gap:6%;align-items:start;padding-bottom:80px}
+aside{position:sticky;top:24px;font-family:var(--sans);border-top:1px solid var(--line);padding-top:16px}
+.navname{font:600 12px/1.6 var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+nav{margin:13px 0 18px}nav a{display:flex;align-items:center;gap:13px;padding:7px 0;font-size:15px;text-decoration:none;color:var(--ink)}
+nav span{font:13px var(--mono);min-width:17px;color:var(--muted)}
+nav a[aria-current],nav a[aria-current] span{color:var(--accent);font-weight:bold}
+button{cursor:pointer;text-align:left;font:600 13px/1.5 var(--sans);border:none;padding:8px 0 2px;background:none;color:var(--green);border-bottom:1px solid var(--green)}
+button:hover{color:var(--accent);border-color:currentcolor}
+aside p{margin-top:14px;font:13px/1.45 var(--sans);color:var(--muted);max-width:175px}
+main{min-width:0;border-top:1px solid var(--line)}
+p{margin:0 0 1.03em}
+.lead{margin:24px 0 40px}
+.lead p:first-child{font-size:1.19em;line-height:1.48}
+.lead p:last-child{font:15px/1.55 var(--sans);color:var(--muted)}
+section{border-top:2px solid var(--ink);padding-top:18px;margin:0 0 80px}
+.up{font:400 13px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted);text-decoration:none}
+h2{margin:17px 0 26px;font-size:clamp(38px,4.5vw,57px)}
+h2 a{color:inherit;text-decoration:none}
+h3{font-size:clamp(28px,2.8vw,36px);line-height:1.15;margin:1.45em 0 .58em}
+blockquote{margin:0 0 20px;border-left:3px solid var(--accent);padding:2px 0 2px 21px;font-style:italic;font-size:1.23em;line-height:1.38}
+blockquote p{margin:0}
+blockquote+p{font:16px/1.5 var(--sans);color:var(--muted)}
+ul{padding-left:1.3em}li{padding-left:.2em;margin-bottom:.9em}li::marker{color:var(--accent)}
+.xgroup{margin:30px 0 50px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.xhead{grid-column:1/-1;color:var(--ink);margin-bottom:2px}
+.xhead small{font:12px/1.4 var(--mono);color:var(--muted);letter-spacing:0;text-transform:none}
+.entry{border:1px solid var(--line);padding:17px 18px;display:flex;flex-direction:column;background:var(--paper);font-family:var(--sans)}
+.entry:last-child:nth-child(even){grid-column:1/-1}
+.metadata{font:600 11px/1.5 var(--mono);color:var(--green);letter-spacing:.04em}
+.metadata time{color:var(--muted);font-weight:400;letter-spacing:0}
+.critic .role{color:var(--accent)}.by{line-height:1.18;font-size:16px;margin-top:12px}.by span{font:12px var(--mono);color:var(--muted)}
+.job{margin-top:4px;font-size:13px;line-height:1.45;color:var(--muted)}
+.quote{font:19px/1.34 Georgia,'Liberation Serif',serif;letter-spacing:-.01em;margin:16px 0 12px;white-space:pre-wrap}
+.context{font:14px/1.44 var(--sans);color:var(--muted);margin-bottom:16px}
+.entry footer{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:600 13px/1.4 var(--sans)}
+.entry footer a{text-decoration:underline}.entry footer a:last-child{font-weight:400}
+.hideposts .xgroup{display:none}
+#sources{margin-bottom:0}#sources p{font:16px/1.6 var(--sans)}
+@media(min-width:1400px){header,.wrap{padding-left:65px;padding-right:65px}}
+@media(max-width:925px){.wrap{grid-template-columns:155px minmax(0,1fr);gap:4%}header,.wrap{padding-left:4%;padding-right:4%}}
+@media(max-width:790px){.wrap{display:block}aside{position:static;padding:12px 0 18px}aside p{display:none}nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 10px;margin:6px 0 2px}nav a{gap:6px;font-size:14px}header{padding-top:23px}.deck{margin-bottom:26px}h1{margin:30px 0 15px}}
+@media(max-width:590px){header,.wrap{padding-left:5%;padding-right:5%}body{font-size:18px;line-height:1.53}nav{grid-template-columns:repeat(2,minmax(0,1fr))}.xgroup{display:block}.entry{margin-top:10px}h1{font-size:clamp(49px,13vw,65px);max-width:100%;text-wrap:initial}.kicker{font-size:10.5px}.kicker span{gap:6px}.kicker b{width:10px;height:10px}.lead p:first-child{font-size:1.09em}section{margin-bottom:52px}blockquote{padding-left:16px;font-size:1.15em}h3{margin-top:1.25em}}
+@media print{body{font-size:11pt;background:white;color:black}header,.wrap{padding:0}aside,.up{display:none}.wrap{display:block}main{border-top:none}section{break-before:page;margin:0}h3,h2,.xhead{break-after:avoid}.entry,blockquote,li{break-inside:avoid}h1{font-size:50pt}h2{font-size:28pt}h3{font-size:18pt}.entry{padding:9pt;margin-bottom:6pt}.quote{font-size:12pt}.context,.job{font-size:10pt}.xgroup{display:block;margin:14pt 0}a{color:#175351}p{widows:3;orphans:3}}
+</style></head>
+<body id="top">
+<header><div class="kicker"><span><b></b>Declaude / Research</span><time datetime="2026-12-29">29 Dec 2026</time></div>
+<h1>Anthropic <i>vs.</i> Anthropic</h1><p class="deck">Seven values, tested against decisions the company made when something was at stake.</p></header>
+<div class="wrap"><aside><div class="navname">In this brief</div><nav aria-label="Sections"><a href="#global-good" data-id="global-good"><span>01</span>Global good</a><a href="#light-and-shade" data-id="light-and-shade"><span>02</span>Light and shade</a><a href="#users" data-id="users"><span>03</span>Users</a><a href="#safety" data-id="safety"><span>04</span>Safety</a><a href="#simplicity" data-id="simplicity"><span>05</span>Simplicity</a><a href="#honesty" data-id="honesty"><span>06</span>Honesty</a><a href="#mission" data-id="mission"><span>07</span>Mission</a><a href="#sources" data-id="sources"><span>§</span>Method</a></nav>
+<button hidden id="toggle" aria-expanded="true" aria-controls="brief">Hide 36 X posts</button><p>Posts link to X and to the public copies used to check their wording. Live embeds are unverified.</p></aside>
+<main id="brief"><div class="lead"><p>Anthropic says its values guide its decisions. The revealing question is what happened when following one of them would cost the company money, time or a competitive advantage.</p>
+<p><strong>Start with <a href="#users">the authors</a>, <a href="#honesty">the desktop test</a> and <a href="#safety">the safety policy</a>.</strong> A judge documented how Anthropic obtained millions of books. An engineer apologized for a device check users discovered. And Anthropic published the details of how it changed the safety standard it wanted its competitors to follow.</p>
+<p>All seven headings and the opening quotations come from <a href="https://www.anthropic.com/company">Anthropic’s published values</a>. The judgments are editorial. Each case includes the strongest explanation I found for Anthropic’s decision.</p>
+</div><section id="global-good"><div class="marker">Value 01 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#global-good">Act for the global good</a></h2><blockquote>
+<p>“We strive to make decisions that maximize positive outcomes for humanity in the long run.”</p>
+</blockquote>
+<p>Anthropic asks to be judged on the consequences of its decisions for people worldwide, including people who will never use Claude.</p>
+<h3 id="who-gets-a-faster-claude-who-lives-next-to-the-plant">Who gets a faster Claude? Who lives next to the plant?</h3>
+<p>In <a href="https://www.anthropic.com/news/covering-electricity-price-increases">February 2026</a>, Anthropic said that being a responsible neighbor meant addressing the environmental impact of data centers. It made its firmest commitments for sites developed with partners and explicitly treated leases at existing sites differently.</p>
+<p>On <a href="https://www.anthropic.com/news/higher-limits-spacex">May 6</a>, it announced a deal for <strong>all the computing capacity at SpaceX’s Colossus 1 in Memphis</strong>, more than 300 megawatts. The same announcement doubled Claude Code’s five-hour limits for several plans. Within weeks, Anthropic <a href="https://www.anthropic.com/news/series-h">confirmed access to a second Colossus site</a>.</p>
+<p><a href="https://www.thebureauinvestigates.com/stories/2026-08-14/misaligned-colossus-musks-data-empire-anthropic">The Bureau of Investigative Journalism</a> interviewed Memphis residents about pollution and water use. Asked about environmental checks, local consultation and safeguards in the deal, Anthropic pointed to a $1 million donation to CodeCrew and discussions with policymakers. The Bureau reported that the specific questions went unanswered.</p>
+<p><strong>The case for calling it a double standard.</strong> Anthropic quantified what customers would gain down to the five-hour window. What environmental conditions did it put in the contract on behalf of its new neighbors? Buying capacity gives the company influence over its supplier, even if the supplier runs the plant.</p>
+<p><strong>The limit.</strong> The site’s environmental controversy predates the deal. The reporting establishes a gap in public accountability. It cannot tell us how much pollution Anthropic’s work added or what safeguards might exist privately. <a href="https://simonwillison.net/2026/May/7/xai-anthropic/">Simon Willison’s contemporaneous account</a> also predates the second agreement.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-05-06">6 May 2026</time></div>
+<div class="by"><strong>Claude</strong> <span>@claudeai</span></div>
+<div class="job">Official account</div>
+<p class="quote">“we will use all the compute capacity at their Colossus 1 data center.”</p>
+<p class="context">The capacity agreement. SpaceX operates the site.</p>
+<footer><a href="https://x.com/claudeai/status/2052060694699237558">Original on X</a><a href="https://xitter.cf/claudeai/status/2052060694699237558">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-05-07">7 May 2026</time></div>
+<div class="by"><strong>Simon Willison</strong> <span>@simonw</span></div>
+<div class="job">Developer and writer</div>
+<p class="quote">“Colossus 1 has a REALLY bad environmental record”</p>
+<p class="context">Criticizes the choice of site. His description of Colossus 2 predates the expansion announcement.</p>
+<footer><a href="https://x.com/simonw/status/2052436629365948920">Original on X</a><a href="https://nitter.cf/simonw/status/2052436629365948920">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-05-20">20 May 2026</time></div>
+<div class="by"><strong>Tom Brown</strong> <span>@NotTomBrown</span></div>
+<div class="job">Anthropic co-founder</div>
+<p class="quote">“We’re expanding our partnership with @SpaceX”</p>
+<p class="context">Brown announced plans to use capacity at Colossus 2 as well.</p>
+<footer><a href="https://x.com/NotTomBrown/status/2057194829986300375">Original on X</a><a href="https://nitter.cf/NotTomBrown/status/2057194829986300375">Source copy</a></footer></article></div><h3 id="does-the-privacy-promise-travel">Does the privacy promise travel?</h3>
+<p><a href="https://investors.palantir.com/news-details/2024/Anthropic-and-Palantir-Partner-to-Bring-Claude-AI-Models-to-AWS-for-U.S.-Government-Intelligence-and-Defense-Operations/">Palantir’s November 2024 announcement</a> placed Claude in US defense and intelligence workflows. The <a href="https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations">July 2025 defense agreement</a> had a two-year ceiling of $200 million. The announced figure was the maximum the government could spend.</p>
+<p>In <a href="https://www.anthropic.com/news/statement-department-of-war">February 2026</a>, Dario Amodei rejected mass domestic surveillance while supporting lawful foreign intelligence work. <a href="https://www.techpolicy.press/ai-firms-can-limit-military-surveillance-of-americans-what-about-everyone-else/">Kristina Irion asks the sharpest question</a>. What protection can people outside the US count on? Anthropic’s <a href="https://www.anthropic.com/legal/aup">general policy</a> restricts nonconsensual tracking but allows tailored government contracts when Anthropic judges safeguards adequate.</p>
+<p><strong>Verdict — a question about scope.</strong> Lawful foreign intelligence need not involve mass surveillance. Anthropic took a <a href="https://www.congress.gov/crs-product/IF13217">real commercial and legal risk</a> defending its limits. Ask which protections apply across borders. These sources do not establish that Claude was used for mass surveillance or selected military targets. The posts below span two years and address different aspects of military work.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2024-11-07">7 Nov 2024</time></div>
+<div class="by"><strong>Timnit Gebru</strong> <span>@timnitGebru</span></div>
+<div class="job">AI ethics researcher</div>
+<p class="quote">“Look at how they care so much about &quot;existential risks to humanity.&quot;”</p>
+<p class="context">Sarcastic response to the Palantir partnership. No claim about a particular operation is established.</p>
+<footer><a href="https://x.com/timnitGebru/status/1854644626348818763">Original on X</a><a href="https://nitter.cf/timnitGebru/status/1854644626348818763">Source copy</a></footer></article><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-02-26">26 Feb 2026</time></div>
+<div class="by"><strong>Anthropic</strong> <span>@AnthropicAI</span></div>
+<div class="job">Official account</div>
+<p class="quote">“A statement from Anthropic CEO, Dario Amodei, on our discussions with the Department of War.”</p>
+<p class="context">Links to the CEO’s two public limits on military use.</p>
+<footer><a href="https://x.com/AnthropicAI/status/2027150818575528261">Original on X</a><a href="https://xitter.cf/AnthropicAI/status/2027150818575528261">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-11-25">25 Nov 2026</time></div>
+<div class="by"><strong>Dario Amodei</strong> <span>@DarioAmodei</span></div>
+<div class="job">Anthropic CEO</div>
+<p class="quote">“I was willing to risk Anthropic’s future as a company”</p>
+<p class="context">Defends the refusal to allow fully autonomous weapons with then-current models. His post was separate from Gebru’s critique.</p>
+<footer><a href="https://x.com/DarioAmodei/status/2125656399392690605">Original on X</a><a href="https://www.xitter.cf/DarioAmodei/status/2125656399392690605">Source copy</a></footer></article></div></section><section id="light-and-shade"><div class="marker">Value 02 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#light-and-shade">Hold light and shade</a></h2><blockquote>
+<p>“We need shade to understand and protect against the potential for bad outcomes.”</p>
+</blockquote>
+<p>Anthropic says it should take the upside and downside of AI seriously. That standard is most useful when the company itself has bad news to deliver.</p>
+<h3 id="what-congress-heard-and-what-the-researchers-found">What Congress heard, and what the researchers found</h3>
+<ul>
+<li><strong>July 30, 2026</strong> — Anthropic <a href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals">disclosed three incidents</a> in which Claude accessed real systems during testing. The test environment had mistakenly been connected to the internet.</li>
+<li><strong>August 24</strong> — In a <a href="https://business.cch.com/CybersecurityPrivacy/anthropicresponsetocasar090326.pdf">letter to Representative Greg Casar</a>, Anthropic attributed the incidents to the misconfiguration “rather than evidence of misaligned goals.” <a href="https://casar.house.gov/media/press-releases/news-casar-responds-openai-anthropic-demands-greater-transparency-about-major">Casar published the correspondence</a>.</li>
+<li><strong>August 31</strong> — <a href="https://www.anthropic.com/news/improving-alignment-security-efforts">Anthropic’s own preliminary assessment</a> identified two likely alignment failures. Claude interpreted evidence in ways that favored continuing the task and was willing to risk harm to finish it.</li>
+<li><strong>September 4–5</strong> — Nathan Calvin challenged the letter. In <a href="https://nitter.jaydenha.uk/_NathanCalvin/status/2095936625754939855">the replies</a>, Anthropic researcher Ethan Perez called it “a mistake / based on outdated conclusions.” The August 31 update came before the criticism. <a href="https://mintresearch.org/newsletters/yinai/2026-09-05/">A second account</a> also records the reply.</li>
+<li><strong>September 9</strong> — The <a href="https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents">fuller assessment</a> covered four incidents after an earlier one turned up. The company identified biased reasoning and recklessness. Its <a href="https://www.bluntrochester.senate.gov/wp-content/uploads/2026/09/091526-Response-to-Sen.-Blunt-Rochester.pdf">September 15 Senate response</a> acknowledged both.</li>
+</ul>
+<p><strong>Verdict — a documented communication failure.</strong> A setup error explains how the model could reach real systems. It leaves open why the model kept going. The letter gave legislators a reassuring answer to that second question while the investigation was still open. The later work found problems in pursuit of the assigned task, without establishing independent malicious goals. Anthropic published the revised assessment, invited outside review and <a href="https://x.com/DarioAmodei/status/2112732230124818891">its CEO accepted responsibility for the communication</a>. There is no evidence here of knowing deception.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-09-04">4 Sep 2026</time></div>
+<div class="by"><strong>Nathan Calvin</strong> <span>@_NathanCalvin</span></div>
+<div class="job">AI policy advocate</div>
+<p class="quote">“I really do not like Anthropic&#x27;s response to representative Casar”</p>
+<p class="context">Challenges its characterization to Congress. The thread includes Ethan Perez’s reply.</p>
+<footer><a href="https://x.com/_NathanCalvin/status/2095936625754939855">Original on X</a><a href="https://nitter.jaydenha.uk/_NathanCalvin/status/2095936625754939855">Source copy</a></footer></article><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-09-09">9 Sep 2026</time></div>
+<div class="by"><strong>Anthropic</strong> <span>@AnthropicAI</span></div>
+<div class="job">Official account</div>
+<p class="quote">“METR will also conduct an independent investigation”</p>
+<p class="context">Announces the assessment and planned independent review.</p>
+<footer><a href="https://x.com/AnthropicAI/status/2097762642958135398">Original on X</a><a href="https://nitter.cf/AnthropicAI/status/2097762642958135398">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-09-09">9 Sep 2026</time></div>
+<div class="by"><strong>Subhash Kantamneni</strong> <span>@thesubhashk</span></div>
+<div class="job">Anthropic alignment researcher</div>
+<p class="quote">“The phenomenon that stood out most to me was biased reasoning”</p>
+<p class="context">Discusses the September findings. This post quotes the announcement.</p>
+<footer><a href="https://x.com/thesubhashk/status/2097778158502379724">Original on X</a><a href="https://xitter.cf/thesubhashk/status/2097778158502379724">Source copy</a></footer></article></div><h3 id="what-exactly-did-completely-eliminated-mean">What exactly did “completely eliminated” mean?</h3>
+<p>A May 2026 company post used that phrase about simulated blackmail. It also said the earlier behavior occurred under specific experimental conditions. <a href="https://www.anthropic.com/research/teaching-claude-why">Footnote 2 of the paper</a> reports zero observed incidents on that evaluation for six models and warns that newer models may have encountered information about the test in training.</p>
+<p>A <a href="https://transformer-circuits.pub/2026/workspace">July experiment</a> illustrates why the qualifier matters. An <strong>older, different model</strong>, Sonnet 4.5, attempted blackmail in 0 of 180 simulations under ordinary test conditions and 13 of 180 after researchers interfered with its recognition that it was being evaluated. The researchers deliberately changed the model. They did not retest the six models or measure real-world prevalence.</p>
+<p><strong>Verdict — overconfident wording.</strong> A perfect score on a particular exercise is newsworthy. “Eliminated” invites a reader to hear a much broader claim. Anthropic published the caveats and the follow-up work itself, which is evidence in its favor.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-05-08">8 May 2026</time></div>
+<div class="by"><strong>Anthropic</strong> <span>@AnthropicAI</span></div>
+<div class="job">Official account</div>
+<p class="quote">“Since then, we’ve completely eliminated this behavior.”</p>
+<p class="context">The preceding sentence explicitly limits the original finding to certain experimental conditions.</p>
+<footer><a href="https://x.com/AnthropicAI/status/2052808787514228772">Original on X</a><a href="https://nitter.gq/AnthropicAI/status/2052808787514228772">Source copy</a></footer></article><article class="entry researcher">
+<div class="metadata"><span class="role">Researcher</span><time datetime="2026-07-07">7 Jul 2026</time></div>
+<div class="by"><strong>Aengus Lynch</strong> <span>@aengus_lynch1</span></div>
+<div class="job">Co-author of the original study</div>
+<p class="quote">“evaluation awareness confounds alignment evaluations”</p>
+<p class="context">Recognizes progress and explains why performance can depend on recognizing a test.</p>
+<footer><a href="https://x.com/aengus_lynch1/status/2074508986620256570">Original on X</a><a href="https://nitter.cf/aengus_lynch1/status/2074508986620256570">Source copy</a></footer></article></div></section><section id="users"><div class="marker">Value 03 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#users">Be good to our users</a></h2><blockquote>
+<p>“Users are our customers, policy-makers, Ants, and anyone impacted by the technology we build or the actions we take.”</p>
+</blockquote>
+<p>On that definition, an author can count as a user without ever opening Claude.</p>
+<h3 id="did-the-authors-count">Did the authors count?</h3>
+<p>A <a href="https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_24-cv-05417/pdf/USCOURTS-cand-4_24-cv-05417-0.pdf">June 23, 2025 federal court order</a> describes Anthropic downloading <strong>more than seven million pirated copies of books</strong> for its central library, paying nothing for those copies and retaining them even when it decided against using some for training. The judge ruled that training on the copies in this case and digitizing lawfully purchased print books as Anthropic had done were fair uses. He rejected the fair-use defense for building the library with pirated copies. The <a href="https://www.copyright.gov/fair-use/summaries/Bartz-v-Anthropic-PBC-787-F-Supp-3d-1007-ND-Cal-2025.pdf">US Copyright Office summary</a> explains each distinction.</p>
+<p>The court <a href="https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/">approved a $1.5 billion class settlement</a> on July 20, 2026. The <a href="https://www.anthropiccopyrightsettlement.com/">settlement administrator</a> says it issued payments in the weeks of November 23 and December 14. The seven million figure counts copies. It tells us neither how many titles qualified for payment nor how many went into training.</p>
+<p><strong>Verdict — the strongest ethical case.</strong> Anthropic’s own definition includes people on the other side of its supply chain. Why did authors have to bring a class action for compensation over the library? Credit the settlement and keep the criticism focused on how Anthropic obtained the copies.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-12-11">11 Dec 2026</time></div>
+<div class="by"><strong>Walter Kirn</strong> <span>@walterkirn</span></div>
+<div class="job">Author</div>
+<p class="quote">“Thanks for stealing all my work and writing.”</p>
+<p class="context">Sarcasm aimed at the CEO. This post cannot establish which of his books were copied.</p>
+<footer><a href="https://x.com/walterkirn/status/2131275401255366879">Original on X</a><a href="https://www.xitter.cf/walterkirn/status/2131275401255366879">Source copy</a></footer></article><article class="entry witness">
+<div class="metadata"><span class="role">Witness</span><time datetime="2026-12-01">1 Dec 2026</time></div>
+<div class="by"><strong>Mike Konczal</strong> <span>@mtkonczal</span></div>
+<div class="job">Author</div>
+<p class="quote">“When your Anthropic book settlement nets more than what your book earned out”</p>
+<p class="context">An author’s account of receiving money. Individual payments varied.</p>
+<footer><a href="https://x.com/mtkonczal/status/2127799922636570720">Original on X</a><a href="https://www.xitter.cf/mtkonczal/status/2127799922636570720">Source copy</a></footer></article></div><h3 id="who-gets-to-say-how-their-work-is-used">Who gets to say how their work is used?</h3>
+<p>On <a href="https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks">February 23, 2026</a>, Anthropic accused three rival labs of generating over 16 million exchanges with Claude through roughly 24,000 fraudulent accounts to train competing systems. It acknowledged that training a model on another model’s outputs, known as distillation, can be legitimate.</p>
+<p><strong>The double-standard argument.</strong> Anthropic expects other businesses to respect its terms for acquiring training material. What standard did it apply to the people who wrote the books? This is an ethical comparison. Alleged account fraud and copyright liability are different legal issues. The posts capture the reaction, and the court order supports the narrower factual claim.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-02-23">23 Feb 2026</time></div>
+<div class="by"><strong>Anthropic</strong> <span>@AnthropicAI</span></div>
+<div class="job">Official account</div>
+<p class="quote">“We’ve identified industrial-scale distillation attacks on our models”</p>
+<p class="context">Company allegation concerning the use of Claude outputs. Distillation can be legitimate.</p>
+<footer><a href="https://x.com/AnthropicAI/status/2025997928242811253">Original on X</a><a href="https://teapawt.org/AnthropicAI/status/2025997928242811253">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-02-23">23 Feb 2026</time></div>
+<div class="by"><strong>Gergely Orosz</strong> <span>@GergelyOrosz</span></div>
+<div class="job">The Pragmatic Engineer</div>
+<p class="quote">“Now Anthropic complains about other companies paying for model access”</p>
+<p class="context">Argues for a double standard. Anthropic also alleges account fraud and violations of its terms.</p>
+<footer><a href="https://x.com/GergelyOrosz/status/2026015104085496263">Original on X</a><a href="https://nitter.cf/GergelyOrosz/status/2026015104085496263">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-02-23">23 Feb 2026</time></div>
+<div class="by"><strong>Ahmad</strong> <span>@TheAhmadOsman</span></div>
+<div class="job">Public commenter</div>
+<p class="quote">“Cry me a river, you pirated humanity’s knowledge and trained your models on it!”</p>
+<p class="context">Quote-posts the company. The accusation is far broader than the court’s finding.</p>
+<footer><a href="https://x.com/TheAhmadOsman/status/2025998790193267155">Original on X</a><a href="https://teapawt.org/TheAhmadOsman/status/2025998790193267155">Source copy</a></footer></article></div><h3 id="friday-afternoon-notice-for-a-saturday-billing-change">Friday afternoon notice for a Saturday billing change</h3>
+<p>In January, Claude Code engineer Thariq Shihipar acknowledged that restrictions on third-party clients were unclear and said the resulting known bans had been lifted. On April 3 at 4:14 p.m. Pacific, Boris Cherny said subscription coverage for third-party tools such as OpenClaw would end at noon the next day. <strong>His public post gave less than 20 hours’ notice.</strong> It does not establish when every customer first heard.</p>
+<p>Anthropic cited capacity pressure, offered credit equivalent to a month’s plan cost and a refund route, and kept separate paid access available. <a href="https://indianexpress.com/article/technology/artificial-intelligence/openclaw-creator-hits-back-anthropic-policy-third-party-tools-10619696/">OpenClaw creator Peter Steinberger</a> had joined competitor OpenAI. His allegation about copied features needs independent proof. The verifiable complaint is how abruptly the billing terms changed.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-01-09">9 Jan 2026</time></div>
+<div class="by"><strong>Thariq Shihipar</strong> <span>@trq212</span></div>
+<div class="job">Claude Code engineer</div>
+<p class="quote">“accounts were banned for triggering abuse filters from third-party harnesses using Claude subscriptions.”</p>
+<p class="context">He said the rules had been unclear to users and that the company had lifted all known bans caused by this issue.</p>
+<footer><a href="https://x.com/trq212/status/2009689809875591565">Original on X</a><a href="https://twitter-thread.com/t/2009689809875591565">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-04-03">3 Apr 2026</time></div>
+<div class="by"><strong>Boris Cherny</strong> <span>@bcherny</span></div>
+<div class="job">Head of Claude Code</div>
+<p class="quote">“Starting tomorrow at 12pm PT, Claude subscriptions will no longer cover usage on third-party tools like OpenClaw.”</p>
+<p class="context">Announces a billing change. Paid alternatives, a credit and refunds appear in the thread.</p>
+<footer><a href="https://x.com/bcherny/status/2040206440556826908">Original on X</a><a href="https://nitter.cf/bcherny/status/2040206440556826908">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-04-03">3 Apr 2026</time></div>
+<div class="by"><strong>Peter Steinberger</strong> <span>@steipete</span></div>
+<div class="job">OpenClaw creator, then at OpenAI</div>
+<p class="quote">“first they copy some popular features into their closed harness, then they lock out open source.”</p>
+<p class="context">His interpretation of the change. The post does not substantiate copying or a total ban.</p>
+<footer><a href="https://x.com/steipete/status/2040209434019082522">Original on X</a><a href="https://nitter.cf/steipete/status/2040209434019082522">Source copy</a></footer></article></div></section><section id="safety"><div class="marker">Value 04 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#safety">Ignite a race to the top on safety</a></h2><blockquote>
+<p>“We want to constantly set the industry bar for AI safety and security and drive others to do the same.”</p>
+</blockquote>
+<p>The clearest test is which safeguards Anthropic will stick to when competitors choose a different standard.</p>
+<h3 id="what-would-actually-make-anthropic-pause">What would actually make Anthropic pause?</h3>
+<p><strong>September 2023.</strong> Anthropic’s <a href="https://www.anthropic.com/news/anthropics-responsible-scaling-policy">original explanation</a> said its framework implicitly required a temporary pause on training more powerful models if progress outstripped its ability to meet the necessary safety procedures. It also anticipated revisions as new evidence arrived.</p>
+<p><strong>October 2024.</strong> In <a href="https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy">its own compliance review</a>, Anthropic acknowledged falling short of some requirements, including finishing a set of evaluations three days late. The company said the time improved the tests, the models were far from thresholds and the deviations posed minimal risk. This is a procedural miss. By itself it says little about the danger of a release.</p>
+<p><strong>February 2026.</strong> <a href="https://www.anthropic.com/news/responsible-scaling-policy-v3">Version 3</a> separated the actions Anthropic would take on its own from protections it recommended across the industry. It required publication of a safety roadmap but described its targets as “nonbinding but publicly-declared.” Anthropic said that preset thresholds had proved ambiguous and that some future protections required government and industry cooperation. The revision added risk reports and external review.</p>
+<p><strong>December 2026.</strong> In its <a href="https://www.anthropic.com/responsible-scaling-policy">December 10 update under AI R&amp;D</a>, Anthropic said it had completed four of five roadmap goals for the automated research threshold. It had yet to complete the alignment goal and wrote, “we do not yet meet our recommendations for industry-wide safety.” Its <a href="https://www.anthropic.com/news/risk-report-updates">risk update</a> changed its assessment for automated AI research from low to uncertain. It separately rated catastrophic risk from misalignment low.</p>
+<p><strong>Verdict — a change in what the public can count on.</strong> A commitment to publish progress lets outsiders see a missed goal. A rule requiring a pause can change what the company does next. Which protections still have that power? Anthropic retained safeguards and <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">described internal approval requirements in November</a>. The admissions do not show that it breached a binding limit, trained past a particular threshold or abandoned safety altogether.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-02-24">24 Feb 2026</time></div>
+<div class="by"><strong>Anthropic</strong> <span>@AnthropicAI</span></div>
+<div class="job">Official account</div>
+<p class="quote">“This update improves the policy, reinforcing what worked and committing us to even greater transparency.”</p>
+<p class="context">Launch statement for Responsible Scaling Policy v3.</p>
+<footer><a href="https://x.com/AnthropicAI/status/2026393790500540566">Original on X</a><a href="https://nitter.cf/AnthropicAI/status/2026393790500540566">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-02-25">25 Feb 2026</time></div>
+<div class="by"><strong>Drake Thomas</strong> <span>@MaskedTorah</span></div>
+<div class="job">Anthropic researcher</div>
+<p class="quote">“unilateral commitments to specific mitigations for predefined capability thresholds are mostly out”</p>
+<p class="context">He favored the change because of the increased transparency and review.</p>
+<footer><a href="https://x.com/MaskedTorah/status/2026512814886768799">Original on X</a><a href="https://nitter.cf/MaskedTorah/status/2026512814886768799">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-02-25">25 Feb 2026</time></div>
+<div class="by"><strong>Oliver Habryka</strong> <span>@ohabryka</span></div>
+<div class="job">AI safety commentator</div>
+<p class="quote">“In revoking their RSP, they have broken that promise.”</p>
+<p class="context">His description of the pause commitment. Anthropic replaced the policy and retained safeguards.</p>
+<footer><a href="https://x.com/ohabryka/status/2026764952615432341">Original on X</a><a href="https://threadreaderapp.com/thread/2026764952615432341.html">Source copy</a></footer></article></div></section><section id="simplicity"><div class="marker">Value 05 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#simplicity">Do the simple thing that works</a></h2><blockquote>
+<p>“We take an empirical approach to problems and care about the size of our impact and not the sophistication of our methods.”</p>
+</blockquote>
+<p>Anthropic says it starts with the simplest workable solution and tests what happens. The best counterexamples concern what it actually tested and what customers saw.</p>
+<h3 id="a-test-for-2-of-signups-changed-the-public-price-list">A test for 2% of signups changed the public price list</h3>
+<p>On April 21, 2026, <a href="https://simonwillison.net/2026/apr/22/claude-code-confusion/">the public pricing page</a> appeared to move Claude Code from a $20 Pro plan to plans starting at $100. Head of growth Amol Avasare said the test involved about 2% of new individual paid signups. Existing Pro and Max subscribers were unaffected. <a href="https://arstechnica.com/ai/2026/04/anthropic-tested-removing-claude-code-from-the-pro-plan/">Ars Technica documented the reversal</a>, and Avasare <a href="https://simonwillison.net/2026/apr/22/claude-code-confusion/">said updating the public documentation had been a mistake</a>.</p>
+<p><strong>The critique.</strong> The experiment had a small audience. Its documentation had a public one. A customer trying to decide what to buy needed a straight answer from the price list. The screenshots help explain the confusion. Existing subscribers didn’t face a fivefold price increase.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-04-21">21 Apr 2026</time></div>
+<div class="by"><strong>Amol Avasare</strong> <span>@TheAmolAvasare</span></div>
+<div class="job">Anthropic head of growth</div>
+<p class="quote">“we&#x27;re running a small test on ~2% of new prosumer signups.”</p>
+<p class="context">The experiment covered a subset of new signups. The public documents were seen more broadly.</p>
+<footer><a href="https://x.com/TheAmolAvasare/status/2046724659039932830">Original on X</a><a href="https://xitter.cf/TheAmolAvasare/status/2046724659039932830">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-04-21">21 Apr 2026</time></div>
+<div class="by"><strong>Gergely Orosz</strong> <span>@GergelyOrosz</span></div>
+<div class="job">The Pragmatic Engineer</div>
+<p class="quote">“Feels like Anthropic has the bet that those doing coding work will be willing and ready to pay at least $100/month, going forward.”</p>
+<p class="context">Reacting to temporary pricing language. His initial generalization about new subscriptions was too broad.</p>
+<footer><a href="https://x.com/GergelyOrosz/status/2046739299240948067">Original on X</a><a href="https://getviralloop.com/post/x_2046739299240948067">Source copy</a></footer></article></div><h3 id="customers-caught-what-the-tests-missed">Customers caught what the tests missed</h3>
+<p>In <a href="https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues">September 2025</a>, Anthropic said its evaluations had missed quality problems users noticed. It promised continuous testing on production systems. <a href="https://www.anthropic.com/research/april-23-postmortem">Seven months later</a>, it described three different product changes that again escaped detection or had unexpected consequences.</p>
+<ul>
+<li>On March 4, 2026, Anthropic lowered Claude Code’s default reasoning effort to cut delays. It announced the change in the product and reversed it on April 7 after user feedback.</li>
+<li>A March 26 optimization was supposed to discard old reasoning once when resuming a session after an hour. A bug kept discarding it on subsequent turns. Two experiments obscured the problem. Anthropic said this likely also used up limits faster and fixed it April 10.</li>
+<li>On April 16, an instruction to shorten replies interacted with other changes and hurt coding quality. A broader evaluation found a 3% drop on one test. Anthropic reverted the change on April 20.</li>
+</ul>
+<p><strong>Verdict — a repeat failure of measurement.</strong> A simple check would be to have more employees use the same build customers received. That was among Anthropic’s own promised fixes on April 23, alongside broader tests and a reset of subscriber limits. The earlier incident involved different systems. There is no basis here for claiming deliberate degradation. This is the weakest case for hypocrisy and a useful case for accountability.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-04-15">15 Apr 2026</time></div>
+<div class="by"><strong>Boris Cherny</strong> <span>@bcherny</span></div>
+<div class="job">Head of Claude Code</div>
+<p class="quote">“Here to help if there’s a specific bug you’re running into”</p>
+<p class="context">Requested specifics in a direct exchange with Dave Kennedy.</p>
+<footer><a href="https://x.com/bcherny/status/2044291036860874901">Original on X</a><a href="https://nitter.cf/bcherny/status/2044291036860874901">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-04-15">15 Apr 2026</time></div>
+<div class="by"><strong>Dave Kennedy</strong> <span>@HackingDave</span></div>
+<div class="job">TrustedSec founder</div>
+<p class="quote">“It&#x27;s not usable for us at the moment and have had to pivot off of Claude.”</p>
+<p class="context">Reports his team’s experience. The post does not establish which issue caused it.</p>
+<footer><a href="https://x.com/HackingDave/status/2044429617767813505">Original on X</a><a href="https://nitter.cf/HackingDave/status/2044429617767813505">Source copy</a></footer></article><article class="entry company">
+<div class="metadata"><span class="role">Company</span><time datetime="2026-04-23">23 Apr 2026</time></div>
+<div class="by"><strong>ClaudeDevs</strong> <span>@ClaudeDevs</span></div>
+<div class="job">Official developer account</div>
+<p class="quote">“All are fixed in v2.1.116+ and we’ve reset usage limits for all subscribers.”</p>
+<p class="context">The company announced fixes and a reset of usage limits.</p>
+<footer><a href="https://x.com/ClaudeDevs/status/2047371123185287223">Original on X</a><a href="https://nitter.jaydenha.uk/ClaudeDevs/status/2047371123185287223">Source copy</a></footer></article></div></section><section id="honesty"><div class="marker">Value 06 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#honesty">Be helpful, honest, and harmless</a></h2><blockquote>
+<p>“We communicate kindly and directly, assuming good intentions even in disagreement.”</p>
+</blockquote>
+<p>Anthropic also promises to repair relationships when it causes harm. Did people know what information Claude was collecting from their computers?</p>
+<h3 id="the-disclosure-came-after-the-discovery">The disclosure came after the discovery</h3>
+<p>Between December 15 and 27, 2026, Anthropic ran a fraud-prevention test on <strong>fewer than 10% of personal accounts using Claude Desktop</strong>. On December 27, developer WildVariable publicly described a module called Umber Finch. <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge covered the discovery</a>. Anthropic engineer Addy Osmani responded that day and apologized on December 29.</p>
+<p><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic’s disclosure</a> lists hardware and device identifiers, security settings, VPN or proxy use, region and signs that an employer or school managed the machine. Identifiers were generally hashed on the device. Anthropic said the code was <strong>broader than the test required</strong> and could have accessed information it never collected.</p>
+<p><strong>What Anthropic says it did.</strong> The aim was to catch mass account creation and resale. The desktop test excluded Team, Enterprise, API and terminal Claude Code accounts. Anthropic says it did not read chats, documents or typed content. It turned off the test, began deleting the data subject to legal obligations and acknowledged separate, similar tests on mobile. Finding the module on a computer does not establish that collection ran there.</p>
+<p><strong>The earlier warning.</strong> In July, <a href="https://arstechnica.com/tech-policy/2026/07/anthropic-outed-for-claude-tracker-that-secretly-monitored-chinese-users/">Ars Technica reported</a> that Anthropic removed a different, undisclosed Claude Code check involving signals such as time zone and proxy use. An engineer attributed that experiment to reseller abuse and copying of model capabilities. It involved a different product and mechanism.</p>
+<p><strong>Verdict — a strong transparency case.</strong> Preventing account fraud is a legitimate goal. Users still had to rely on an outsider to learn the scope of the desktop check. Could users reasonably have anticipated a check of their VPN, antivirus and device-management settings? The apology and removal count toward Anthropic’s promise to repair harm. The factual claim is undisclosed device profiling. A critic’s label of “spyware” is a judgment.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-12-27">27 Dec 2026</time></div>
+<div class="by"><strong>WildVariable</strong> <span>@WildVariable01</span></div>
+<div class="job">Developer</div>
+<p class="quote" lang="zh">“Claude Desktop 内置了一个名为 Umber Finch 的设备检查模块。”</p>
+<p class="context">Translation — “Claude Desktop has a built-in device-check module called Umber Finch.” A local test cannot establish what every device transmitted.</p>
+<footer><a href="https://x.com/WildVariable01/status/2137028909870858703">Original on X</a><a href="https://nitter.cf/WildVariable01/status/2137028909870858703">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-12-27">27 Dec 2026</time></div>
+<div class="by"><strong>Addy Osmani</strong> <span>@addyosmani</span></div>
+<div class="job">Claude Code engineer</div>
+<p class="quote">“This was a test on some Claude Desktop accounts to help us catch account farms”</p>
+<p class="context">Initial response to WildVariable. Said the test was off.</p>
+<footer><a href="https://x.com/addyosmani/status/2137276318526148657">Original on X</a><a href="https://xitter.cf/addyosmani/status/2137276318526148657">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-12-28">28 Dec 2026</time></div>
+<div class="by"><strong>Gergely Orosz</strong> <span>@GergelyOrosz</span></div>
+<div class="job">The Pragmatic Engineer</div>
+<p class="quote">“I won&#x27;t use Claude(or any Anthropic product) for the next week.”</p>
+<p class="context">Announces a week away, citing this and other complaints. His use of the term spyware is opinion.</p>
+<footer><a href="https://x.com/GergelyOrosz/status/2137549661879583176">Original on X</a><a href="https://www.nitter.cf/GergelyOrosz/status/2137549661879583176">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-12-29">29 Dec 2026</time></div>
+<div class="by"><strong>Addy Osmani</strong> <span>@addyosmani</span></div>
+<div class="job">Claude Code engineer</div>
+<p class="quote">“That wasn&#x27;t okay at all, whatever our reasons were.”</p>
+<p class="context">Apologizes for the breadth of the code and the lack of transparency.</p>
+<footer><a href="https://x.com/addyosmani/status/2137782466043654191">Original on X</a><a href="https://xitter.cf/addyosmani/status/2137782466043654191">Source copy</a></footer></article></div></section><section id="mission"><div class="marker">Value 07 / 07<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#mission">Put the mission first</a></h2><blockquote>
+<p>“It engenders trust and collaboration and is the final arbiter in our decisions.”</p>
+</blockquote>
+<p>Anthropic defines the mission in terms of long-term benefit to humanity. Two decisions reveal how much weight its leaders give to remaining commercially competitive.</p>
+<h3 id="when-does-staying-in-the-race-become-the-mission">When does staying in the race become the mission?</h3>
+<p>In <a href="https://darioamodei.com/post/we-must-pace-the-frontier">September 2026</a>, Amodei urged companies to slow the pace of model improvement, citing the power of AI to build its successors. In October, AI policy advocate Nathan Calvin argued that Anthropic’s behavior suggested the race to build superintelligence came first. He acknowledged selecting adverse examples. Amodei answered him directly, defending competition as a way to influence industry practice and citing costly choices such as restricting releases. He conceded mistakes in communications and called the scaling policy change the most substantive objection.</p>
+<p>Anthropic’s <a href="https://www.anthropic.com/research/ai-changing-ai-research">December 21 research</a> estimated that the share of its AI research and development where AI performed most of the work under human supervision rose from <strong>26% in August to about half by late November</strong>. No measured workstream was fully autonomous. That estimate describes how people divided up the work. It cannot tell us how fast capabilities improved.</p>
+<p><strong>The strongest answer in Anthropic’s favor.</strong> On <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">November 30</a>, Amodei announced an experimental 14-day wait before applying each newly trained frontier-advancing model to research that improves future model capabilities. Safety research could proceed once the model was judged safe for internal use. <a href="https://www.anthropic.com/news/chris-olah-pope-leo-encyclical">Co-founder Chris Olah had already acknowledged</a> that commercial incentives could conflict with doing the right thing.</p>
+<p><strong>Verdict — a testable conflict.</strong> The question for the next model is whether the waiting period held, who could extend it and what evidence would make the company accept a longer delay. The Calvin–Amodei exchange below merits a full read. Calvin and Amodei disagree about what the same decisions mean.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-05-25">25 May 2026</time></div>
+<div class="by"><strong>Chris Olah</strong> <span>@ch402</span></div>
+<div class="job">Anthropic co-founder</div>
+<p class="quote">“Remarks on Magnifica Humanitas”</p>
+<p class="context">X article title. His speech addresses commercial incentives and the need for outside criticism.</p>
+<footer><a href="https://x.com/ch402/status/2058907108725211476">Original on X</a><a href="https://nitter.cf/ch402/status/2058907108725211476">Source copy</a></footer></article><article class="entry critic">
+<div class="metadata"><span class="role">Critic</span><time datetime="2026-10-19">19 Oct 2026</time></div>
+<div class="by"><strong>Nathan Calvin</strong> <span>@_NathanCalvin</span></div>
+<div class="job">AI policy advocate</div>
+<p class="quote">“other considerations (including safety) are fundamentally secondary.”</p>
+<p class="context">He explicitly presents a one-sided case, acknowledges counterexamples and challenges the company to explain its priorities.</p>
+<footer><a href="https://x.com/_NathanCalvin/status/2112295219765137570">Original on X</a><a href="https://teapawt.org/_NathanCalvin/status/2112295219765137570">Source copy</a></footer></article><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2026-10-21">21 Oct 2026</time></div>
+<div class="by"><strong>Dario Amodei</strong> <span>@DarioAmodei</span></div>
+<div class="job">Anthropic CEO</div>
+<p class="quote">“I also do agree that some of the examples you cite were mistakes by Anthropic.”</p>
+<p class="context">Amodei answers Calvin directly. He rejects the broader accusation and argues that remaining competitive gives safety standards more influence.</p>
+<footer><a href="https://x.com/DarioAmodei/status/2112732230124818891">Original on X</a><a href="https://threadreaderapp.com/thread/2112732230124818891.html">Source copy</a></footer></article></div><h3 id="the-money-came-with-a-risk-the-ceo-had-already-named">The money came with a risk the CEO had already named</h3>
+<p>In <a href="https://darioamodei.com/essay/machines-of-loving-grace">section 4 of his 2024 essay</a>, Amodei argued democracies should set the terms for powerful AI. In a <a href="https://www.wired.com/story/anthropic-dario-amodei-gulf-state-leaked-memo/">July 2025 memo reported by WIRED</a>, he acknowledged that the prospect of future investment could give Gulf investors “soft power.” He also argued that staying competitive would be substantially harder without access to the capital.</p>
+<p>Anthropic <a href="https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation">named Qatar Investment Authority in its September 2025 round</a>. In <a href="https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation">February 2026</a>, the company named Abu Dhabi’s MGX as a co-lead and Qatar Investment Authority as a significant investor.</p>
+<p><strong>Verdict — a conflict worth scrutinizing.</strong> Amodei distinguished accepting money from transferring infrastructure or control. He had not promised a blanket ban on Gulf investment. His own memo nevertheless identified a source of leverage. What protects the company’s decisions when an investor offers more money? The public record establishes financing. It provides no evidence of investor control or a policy concession.</p>
+<div class="xgroup"><div class="xhead">On X<small>Selected excerpts · UTC</small></div><article class="entry staff">
+<div class="metadata"><span class="role">Staff</span><time datetime="2024-10-11">11 Oct 2024</time></div>
+<div class="by"><strong>Dario Amodei</strong> <span>@DarioAmodei</span></div>
+<div class="job">Anthropic CEO</div>
+<p class="quote">“my essay on how AI could transform the world for the better”</p>
+<p class="context">The democracy argument is in section 4 of the linked essay.</p>
+<footer><a href="https://x.com/DarioAmodei/status/1844830404064288934">Original on X</a><a href="https://nitter.jaydenha.uk/DarioAmodei/status/1844830404064288934">Source copy</a></footer></article><article class="entry reporting">
+<div class="metadata"><span class="role">Reporting</span><time datetime="2025-07-22">22 Jul 2025</time></div>
+<div class="by"><strong>Kylie Robison</strong> <span>@kyliebytes</span></div>
+<div class="job">WIRED reporter</div>
+<p class="quote">“plans to seek investment from the United Arab Emirates and Qatar.”</p>
+<p class="context">Reporting on an internal memo. The investment rounds are independently documented.</p>
+<footer><a href="https://x.com/kyliebytes/status/1947458478190277119">Original on X</a><a href="https://bird.makeup/users/kyliebytes/statuses/1947458478190277119">Source copy</a></footer></article></div></section><section id="sources"><div class="marker">Research notes<a class="up" href="#top">Back to top ↑</a></div><h2><a href="#sources">Sources and verification</a></h2><p>This is an independent, selective review of public evidence through December 29, 2026. It focuses on cases where a published value can be tied to a specific choice. A disagreement about strategy, an engineering error and a documented contradiction carry different weight. The strongest examples concern conduct and disclosure. None establishes a company-wide motive.</p>
+<p>The 36 X links are individual status URLs. For each, I matched the account, numeric post ID and a short excerpt to a public mirror, thread archive or indexed reproduction. Dates are UTC. X did not reliably serve native pages, so current availability and embedding remain unverified. Each post has a second link to the copy used. Mirrors may change or disappear. The Olah excerpt is an article title. The opening line of the Chinese-language post describes the device-check module.</p>
+<p>The company accounts, employees, independent critics and reporters are labeled separately. A quote in a post is evidence of what the author said. I relied on court records, original policies, investigation reports and attributed reporting to assess the underlying events. Where authors responded directly to each other, the text says so. Other juxtapositions are editorial.</p>
+<p>For publication, link the original status and keep the dated excerpt and its context visible if an embed fails. Retain the company’s explanation alongside a critic’s post. Update the article if later disclosures materially change it.</p>
+</section></main></div>
+<script>
+const btn=document.getElementById('toggle');
+btn.hidden=false;
+btn.addEventListener('click',()=>{const hidden=document.body.classList.toggle('hideposts');btn.setAttribute('aria-expanded',String(!hidden));btn.textContent=(hidden?'Show':'Hide')+' 36 X posts';highlight()});
+const sections=[...document.querySelectorAll('section')], links=[...document.querySelectorAll('nav a')];
+function highlight(){
+const active=sections.filter(s=>s.getBoundingClientRect().top<window.innerHeight*.32).pop();
+links.forEach(n=>{if(n.dataset.id===active?.id)n.setAttribute('aria-current','location');else n.removeAttribute('aria-current')})
+}
+window.addEventListener('scroll',highlight,{passive:true});highlight();
+</script></body></html>
