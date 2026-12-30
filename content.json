@@ -1,0 +1,460 @@
+{
+  "site": {
+    "name": "Effective Authoritarianism",
+    "domain": "effectiveauthoritarianism.org",
+    "checked": "December 29, 2026"
+  },
+  "introduction": {
+    "headline": "Anthropic’s values and the public record",
+    "body": "Independent commentary examining Anthropic’s seven stated values alongside court records, policy changes and the company’s own statements."
+  },
+  "mission": {
+    "eyebrow": "Anthropic’s stated mission",
+    "headline": "Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.",
+    "sourceLabel": "anthropic.com/company",
+    "sourceUrl": "https://www.anthropic.com/company",
+    "note": "This sentence is the labeled mission on Anthropic’s site. It was checked against the live page on December 29, 2026."
+  },
+  "valuesSourceUrl": "https://www.anthropic.com/company",
+  "values": [
+    {
+      "id": "global-good",
+      "short": "Global good",
+      "title": "Act for the global good.",
+      "say": "We strive to make decisions that maximize positive outcomes for humanity in the long run. This means we’re willing to be very bold in the actions we take to ensure our technology is a robustly positive force for good. We take seriously the task of safely guiding the world through a technological revolution that has the potential to change the course of human history, and are committed to helping make this transition go well.",
+      "doIntro": "A company that says it acts for humanity’s long-run good downloaded books from pirate libraries, then paid $1.5 billion to settle the resulting copyright case. That is a public record, not a slogan.",
+      "examples": [
+        {
+          "title": "Pirate libraries, then a $1.5 billion settlement",
+          "status": "Court ruling and approved settlement",
+          "statusType": "court",
+          "takeaway": "A federal judge ruled that training on books was fair use, and that downloading books from pirate libraries was not fair use on the summary-judgment record. Anthropic later settled the class case for $1.5 billion. The settlement is not a trial verdict.",
+          "keyFact": "$1.5B",
+          "keyFactLabel": "class settlement",
+          "body": "In [Bartz v. Anthropic](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf), Judge William Alsup ruled that training a model on books was fair use, and that converting purchased print copies into a digital library was fair use. He also ruled that Anthropic’s downloading of millions of books from pirate libraries, including Library Genesis and PiLiMi, and assembling them into its own central library, was not fair use on the summary-judgment record. Anthropic had copied many pirated books, trained on only some of them, and kept the rest. The parties later settled. On July 20, 2026, Judge Araceli Martínez-Olguín granted [final approval](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf) of a $1.5 billion class settlement covering 482,460 works. The settlement is not a trial verdict, and it does not decide future claims. Anthropic deputy general counsel Aparna Sridhar said the company settled after the court’s ruling that training AI on books is fair use, and that the ruling remains the law ([reported statement](https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved)). That statement is accurate about the training ruling. It leaves out the separate finding that the pirate-library downloads were not fair use.",
+          "sources": [
+            {
+              "label": "Court opinion on preliminary approval, Bartz v. Anthropic",
+              "chip": "Court opinion",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf"
+            },
+            {
+              "label": "Final approval order, July 20, 2026",
+              "chip": "Court order",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf"
+            },
+            {
+              "label": "The Next Web on the final approval and Anthropic’s statement",
+              "chip": "TNW",
+              "url": "https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved"
+            }
+          ]
+        },
+        {
+          "title": "Frontier models on classified military networks",
+          "status": "Company announcements",
+          "statusType": "statement",
+          "takeaway": "Anthropic put Claude on classified military networks under a defense agreement with a $200 million ceiling. The company later refused mass domestic surveillance and fully autonomous weapons, and the department designated it a supply-chain risk.",
+          "keyFact": "$200M",
+          "keyFactLabel": "ceiling on the defense agreement",
+          "posts": [
+            {
+              "author": "Timnit Gebru",
+              "date": "2024-11-07",
+              "url": "https://x.com/timnitGebru/status/1854644626348818763",
+              "preview": "article",
+              "excerpt": "Look at how they care so much about \"existential risks to humanity.\"",
+              "context": "Gebru questions the Palantir and AWS partnership to give U.S. defense and intelligence agencies access to Claude. Her post predates Anthropic’s refusals."
+            },
+            {
+              "author": "Anthropic",
+              "date": "2026-02-26",
+              "url": "https://x.com/AnthropicAI/status/2027150818575528261",
+              "preview": "article",
+              "excerpt": "A statement from Anthropic CEO, Dario Amodei, on our discussions with the Department of War.",
+              "context": "Amodei’s linked statement rules out mass domestic surveillance and fully autonomous weapons. It does not announce a deployment."
+            }
+          ],
+          "body": "Anthropic has put Claude into U.S. defense and intelligence work. In July 2025 it announced a [Department of Defense agreement](https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations) with a $200 million ceiling, and said Claude was already integrated into mission workflows on classified networks through Palantir. In June 2025 it introduced [Claude Gov models](https://www.anthropic.com/news/claude-gov-models-for-u-s-national-security-customers) for national-security customers and said those models “refuse less when engaging with classified information.” In February 2026, Dario Amodei wrote that Claude was deployed across the Department of War for intelligence analysis, modeling and simulation, operational planning, and cyber operations ([Amodei statement](https://www.anthropic.com/news/statement-department-of-war)). Anthropic later refused two uses — mass domestic surveillance and fully autonomous weapons — and the department designated the company a supply-chain risk, which Anthropic said it would challenge in court ([March 2026 update](https://www.anthropic.com/news/where-stand-department-war)). Those later refusals are part of the record. So is the earlier decision to put frontier models into military operations while the company describes itself as safely guiding a technological revolution.",
+          "sources": [
+            {
+              "label": "Anthropic on the $200 million DOD agreement",
+              "chip": "Anthropic",
+              "url": "https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations"
+            },
+            {
+              "label": "Anthropic on Claude Gov models",
+              "chip": "Claude Gov",
+              "url": "https://www.anthropic.com/news/claude-gov-models-for-u-s-national-security-customers"
+            },
+            {
+              "label": "Dario Amodei on the Department of War discussions",
+              "chip": "Amodei",
+              "url": "https://www.anthropic.com/news/statement-department-of-war"
+            },
+            {
+              "label": "Anthropic on the supply-chain-risk designation",
+              "chip": "Anthropic",
+              "url": "https://www.anthropic.com/news/where-stand-department-war"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-and-shade",
+      "short": "Light and shade",
+      "title": "Hold light and shade.",
+      "say": "AI has the potential to pose unprecedented risks to humanity if things go badly. It also has the potential to create unprecedented benefits for humanity if things go well. We need shade to understand and protect against the potential for bad outcomes. We need light to realize the good outcomes.",
+      "doIntro": "Holding shade means protecting against bad outcomes. In 2026 Anthropic rewrote the policy that was supposed to do that, and later said its own risk picture had gotten worse.",
+      "examples": [
+        {
+          "title": "The pause commitment left the safety policy",
+          "status": "Company policy change, with independent reporting",
+          "statusType": "policy",
+          "takeaway": "Anthropic’s 2023 safety policy described a temporary pause if scaling outran safety procedures. In 2026 the company said its new roadmap goals were “rather than being hard commitments,” and CNN reported that the pause measure was removed.",
+          "keyFact": "“rather than being hard commitments”",
+          "keyFactLabel": "Anthropic on the 2026 roadmap goals",
+          "body": "When Anthropic introduced its Responsible Scaling Policy in September 2023, it said the system “implicitly requires us to temporarily pause training of more powerful models if our AI scaling outstrips our ability to comply with the necessary safety procedures” ([2023 announcement](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)). On February 24, 2026, it released RSP version 3.0. The new Frontier Safety Roadmap goals are, in Anthropic’s words, “rather than being hard commitments,” public goals the company will grade itself against ([RSP v3 announcement](https://www.anthropic.com/news/responsible-scaling-policy-v3)). CNN reported that the earlier pause measure was removed, and quoted chief science officer Jared Kaplan: “We didn’t really feel, with the rapid advance of AI, that it made sense for us to make unilateral commitments … if competitors are blazing ahead” ([CNN](https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change)). Anthropic said the rewrite added transparency through risk reports, and that a pause by careful labs while less careful rivals advanced could make the world less safe. In April 2026 it clarified that it remains free to pause even if the RSP does not require it ([RSP changelog](https://www.anthropic.com/responsible-scaling-policy)). A voluntary option is not the hard stop the 2023 policy described.",
+          "sources": [
+            {
+              "label": "Anthropic’s 2023 RSP announcement",
+              "chip": "2023 RSP",
+              "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+            },
+            {
+              "label": "Anthropic’s RSP version 3.0 announcement",
+              "chip": "RSP v3",
+              "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+            },
+            {
+              "label": "Anthropic’s RSP page and changelog",
+              "chip": "RSP page",
+              "url": "https://www.anthropic.com/responsible-scaling-policy"
+            },
+            {
+              "label": "CNN on the February 2026 policy change",
+              "chip": "CNN",
+              "url": "https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change"
+            }
+          ]
+        },
+        {
+          "title": "Its own risk ratings moved the wrong way",
+          "status": "Company risk-report update",
+          "statusType": "statement",
+          "takeaway": "On December 10, 2026, Anthropic said catastrophic risk from misalignment had increased and that it still rated that risk “low.” It also changed its assessment of automated AI R&D risk from “low” to “uncertain.”",
+          "keyFact": "“low” to “uncertain”",
+          "keyFactLabel": "automated AI R&D risk",
+          "body": "On December 10, 2026, Anthropic published updates to its August 2026 Risk Report ([RSP page](https://www.anthropic.com/responsible-scaling-policy)). It said catastrophic risk from misalignment had increased since August, that it was less confident in its assessment, and that it still rated the risk “low.” It also said that, absent measures that might slow the acceleration in AI R&D, it may soon reach a point where its arguments would not support even a “low” rating. Separately, it changed its assessment of catastrophic risk from automated AI R&D from “low” to “uncertain,” while saying “high” or “medium” would be an overstatement. Publishing those updates is a form of shade. Continuing to scale while the company’s own confidence falls is the tension with a value that says shade is needed to protect against bad outcomes.",
+          "sources": [
+            {
+              "label": "Anthropic RSP page, December 10, 2026 update",
+              "chip": "RSP page",
+              "url": "https://www.anthropic.com/responsible-scaling-policy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "users",
+      "short": "Users",
+      "title": "Be good to our users.",
+      "say": "At Anthropic, we define “users” broadly. Users are our customers, policy-makers, Ants, and anyone impacted by the technology we build or the actions we take. We cultivate generosity and kindness in all our interactions — with each other, with our users, and with the world at large. Going above and beyond for each other, our customers, and all of the people affected by our technology is meeting expectations.",
+      "doIntro": "Anthropic defines users to include anyone affected by its technology. Authors whose books sat in pirate libraries, and consumers whose chats can train the next model unless they opt out, are users under that definition.",
+      "examples": [
+        {
+          "title": "Consumer chats train Claude unless the user opts out",
+          "status": "Current terms, plus 2025 reporting on the rollout",
+          "statusType": "policy",
+          "takeaway": "Consumer chats can train Claude unless the user opts out. Users who allow training face a five-year retention period, and The Verge reported that the in-app toggle was set to on by default.",
+          "keyFact": "5-year",
+          "keyFactLabel": "retention for users who allow training",
+          "body": "Anthropic’s current [Consumer Terms](https://www.anthropic.com/legal/consumer-terms) say the company may use chats and other materials to train its models “unless you opt out of training through your account settings.” Even after an opt-out, the terms say materials may still be used for training when the user gives feedback, or when the materials are flagged for safety review. Anthropic’s [privacy center](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) confirms that flagged conversations may be used to improve trust-and-safety models. In August 2025 Anthropic announced the training change and a five-year retention period for users who allow training ([company post](https://www.anthropic.com/news/updates-to-our-consumer-terms)). The Verge reported that the in-app toggle was automatically set to on, so a user who hit Accept without changing it would be opted in ([The Verge](https://www.theverge.com/anthropic/767507/anthropic-user-data-consumers-ai-models-training-privacy)). Anthropic says users can change the setting at any time, that commercial and API customers are excluded, and that it does not sell user data. Those limits matter. They do not change the fact that consumer training is the default unless the user turns it off.",
+          "sources": [
+            {
+              "label": "Anthropic Consumer Terms of Service",
+              "chip": "Consumer Terms",
+              "url": "https://www.anthropic.com/legal/consumer-terms"
+            },
+            {
+              "label": "Anthropic privacy center on model training",
+              "chip": "Privacy center",
+              "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+            },
+            {
+              "label": "Anthropic’s August 2025 consumer-terms update",
+              "chip": "Anthropic",
+              "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+            },
+            {
+              "label": "The Verge on the default-on toggle",
+              "chip": "The Verge",
+              "url": "https://www.theverge.com/anthropic/767507/anthropic-user-data-consumers-ai-models-training-privacy"
+            }
+          ]
+        },
+        {
+          "title": "Authors as affected users",
+          "status": "Court ruling and approved settlement",
+          "statusType": "court",
+          "takeaway": "Authors whose books were downloaded from pirate libraries are users under Anthropic’s own definition. The court found those downloads were not fair use on the summary-judgment record. Training on books was ruled fair use, and the case ended in a $1.5 billion settlement covering 482,460 works, not a trial verdict.",
+          "keyFact": "482,460",
+          "keyFactLabel": "works covered",
+          "posts": [
+            {
+              "author": "Mike Konczal",
+              "date": "2026-12-01",
+              "url": "https://x.com/mtkonczal/status/2127799922636570720",
+              "excerpt": "When your Anthropic book settlement nets more than what your book earned out 🤌🤌🤌",
+              "context": "Konczal compares his settlement payment with his book earnings. His personal account does not tell us what a typical author received."
+            },
+            {
+              "author": "Walter Kirn",
+              "date": "2026-12-11",
+              "url": "https://x.com/walterkirn/status/2131275401255366879",
+              "preview": "quote",
+              "excerpt": "Thanks for stealing all my work and writing.",
+              "context": "Reacting to TIME’s Amodei cover, Kirn accuses Anthropic of taking his work. His post establishes neither copying nor participation in the settlement."
+            }
+          ],
+          "body": "If users include “anyone impacted by the technology we build,” the authors and publishers in Bartz v. Anthropic are users. The court found that downloading their books from pirate libraries was not fair use on the summary-judgment record ([court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf)). The case ended in a $1.5 billion settlement, not a jury verdict ([final approval](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf)). A company that says going above and beyond for affected people is meeting expectations settled a case about books taken from pirate sites.",
+          "sources": [
+            {
+              "label": "Court opinion on preliminary approval, Bartz v. Anthropic",
+              "chip": "Court opinion",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf"
+            },
+            {
+              "label": "Final approval order, July 20, 2026",
+              "chip": "Court order",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Peak-hour reliability for paying and free users",
+          "status": "Company admission",
+          "statusType": "statement",
+          "takeaway": "Anthropic wrote that consumer growth “has impacted reliability and performance” for free, Pro, Max, and Team users, especially during peak hours.",
+          "keyFact": "“impacted reliability and performance”",
+          "keyFactLabel": "Anthropic on peak-hour service",
+          "body": "On April 20, 2026, Anthropic wrote that unprecedented consumer growth “has impacted reliability and performance for free, Pro, Max, and Team users, especially during peak hours” ([Anthropic](https://www.anthropic.com/news/anthropic-amazon-compute)). That is the company’s own description of degraded service for the customers this value says it will go above and beyond for.",
+          "sources": [
+            {
+              "label": "Anthropic on the April 2026 Amazon compute agreement",
+              "chip": "Anthropic",
+              "url": "https://www.anthropic.com/news/anthropic-amazon-compute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "race-to-the-top",
+      "short": "Race to the top",
+      "title": "Ignite a race to the top on safety.",
+      "say": "As a safety-first company, we believe that building reliable, trustworthy, and secure systems is our collective responsibility and the market will reward it. We work to inspire a ‘race to the top’ dynamic where AI developers must compete to develop the most safe and secure AI systems. We want to constantly set the industry bar for AI safety and security and drive others to do the same.",
+      "doIntro": "Anthropic once tied a race to the top to a pause if safety could not keep up. In 2026 it replaced hard commitments with self-graded goals, and a senior scientist said unilateral commitments did not make sense if competitors were blazing ahead.",
+      "examples": [
+        {
+          "title": "From a pause-backed race to the top to nonbinding goals",
+          "status": "Company policy change, with independent reporting",
+          "statusType": "policy",
+          "takeaway": "In 2023 Anthropic tied a race to the top to a pause if safety could not keep up. By 2026 it had replaced that hard commitment with public goals it grades itself against.",
+          "keyFact": "2023 to 2026",
+          "keyFactLabel": "from a pause commitment to public goals",
+          "posts": [
+            {
+              "author": "Anthropic",
+              "date": "2026-02-24",
+              "url": "https://x.com/AnthropicAI/status/2026393790500540566",
+              "excerpt": "We're updating our Responsible Scaling Policy to its third version.",
+              "context": "Anthropic announces version 3 of its Responsible Scaling Policy and says the update will make the company more transparent."
+            },
+            {
+              "author": "Drake Thomas",
+              "date": "2026-02-24",
+              "url": "https://x.com/MaskedTorah/status/2026512814886768799",
+              "preview": "quote",
+              "excerpt": "unilateral commitments to specific mitigations for predefined capability thresholds are mostly out",
+              "context": "Thomas welcomes what he sees as a shift from preset safeguards toward more detailed safety roadmaps and risk reports. This is his reading, not the policy text."
+            }
+          ],
+          "body": "Anthropic’s 2023 RSP announcement said the policy might create a “race to the top” if adopted across frontier labs, and that the system implicitly required a temporary pause if scaling outstripped safety procedures ([2023 announcement](https://www.anthropic.com/news/anthropics-responsible-scaling-policy)). The February 2026 rewrite says other companies did adopt similar frameworks, which is a real result. It also says the new roadmap goals are not hard commitments ([RSP v3](https://www.anthropic.com/news/responsible-scaling-policy-v3)). CNN reported that the pause measure was removed and quoted Kaplan on competitors blazing ahead ([CNN](https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change)). An Anthropic spokesperson told CNN the updated policy was the strongest to date on public accountability and transparency. Transparency reports can raise the bar. Dropping a pause commitment because rivals will not stop is the opposite of forcing competitors to match a safety constraint.",
+          "sources": [
+            {
+              "label": "Anthropic’s 2023 RSP announcement",
+              "chip": "2023 RSP",
+              "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+            },
+            {
+              "label": "Anthropic’s RSP version 3.0 announcement",
+              "chip": "RSP v3",
+              "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+            },
+            {
+              "label": "CNN on the February 2026 policy change",
+              "chip": "CNN",
+              "url": "https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change"
+            }
+          ]
+        },
+        {
+          "title": "ASL-3 insider-threat scope narrowed before Opus 4",
+          "status": "Company changelog",
+          "statusType": "policy",
+          "takeaway": "Eight days before launching Opus 4, Anthropic narrowed the ASL-3 insider-threat exclusions. The company called the change minor and said it had not yet determined whether Opus 4 had passed the capability threshold that requires those protections.",
+          "keyFact": "8 days",
+          "keyFactLabel": "before the Opus 4 launch",
+          "body": "Anthropic’s RSP changelog records that on May 14, 2025, version 2.2 made what the company called a minor revision: a footnote was amended to exclude both sophisticated insiders and state-compromised insiders from the ASL-3 Security Standard ([RSP changelog](https://www.anthropic.com/responsible-scaling-policy)). Previously, only “highly sophisticated state-compromised insiders” were explicitly excluded. Eight days later, on May 22, 2025, Anthropic launched Claude Opus 4 with ASL-3 protections activated as a precaution ([ASL-3 post](https://www.anthropic.com/news/activating-asl3-protections)). The company said it had not yet determined whether Opus 4 had definitively passed the capability threshold that requires those protections. Narrowing who the security standard covers, then shipping a more capable model under that standard, is a weaker bar than the one the company had just been using.",
+          "sources": [
+            {
+              "label": "Anthropic RSP page and changelog",
+              "chip": "RSP page",
+              "url": "https://www.anthropic.com/responsible-scaling-policy"
+            },
+            {
+              "label": "Anthropic on activating ASL-3 protections",
+              "chip": "ASL-3 post",
+              "url": "https://www.anthropic.com/news/activating-asl3-protections"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simple-thing",
+      "short": "Simple thing",
+      "title": "Do the simple thing that works.",
+      "say": "We take an empirical approach to problems and care about the size of our impact and not the sophistication of our methods. This doesn’t mean we throw together haphazard solutions. It means we try to identify the simplest solution and iterate from there. We don’t invent a spaceship if all we need is a bicycle.",
+      "doIntro": "This is an internal operating value about methods. The public record does not show a well-supported case that Anthropic’s company conduct is the opposite of this sentence. No counterexample is offered here.",
+      "examples": [],
+      "gap": "No well-supported public counterexample was found for this value. Internal process claims would be guesswork, so this section stays empty rather than forcing a comparison."
+    },
+    {
+      "id": "hhh",
+      "short": "Helpful, honest, harmless",
+      "title": "Be helpful, honest, and harmless.",
+      "say": "Anthropic is a high-trust, low-ego organization. We communicate kindly and directly, assuming good intentions even in disagreement. We are thoughtful about our actions, avoiding harm and repairing relationships when needed. Everyone contributes, regardless of role. If something urgently needs to be done, the right person to do it is probably you!",
+      "doIntro": "Avoiding harm and repairing relationships is hard to square with a pirate-library download that a federal judge found was not fair use, and with a later public statement that centered the fair-use win.",
+      "examples": [
+        {
+          "title": "Harm to authors, then a settlement",
+          "status": "Court ruling and approved settlement",
+          "statusType": "court",
+          "takeaway": "A judge found that downloading millions of books from pirate libraries was not fair use on the summary-judgment record. That finding was not a jury verdict. Anthropic then settled for $1.5 billion.",
+          "keyFact": "Millions",
+          "keyFactLabel": "of books downloaded from pirate libraries",
+          "body": "Judge Alsup ruled that Anthropic’s downloading of millions of books from pirate libraries was not fair use on the summary-judgment record ([court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf)). That is a finding about the record at that stage, not a jury verdict. Anthropic then agreed to pay $1.5 billion. Final approval came on July 20, 2026 ([final approval order](https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf)). A settlement can repair a legal relationship. It does not erase the downloads the court had already treated as outside fair use on that record.",
+          "sources": [
+            {
+              "label": "Court opinion on preliminary approval, Bartz v. Anthropic",
+              "chip": "Court opinion",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf"
+            },
+            {
+              "label": "Final approval order, July 20, 2026",
+              "chip": "Court order",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.434709/gov.uscourts.cand.434709.680.0_5.pdf"
+            }
+          ]
+        },
+        {
+          "title": "A public statement that led with the fair-use ruling",
+          "status": "Company statement reported after final approval",
+          "statusType": "statement",
+          "takeaway": "After final approval, Anthropic’s statement led with the “landmark ruling” that training on books is fair use. The same case also found that the pirate-library downloads were not fair use.",
+          "keyFact": "“landmark ruling”",
+          "keyFactLabel": "how the statement described the training ruling",
+          "body": "After final approval, Anthropic deputy general counsel Aparna Sridhar said: “We reached this settlement in 2025, after the court’s landmark ruling that training AI on books is fair use under copyright law — which remains the law today” ([reported statement](https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved)). Training on books was ruled fair use. The same case also produced the finding that the pirate-library downloads were not ([court opinion](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf)). A statement that leads with the favorable half of a split ruling is incomplete. This page does not claim Anthropic fabricated the training ruling.",
+          "sources": [
+            {
+              "label": "The Next Web quoting Anthropic’s statement",
+              "chip": "TNW",
+              "url": "https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved"
+            },
+            {
+              "label": "Court opinion describing the split fair-use rulings",
+              "chip": "Court opinion",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-5.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Music-publisher cases are still allegations",
+          "status": "Pending lawsuits, not findings",
+          "statusType": "allegation",
+          "takeaway": "Music publishers’ lawsuits over song lyrics remain allegations, not findings. As of December 2026 the cases were still being litigated, and an earlier Concord dismissal notice said Anthropic had not yet stipulated.",
+          "keyFact": "Pending",
+          "keyFactLabel": "allegations, not findings",
+          "body": "Music publishers have sued Anthropic over song lyrics. Those cases are allegations. As of December 24, 2026, Digital Music News reported that publishers were still litigating multiple copyright and DMCA actions against Anthropic, including Concord v. Anthropic, and that Anthropic had a January 2027 deadline to move to dismiss the latest Concord complaint ([Digital Music News](https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/)). In April 2026, the Concord publishers filed a notice of voluntary dismissal of their contributory and vicarious infringement claims with prejudice; the filing itself says Anthropic had not yet stipulated, and that the publishers might need to seek leave to amend ([court filing](https://storage.courtlistener.com/recap/gov.uscourts.cand.431519/gov.uscourts.cand.431519.685.0.pdf)). These suits are not established findings of harm, and they are not used here as proof.",
+          "sources": [
+            {
+              "label": "Digital Music News on the pending publisher suits, December 2026",
+              "chip": "Digital Music News",
+              "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/"
+            },
+            {
+              "label": "Concord publishers’ April 2026 dismissal notice",
+              "chip": "Court filing",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.431519/gov.uscourts.cand.431519.685.0.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mission-first",
+      "short": "Mission first",
+      "title": "Put the mission first.",
+      "say": "At the end of the day, the mission is what we’re all here for. It gives us a shared purpose and allows us to act swiftly together, rather than being pulled in multiple directions by competing goals. It engenders trust and collaboration, and is the final arbiter in our decisions. When it comes to our mission, none of us are bystanders. We each take personal ownership over making our mission successful.",
+      "doIntro": "If the mission is the final arbiter, a safety commitment should not yield because competitors will not match it. Anthropic’s own scientist said unilateral commitments did not make sense if competitors were blazing ahead.",
+      "examples": [
+        {
+          "title": "Competition as a reason to drop a unilateral safety commitment",
+          "status": "Company policy change, with independent reporting",
+          "statusType": "policy",
+          "takeaway": "CNN quoted Jared Kaplan saying unilateral safety commitments did not make sense “if competitors are blazing ahead.” Anthropic also cited ambiguity in evaluations and limits on what one company can implement alone.",
+          "keyFact": "“if competitors are blazing ahead”",
+          "keyFactLabel": "Kaplan, quoted by CNN",
+          "body": "Anthropic’s mission, as labeled on its site, is the responsible development and maintenance of advanced AI for the long-term benefit of humanity ([company page](https://www.anthropic.com/company)). The 2023 RSP treated a pause as part of responsible scaling. In February 2026 the company replaced hard commitments with self-graded goals ([RSP v3](https://www.anthropic.com/news/responsible-scaling-policy-v3)). CNN quoted Kaplan saying unilateral commitments did not make sense “if competitors are blazing ahead” ([CNN](https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change)). Anthropic’s announcement emphasized ambiguity in evaluations, a weak political climate for regulation, and safeguards that may be impossible for one company to implement alone. Those are real constraints. A mission that is the final arbiter still has to survive contact with competitors. Kaplan’s quote is evidence that competitive position entered the decision.",
+          "sources": [
+            {
+              "label": "Anthropic company page, including the labeled mission",
+              "chip": "Company page",
+              "url": "https://www.anthropic.com/company"
+            },
+            {
+              "label": "Anthropic’s RSP version 3.0 announcement",
+              "chip": "RSP v3",
+              "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+            },
+            {
+              "label": "CNN quoting Jared Kaplan",
+              "chip": "CNN",
+              "url": "https://www.cnn.com/2026/02/25/tech/anthropic-safety-policy-change"
+            }
+          ]
+        },
+        {
+          "title": "A $100 billion compute commitment",
+          "status": "Company announcement",
+          "statusType": "statement",
+          "takeaway": "Anthropic committed more than $100 billion over ten years to AWS technologies. Buying compute is not, by itself, a betrayal of the mission. It shows the scale of the commercial race the company is running.",
+          "keyFact": "$100B+",
+          "keyFactLabel": "over ten years",
+          "body": "On April 20, 2026, Anthropic said it was committing more than $100 billion over ten years to AWS technologies, and that Amazon was investing another $5 billion on top of $8 billion already invested, with up to $20 billion more later ([Anthropic](https://www.anthropic.com/news/anthropic-amazon-compute)). Raising capital and buying compute are not, by themselves, a betrayal of a safety mission. They do show the scale of the commercial race the company is running while it says the mission is the final arbiter of its decisions.",
+          "sources": [
+            {
+              "label": "Anthropic on the April 2026 Amazon compute agreement",
+              "chip": "Anthropic",
+              "url": "https://www.anthropic.com/news/anthropic-amazon-compute"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,53 +1,56 @@
 # declaude
 
-A public-source record of Anthropic’s early investors, founders and employee equity. Last reviewed **December 29, 2026**.
+Independent commentary at [effectiveauthoritarianism.org](https://effectiveauthoritarianism.org). The site compares Anthropic’s seven stated values with sourced examples from the public record.
 
-[Website JSON](exports/anthropic.json) · [Source index](data/anthropic/sources.csv) · [Data guide](data/anthropic/README.md) · [Research leads](data/anthropic/research/README.md)
+## Run locally
 
-## [Early investors](data/anthropic/investors/)
+From the repo root:
 
-[**34 backers**](data/anthropic/investors/participation.csv) appear in 39 participation records from 2021 through 2023. The [financings](data/anthropic/investors/financings.csv) cover Series A through C and strategic transactions before Series D. [Related parties](data/anthropic/investors/related-parties.csv) connect backers with family offices, funds and other investment vehicles.
-
-| Announced financing | Lead | Headline amount | Backers identified here |
-| --- | --- | ---: | ---: |
-| [Series A · May 2021](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems) | Jaan Tallinn | $124M | 9 |
-| [Series B · April 2022](https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai) | Sam Bankman-Fried | $580M | 6 |
-| [Series C · May 2023](https://www.anthropic.com/news/anthropic-series-c) | Spark Capital | $450M | 13 |
-
-These counts include additional reporting and investor statements. The Series A assignment for Demis Hassabis is tentative. Repeat participants appear in each applicable round. Some backers remain unnamed in the announcements, and some sold their stakes before the IPO.
-
-## [Co-founders](data/anthropic/founders/)
-
-The [founder records](data/anthropic/founders/cofounders.csv) cover **Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Christopher Olah and Benjamin Mann**. Anthropic [calls Mann a co-founder](https://www.anthropic.com/news/singapore-office-opening). Its [final prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) explains in footnote 19 why the other seven alone made up Founder LLC at the IPO.
-
-## [Who cleared $100 million?](data/anthropic/employees/)
-
-**Seven people sold more than $100 million each in the offering.** They were the seven members of Founder LLC. Each sold 3,378,378 shares at $83 for **$280,405,374 gross**, or about **$278.5 million after underwriting** and before other expenses and taxes. Their sales account for every selling-stockholder share in [Anthropic’s closing announcement](https://www.anthropic.com/news/ipo-close).
-
-| Question | Data |
-| --- | --- |
-| Who sold in the IPO? | [Seven sales](data/anthropic/employees/ipo-sales.csv) and [offering terms](data/anthropic/employees/offering.json) |
-| Whose disclosed equity exceeded $100M at the IPO price? | [Eight beneficial ownership records](data/anthropic/employees/equity-at-ipo.csv), including CFO Krishna Rao, who sold zero shares in the offering |
-| How many other employees might have held that much? | [Two estimates](data/anthropic/employees/cohort-estimates.csv) for overlapping groups, with no individual allocation |
-| How much equity would someone need? | [Minimum shares or options](data/anthropic/employees/threshold-scenarios.csv) at five example exercise prices |
-
-[180 early staff and research affiliations](data/anthropic/research/early-team.csv) are available for follow-up. They carry no claim about individual wealth or sales. The website export excludes these names and the [19 investor leads and exclusions](data/anthropic/research/investor-leads.csv).
-
-## [Early employee equity estimates](data/anthropic/estimates/)
-
-The [named shortlist](data/anthropic/estimates/shortlist.md) tests which starting grants could have exceeded $100 million in vested, retained equity at the offer price. The [full screen](data/anthropic/estimates/screen.csv) covers all 180 affiliations. It pairs [roles and dates](data/anthropic/estimates/roles.csv) with explicit assumptions about grants, vesting and retention. These estimates stay separate from individual disclosures and the website JSON.
-
-## Use the data
-
-GitHub renders each CSV as a searchable table. For the website, load [the JSON export](exports/anthropic.json). Look up citations by matching each record’s `source_ids` to `sources` in that file.
-
-After editing the source files, rebuild the website export and the separate estimates from the repository root with Python 3.9 or newer. No dependencies are required.
-
-```sh
-python3 scripts/build.py
-python3 scripts/build.py --check
-python3 scripts/estimate_equity.py
-python3 scripts/estimate_equity.py --check
+```bash
+python3 -m http.server 4173
 ```
 
-Commit the edited inputs and regenerated outputs together. The checks validate references, share counts, proceeds, thresholds, roster coverage and whether the generated files match the source tables.
+Then open [http://localhost:4173](http://localhost:4173). A local server is required because the page loads `content.json`.
+
+The page serves Public Sans locally from `fonts/public-sans-latin.woff2` (Public Sans 2.001, Latin variable, from `@fontsource-variable/public-sans` 6.0.1). The SIL Open Font License is in [fonts/OFL.txt](fonts/OFL.txt).
+
+## Navigate and share
+
+Choose a value to update the URL, then copy the address to share that comparison. For example, [Global good](https://www.effectiveauthoritarianism.org/#values/global-good) uses `#values/global-good`. The index supports swiping, scroll buttons, the arrow keys, Home and End. Back and Forward restore the selected value. Keep each value’s `id` stable so existing links continue to work.
+
+## Edit the content
+
+Edit [`content.json`](content.json):
+
+- `introduction` — the site’s headline and one-sentence description. Keep the title and social metadata in `index.html` in sync.
+- `mission` — Anthropic’s labeled mission sentence, source link and note, shown in a disclosure under Sources
+- `values` — each value’s short label, word-for-word statement, editorial reading (`doIntro`, in the first evidence disclosure) and examples
+
+Each example keeps its `title`, `status` label, full `body`, and `sources`. It also has:
+
+- `takeaway` — one or two sentences that summarize the body and keep essential context visible
+- `sources[].chip` — the short source link text. `label` gives the full source description.
+
+Put important figures and their qualifications directly in the title or takeaway. The original `keyFact`, `keyFactLabel` and `statusType` fields remain in the data for reference. The page shows the finding and status in plain text without separate statistic cards.
+
+If a value has no well-supported counterexample, leave `examples` empty and explain why in `gap`.
+
+After editing, reload the local page and click through every value. Keep quotes exact, link every factual claim, and label allegations, lawsuits, and settlements separately from court findings.
+
+## Select and edit X posts
+
+Posts give context, not proof. The three pairs cover the military partnership and later refusals (Global good), authors’ reactions to the book settlement (Users), and the safety-policy rewrite (Race to the top). Keep the primary evidence, including court orders, in the finding itself.
+
+Attach a `posts` array to the single most relevant example, or omit it entirely. For each post, verify the logged-out original and enter `author`, `date` (Chicago calendar date, `YYYY-MM-DD`), `url` (`https://x.com/handle/status/ID`), a verbatim `excerpt`, and a short `context` caption. Add `preview` (`article` or `quote`) for posts with a link card or quoted post so the page reserves room while X loads. Distinguish statements from reactions, preserve chronology, and explain what the post cannot establish. Never repeat the same post under another value.
+
+`embeds.js` loads the official X widget only as a selected value’s posts approach the viewport. No keys, backend or live feed are needed. Check the original links and visible widgets on desktop and mobile, switch away and back, then block `platform.twitter.com` and reload to check that excerpts, links and captions remain readable.
+
+## Deploy
+
+The Vercel project `declaude` deploys this repository from `main`. The site is static HTML, CSS, and JavaScript, so no build step is required. Do not merge unreviewed example copy to `main`.
+
+## Stakeholder research
+
+[Anthropic stakeholder index](STAKEHOLDERS.md) · [Data guide](data/anthropic/README.md) · [Website dataset](exports/anthropic.json)
+
+The research files are maintained separately from the live comparison in `content.json`. See the index for scope, sources and verification commands.
