@@ -2,6 +2,10 @@
 
 [Stakeholder index](../../STAKEHOLDERS.md) · [Source catalog](sources.csv) · [Website export](../../exports/anthropic.json) · [Research notes](research/README.md)
 
+[Activity tracker](activity/) · [Activity JSON](../../exports/activity.json)
+
+The activity dataset has its own builder and country and currency conventions. It includes labeled research affiliations. The rules below describe the original research export.
+
 ## Read a record
 
 Edit the underlying CSV tables, [metadata](metadata.json) and [offering terms](employees/offering.json). The [investor search index](investors/index.csv) and JSON export are generated. The [builder](../../scripts/build.py) converts the tables into a single JSON file and keeps research leads out of the website data.

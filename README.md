@@ -2,6 +2,8 @@
 
 Independent commentary at [effectiveauthoritarianism.org](https://effectiveauthoritarianism.org). The site compares Anthropic’s seven stated values with sourced examples from the public record.
 
+[Stakeholder activity](activity/) · [Data and editorial guide](data/anthropic/activity/) · [Activity export](exports/activity.json)
+
 ## Run locally
 
 From the repo root:
